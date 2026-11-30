@@ -1,12 +1,12 @@
 {
   "lang": "ko",
-  "generated": "2026-11-30T02:21:02.423Z",
-  "total_datasets": 616,
-  "total_records": 464199,
+  "generated": "2026-11-30T02:29:56.676Z",
+  "total_datasets": 617,
+  "total_records": 464324,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "culture",
@@ -158,6 +158,37 @@
         "xlsx": {
           "name": "ko-jeju-pumjongbyeol-gamgyul-saengsan_KO.xlsx",
           "size": 8052
+        }
+      }
+    },
+    {
+      "id": "ko-jeongbu-bogeupjong-pumjongbyeol-saengsan-daehaeng",
+      "name": "정부 보급종 품종별 생산대행 현황 (2024~2026년산)",
+      "category": "agriculture",
+      "record_count": 125,
+      "columns": [
+        "nyeonsan",
+        "jakmul",
+        "pumjong",
+        "do_saengsan_jiyeok_su",
+        "sigun_saengsan_jiyeok_su",
+        "eupmyeon_saengsan_jiyeok_su",
+        "danji_su",
+        "nongga_su",
+        "pilji_su",
+        "saengsan_gyehoekryang_kg"
+      ],
+      "source": "https://www.data.go.kr/data/15019247/fileData.do",
+      "updated": "2026-11",
+      "size": 41512,
+      "files": {
+        "csv": {
+          "name": "ko-jeongbu-bogeupjong-pumjongbyeol-saengsan-daehaeng_KO.csv",
+          "size": 8103
+        },
+        "xlsx": {
+          "name": "ko-jeongbu-bogeupjong-pumjongbyeol-saengsan-daehaeng_KO.xlsx",
+          "size": 12533
         }
       }
     },
