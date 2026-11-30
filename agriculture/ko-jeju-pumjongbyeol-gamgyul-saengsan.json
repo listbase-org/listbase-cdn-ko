@@ -1,0 +1,302 @@
+{
+  "id": "ko-jeju-pumjongbyeol-gamgyul-saengsan",
+  "name": "제주특별자치도 품종별 감귤 생산현황 (2000~2024)",
+  "title": "제주특별자치도 품종별 감귤 생산현황 (2000~2024)",
+  "description": "제주특별자치도의 연도별 노지·하우스·월동 온주밀감과 노지·하우스 만감류의 재배면적(ha)과 생산량(톤) 통계 (공공데이터포털, 제주특별자치도 제공).",
+  "category": "agriculture",
+  "source": "https://www.data.go.kr/data/15010584/fileData.do",
+  "source_url": "https://www.data.go.kr/data/15010584/fileData.do",
+  "updated": "2026-11",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "noji_onju_area_ha",
+      "label": "Noji Onju Area Ha",
+      "type": "number"
+    },
+    {
+      "key": "house_onju_area_ha",
+      "label": "House Onju Area Ha",
+      "type": "number"
+    },
+    {
+      "key": "woldong_onju_area_ha",
+      "label": "Woldong Onju Area Ha",
+      "type": "number"
+    },
+    {
+      "key": "noji_mangam_area_ha",
+      "label": "Noji Mangam Area Ha",
+      "type": "number"
+    },
+    {
+      "key": "house_mangam_area_ha",
+      "label": "House Mangam Area Ha",
+      "type": "number"
+    },
+    {
+      "key": "noji_onju_production_t",
+      "label": "Noji Onju Production T",
+      "type": "number"
+    },
+    {
+      "key": "house_onju_production_t",
+      "label": "House Onju Production T",
+      "type": "number"
+    },
+    {
+      "key": "woldong_onju_production_t",
+      "label": "Woldong Onju Production T",
+      "type": "number"
+    },
+    {
+      "key": "noji_mangam_production_t",
+      "label": "Noji Mangam Production T",
+      "type": "number"
+    },
+    {
+      "key": "house_mangam_production_t",
+      "label": "House Mangam Production T",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2024,
+      "noji_onju_area_ha": 13994,
+      "house_onju_area_ha": 468,
+      "woldong_onju_area_ha": 884,
+      "noji_mangam_area_ha": 579,
+      "house_mangam_area_ha": 3700,
+      "noji_onju_production_t": 371916,
+      "house_onju_production_t": 27036,
+      "woldong_onju_production_t": 28145,
+      "noji_mangam_production_t": 10221,
+      "house_mangam_production_t": 103588
+    },
+    {
+      "year": 2023,
+      "noji_onju_area_ha": 14242,
+      "house_onju_area_ha": 443,
+      "woldong_onju_area_ha": 869,
+      "noji_mangam_area_ha": 609,
+      "house_mangam_area_ha": 3563,
+      "noji_onju_production_t": 405885,
+      "house_onju_production_t": 26824,
+      "woldong_onju_production_t": 30164,
+      "noji_mangam_production_t": 3993,
+      "house_mangam_production_t": 112566
+    },
+    {
+      "year": 2022,
+      "noji_onju_area_ha": 14405,
+      "house_onju_area_ha": 415,
+      "woldong_onju_area_ha": 889,
+      "noji_mangam_area_ha": 626,
+      "house_mangam_area_ha": 3536,
+      "noji_onju_production_t": 428977,
+      "house_onju_production_t": 25775,
+      "woldong_onju_production_t": 27115,
+      "noji_mangam_production_t": 4937,
+      "house_mangam_production_t": 95054
+    },
+    {
+      "year": 2021,
+      "noji_onju_area_ha": 14607,
+      "house_onju_area_ha": 373,
+      "woldong_onju_area_ha": 916,
+      "noji_mangam_area_ha": 624,
+      "house_mangam_area_ha": 3458,
+      "noji_onju_production_t": 467293,
+      "house_onju_production_t": 27009,
+      "woldong_onju_production_t": 25833,
+      "noji_mangam_production_t": 4293,
+      "house_mangam_production_t": 88690
+    },
+    {
+      "year": 2020,
+      "noji_onju_area_ha": 14752,
+      "house_onju_area_ha": 363,
+      "woldong_onju_area_ha": 943,
+      "noji_mangam_area_ha": 623,
+      "house_mangam_area_ha": 3357,
+      "noji_onju_production_t": 515778,
+      "house_onju_production_t": 25358,
+      "woldong_onju_production_t": 31350,
+      "noji_mangam_production_t": 4018,
+      "house_mangam_production_t": 78360
+    },
+    {
+      "year": 2019,
+      "noji_onju_area_ha": 14815,
+      "house_onju_area_ha": 339,
+      "woldong_onju_area_ha": 932,
+      "noji_mangam_area_ha": 643,
+      "house_mangam_area_ha": 3330,
+      "noji_onju_production_t": 491149,
+      "house_onju_production_t": 27543,
+      "woldong_onju_production_t": 30176,
+      "noji_mangam_production_t": 3561,
+      "house_mangam_production_t": 78881
+    },
+    {
+      "year": 2018,
+      "noji_onju_area_ha": 14898,
+      "house_onju_area_ha": 321,
+      "woldong_onju_area_ha": 935,
+      "noji_mangam_area_ha": 642,
+      "house_mangam_area_ha": 3294,
+      "noji_onju_production_t": 467600,
+      "house_onju_production_t": 22898,
+      "woldong_onju_production_t": 36977,
+      "noji_mangam_production_t": 3574,
+      "house_mangam_production_t": 76589
+    },
+    {
+      "year": 2017,
+      "noji_onju_area_ha": 15006,
+      "house_onju_area_ha": 301,
+      "woldong_onju_area_ha": 901,
+      "noji_mangam_area_ha": 669,
+      "house_mangam_area_ha": 3263,
+      "noji_onju_production_t": 440254,
+      "house_onju_production_t": 22637,
+      "woldong_onju_production_t": 35012,
+      "noji_mangam_production_t": 3593,
+      "house_mangam_production_t": 75226
+    },
+    {
+      "year": 2016,
+      "noji_onju_area_ha": 16609.8,
+      "house_onju_area_ha": 284,
+      "woldong_onju_area_ha": 1336.3,
+      "noji_mangam_area_ha": 101.9,
+      "house_mangam_area_ha": 2159.1,
+      "noji_onju_production_t": 466817,
+      "house_onju_production_t": 21660,
+      "woldong_onju_production_t": 37250,
+      "noji_mangam_production_t": 2389,
+      "house_mangam_production_t": 71526
+    },
+    {
+      "year": 2015,
+      "noji_onju_area_ha": 16775,
+      "house_onju_area_ha": 250,
+      "woldong_onju_area_ha": 1386,
+      "noji_mangam_area_ha": 99,
+      "house_mangam_area_ha": 2013,
+      "noji_onju_production_t": 519243,
+      "house_onju_production_t": 20401,
+      "woldong_onju_production_t": 27982,
+      "noji_mangam_production_t": 2190,
+      "house_mangam_production_t": 65216
+    },
+    {
+      "year": 2014,
+      "noji_onju_area_ha": 16941,
+      "house_onju_area_ha": 255,
+      "woldong_onju_area_ha": 1325,
+      "noji_mangam_area_ha": 97,
+      "house_mangam_area_ha": 1937,
+      "noji_onju_production_t": 573442,
+      "house_onju_production_t": 21571,
+      "woldong_onju_production_t": 35950,
+      "noji_mangam_production_t": 2018,
+      "house_mangam_production_t": 63782
+    },
+    {
+      "year": 2013,
+      "noji_onju_area_ha": 17165,
+      "house_onju_area_ha": 262,
+      "woldong_onju_area_ha": 1223,
+      "noji_mangam_area_ha": 92,
+      "house_mangam_area_ha": 1835,
+      "noji_onju_production_t": 554007,
+      "house_onju_production_t": 19555,
+      "woldong_onju_production_t": 34742,
+      "noji_mangam_production_t": 1661,
+      "house_mangam_production_t": 62302
+    },
+    {
+      "year": 2012,
+      "noji_onju_area_ha": 17389,
+      "house_onju_area_ha": 285,
+      "woldong_onju_area_ha": 1051,
+      "noji_mangam_area_ha": 112,
+      "house_mangam_area_ha": 1758,
+      "noji_onju_production_t": 558942,
+      "house_onju_production_t": 19963,
+      "woldong_onju_production_t": 34240,
+      "noji_mangam_production_t": 1751,
+      "house_mangam_production_t": 53714
+    },
+    {
+      "year": 2011,
+      "noji_onju_area_ha": 17626,
+      "house_onju_area_ha": 294.8,
+      "woldong_onju_area_ha": 910.1,
+      "noji_mangam_area_ha": 74,
+      "house_mangam_area_ha": 1702.9,
+      "noji_onju_production_t": 500106,
+      "house_onju_production_t": 21807,
+      "woldong_onju_production_t": 21056,
+      "noji_mangam_production_t": 785,
+      "house_mangam_production_t": 44300
+    },
+    {
+      "year": 2010,
+      "noji_onju_area_ha": 17920.8,
+      "house_onju_area_ha": 312.3,
+      "woldong_onju_area_ha": 812.9,
+      "noji_mangam_area_ha": 74,
+      "house_mangam_area_ha": 1626.7,
+      "noji_onju_production_t": 480565,
+      "house_onju_production_t": 21602,
+      "woldong_onju_production_t": 23485,
+      "noji_mangam_production_t": 949,
+      "house_mangam_production_t": 41877
+    },
+    {
+      "year": 2005,
+      "noji_onju_area_ha": 19085.9,
+      "house_onju_area_ha": 408.7,
+      "woldong_onju_area_ha": 465.6,
+      "noji_mangam_area_ha": 57.1,
+      "house_mangam_area_ha": 1412.7,
+      "noji_onju_production_t": 600511,
+      "house_onju_production_t": 23751,
+      "woldong_onju_production_t": 13434,
+      "noji_mangam_production_t": 475,
+      "house_mangam_production_t": 23821
+    },
+    {
+      "year": 2000,
+      "noji_onju_area_ha": 24261,
+      "house_onju_area_ha": 567,
+      "woldong_onju_area_ha": 303,
+      "noji_mangam_area_ha": 71,
+      "house_mangam_area_ha": 594,
+      "noji_onju_production_t": 518731,
+      "house_onju_production_t": 27655,
+      "woldong_onju_production_t": 6338,
+      "noji_mangam_production_t": 427,
+      "house_mangam_production_t": 10190
+    }
+  ],
+  "meta": {
+    "title": "제주특별자치도 품종별 감귤 생산현황 (2000~2024) - Free Download",
+    "description": "제주특별자치도의 연도별 노지·하우스·월동 온주밀감과 노지·하우스 만감류의 재배면적(ha)과 생산량(톤) 통계 (공공데이터포털, 제주특별자치도 제공). Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "제주특별자치도 품종별 감귤 생산현황 (2000~2024) | ListBase",
+    "seo_description": "Download 제주특별자치도 품종별 감귤 생산현황 (2000~2024) — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 11 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.data.go.kr/data/15010584/fileData.do"
+    ]
+  }
+}

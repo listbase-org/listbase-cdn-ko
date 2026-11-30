@@ -1,12 +1,12 @@
 {
   "lang": "ko",
-  "generated": "2026-11-27T02:19:42.485Z",
-  "total_datasets": 615,
-  "total_records": 464182,
+  "generated": "2026-11-30T02:21:02.423Z",
+  "total_datasets": 616,
+  "total_records": 464199,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "culture",
@@ -126,6 +126,38 @@
         "xlsx": {
           "name": "ko-haeyang-susan-janggwan_KO.xlsx",
           "size": 9786
+        }
+      }
+    },
+    {
+      "id": "ko-jeju-pumjongbyeol-gamgyul-saengsan",
+      "name": "제주특별자치도 품종별 감귤 생산현황 (2000~2024)",
+      "category": "agriculture",
+      "record_count": 17,
+      "columns": [
+        "year",
+        "noji_onju_area_ha",
+        "house_onju_area_ha",
+        "woldong_onju_area_ha",
+        "noji_mangam_area_ha",
+        "house_mangam_area_ha",
+        "noji_onju_production_t",
+        "house_onju_production_t",
+        "woldong_onju_production_t",
+        "noji_mangam_production_t",
+        "house_mangam_production_t"
+      ],
+      "source": "https://www.data.go.kr/data/15010584/fileData.do",
+      "updated": "2026-11",
+      "size": 9722,
+      "files": {
+        "csv": {
+          "name": "ko-jeju-pumjongbyeol-gamgyul-saengsan_KO.csv",
+          "size": 1639
+        },
+        "xlsx": {
+          "name": "ko-jeju-pumjongbyeol-gamgyul-saengsan_KO.xlsx",
+          "size": 8052
         }
       }
     },
