@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-11-30T02:29:56.676Z",
-  "total_datasets": 617,
-  "total_records": 464324,
+  "generated": "2026-12-01T02:17:25.504Z",
+  "total_datasets": 618,
+  "total_records": 464354,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "geography",
@@ -4445,6 +4445,30 @@
         "xlsx": {
           "name": "ko-jeolla-hyangto-eumsik_KO.xlsx",
           "size": 8131
+        }
+      }
+    },
+    {
+      "id": "ko-jeotgal-jongnyu",
+      "name": "젓갈의 종류",
+      "category": "food",
+      "record_count": 30,
+      "columns": [
+        "jeotgal",
+        "jaeryo_bunryu",
+        "seolmyeong"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/젓갈",
+      "updated": "2026-12",
+      "size": 5472,
+      "files": {
+        "csv": {
+          "name": "ko-jeotgal-jongnyu_KO.csv",
+          "size": 1852
+        },
+        "xlsx": {
+          "name": "ko-jeotgal-jongnyu_KO.xlsx",
+          "size": 7915
         }
       }
     },

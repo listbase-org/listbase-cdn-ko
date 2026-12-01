@@ -1,0 +1,191 @@
+{
+  "id": "ko-jeotgal-jongnyu",
+  "name": "젓갈의 종류",
+  "title": "젓갈의 종류",
+  "description": "한국의 전통 발효 식품인 젓갈의 종류를 재료(생선, 생선 내장·알, 갑각류, 조개류)별로 정리한 목록과 간단한 설명.",
+  "category": "food",
+  "source": "https://ko.wikipedia.org/wiki/젓갈",
+  "source_url": "https://ko.wikipedia.org/wiki/젓갈",
+  "updated": "2026-12",
+  "record_count": 30,
+  "columns": [
+    {
+      "key": "jeotgal",
+      "label": "Jeotgal",
+      "type": "string"
+    },
+    {
+      "key": "jaeryo_bunryu",
+      "label": "Jaeryo Bunryu",
+      "type": "string"
+    },
+    {
+      "key": "seolmyeong",
+      "label": "Seolmyeong",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "jeotgal": "멸치젓",
+      "jaeryo_bunryu": "생선",
+      "seolmyeong": "멸치로 담근 젓"
+    },
+    {
+      "jeotgal": "정어리젓",
+      "jaeryo_bunryu": "생선",
+      "seolmyeong": "정어리를 담근 젓"
+    },
+    {
+      "jeotgal": "조기젓",
+      "jaeryo_bunryu": "생선",
+      "seolmyeong": ""
+    },
+    {
+      "jeotgal": "황석어젓(조기젓)",
+      "jaeryo_bunryu": "생선",
+      "seolmyeong": "황석어(참조기)를 이용하여 담근 젓"
+    },
+    {
+      "jeotgal": "아가미식해",
+      "jaeryo_bunryu": "생선",
+      "seolmyeong": ""
+    },
+    {
+      "jeotgal": "가자미식해",
+      "jaeryo_bunryu": "생선",
+      "seolmyeong": "함경도의 대표적인 향토음식으로 토막낸 가자미를 양념에 섞어 만든 젓갈 반찬이다. 참가자미를 소금에 절인 후, 좁쌀밥과 무채, 고춧가루, 파, 마늘, 생강, 체를 친 엿기름 가루를 섞어서 항아리에 담아 3~6일간 삭힌다."
+    },
+    {
+      "jeotgal": "전어젓",
+      "jaeryo_bunryu": "생선",
+      "seolmyeong": ""
+    },
+    {
+      "jeotgal": "갈치젓",
+      "jaeryo_bunryu": "생선",
+      "seolmyeong": ""
+    },
+    {
+      "jeotgal": "자리젓",
+      "jaeryo_bunryu": "생선",
+      "seolmyeong": ""
+    },
+    {
+      "jeotgal": "밴댕이젓",
+      "jaeryo_bunryu": "생선",
+      "seolmyeong": ""
+    },
+    {
+      "jeotgal": "오징어젓갈",
+      "jaeryo_bunryu": "생선",
+      "seolmyeong": ""
+    },
+    {
+      "jeotgal": "꼴뚜기젓",
+      "jaeryo_bunryu": "생선",
+      "seolmyeong": ""
+    },
+    {
+      "jeotgal": "낙지젓",
+      "jaeryo_bunryu": "생선",
+      "seolmyeong": ""
+    },
+    {
+      "jeotgal": "명란젓",
+      "jaeryo_bunryu": "생선 내장·알",
+      "seolmyeong": "명태의 알인 명란을 담근 젓, 주로 고춧가루로 매운 맛을 낸다."
+    },
+    {
+      "jeotgal": "창난젓",
+      "jaeryo_bunryu": "생선 내장·알",
+      "seolmyeong": "명태의 창자를 이용하여 담근 젓, 주로 고춧가루로 매운 맛을 낸다"
+    },
+    {
+      "jeotgal": "대구아가미젓",
+      "jaeryo_bunryu": "생선 내장·알",
+      "seolmyeong": ""
+    },
+    {
+      "jeotgal": "갈치내장젓(갈치속젓)",
+      "jaeryo_bunryu": "생선 내장·알",
+      "seolmyeong": "전라도 특산물."
+    },
+    {
+      "jeotgal": "전어밤젓",
+      "jaeryo_bunryu": "생선 내장·알",
+      "seolmyeong": ""
+    },
+    {
+      "jeotgal": "전복내장젓",
+      "jaeryo_bunryu": "생선 내장·알",
+      "seolmyeong": ""
+    },
+    {
+      "jeotgal": "성게알젓",
+      "jaeryo_bunryu": "생선 내장·알",
+      "seolmyeong": ""
+    },
+    {
+      "jeotgal": "청어알젓",
+      "jaeryo_bunryu": "생선 내장·알",
+      "seolmyeong": ""
+    },
+    {
+      "jeotgal": "연어알젓",
+      "jaeryo_bunryu": "생선 내장·알",
+      "seolmyeong": ""
+    },
+    {
+      "jeotgal": "새우젓",
+      "jaeryo_bunryu": "갑각류",
+      "seolmyeong": "가장 일반적으로 사용되는 젓으로, 작은 새우로 젓을 담근다"
+    },
+    {
+      "jeotgal": "토하젓",
+      "jaeryo_bunryu": "갑각류",
+      "seolmyeong": "전라도 지방의 민물새우인 토하로 담근 젓."
+    },
+    {
+      "jeotgal": "새우장",
+      "jaeryo_bunryu": "갑각류",
+      "seolmyeong": ""
+    },
+    {
+      "jeotgal": "게장",
+      "jaeryo_bunryu": "갑각류",
+      "seolmyeong": "간장에 담궈서 먹거나, 고춧가루로 담궈서 먹는다."
+    },
+    {
+      "jeotgal": "조개젓",
+      "jaeryo_bunryu": "조개류",
+      "seolmyeong": "조개로 담근 젓"
+    },
+    {
+      "jeotgal": "어리굴젓",
+      "jaeryo_bunryu": "조개류",
+      "seolmyeong": "굴로 담근 젓.충남 서산시에서 나며,매콤한 맛의 젓갈이다."
+    },
+    {
+      "jeotgal": "소라젓",
+      "jaeryo_bunryu": "조개류",
+      "seolmyeong": ""
+    },
+    {
+      "jeotgal": "전복장",
+      "jaeryo_bunryu": "조개류",
+      "seolmyeong": ""
+    }
+  ],
+  "meta": {
+    "title": "젓갈의 종류 - Free Download",
+    "description": "한국의 전통 발효 식품인 젓갈의 종류를 재료(생선, 생선 내장·알, 갑각류, 조개류)별로 정리한 목록과 간단한 설명. Contains 30 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "젓갈의 종류 | ListBase",
+    "seo_description": "Download 젓갈의 종류 — 30 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 30 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/젓갈"
+    ]
+  }
+}
