@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-01T02:17:25.504Z",
-  "total_datasets": 618,
-  "total_records": 464354,
+  "generated": "2026-12-01T02:17:34.408Z",
+  "total_datasets": 619,
+  "total_records": 464383,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tourism",
@@ -14835,6 +14835,35 @@
         "xlsx": {
           "name": "ko-pyeji-ginyeomil_KO.xlsx",
           "size": 8217
+        }
+      }
+    },
+    {
+      "id": "ko-pyojunsi-ilgwangjeolyak-sigan-byeoncheon",
+      "name": "대한민국(한국) 표준시·서머타임 변경 이력 (1908–1988)",
+      "category": "time",
+      "record_count": 29,
+      "columns": [
+        "yeondo",
+        "byeongyeong_sigak_utc",
+        "byeongyeong_jeon_hyeonjisigak",
+        "byeongyeong_hu_hyeonjisigak",
+        "byeongyeong_jeon_utc_offset",
+        "byeongyeong_hu_utc_offset",
+        "pyogi_hu",
+        "byeongyeong_yuhyeong"
+      ],
+      "source": "https://github.com/eggert/tz/blob/main/asia",
+      "updated": "2026-12",
+      "size": 14094,
+      "files": {
+        "csv": {
+          "name": "ko-pyojunsi-ilgwangjeolyak-sigan-byeoncheon_KO.csv",
+          "size": 4025
+        },
+        "xlsx": {
+          "name": "ko-pyojunsi-ilgwangjeolyak-sigan-byeoncheon_KO.xlsx",
+          "size": 8449
         }
       }
     },
