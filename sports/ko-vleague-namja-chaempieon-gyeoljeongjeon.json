@@ -1,0 +1,276 @@
+{
+  "id": "ko-vleague-namja-chaempieon-gyeoljeongjeon",
+  "name": "남자 V-리그 챔피언결정전 역대 결과",
+  "title": "남자 V-리그 챔피언결정전 역대 결과",
+  "description": "한국 프로배구 남자부 V-리그 챔피언결정전의 시즌별 우승팀·준우승팀과 감독, 시리즈 결과, 경기별 승패, 챔피언결정전 MVP (2005~2024-25 시즌, 한국어 위키백과 기준).",
+  "category": "sports",
+  "source": "https://ko.wikipedia.org/wiki/V-리그_챔피언결정전",
+  "source_url": "https://ko.wikipedia.org/wiki/V-리그_챔피언결정전",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "sijeun",
+      "label": "Sijeun",
+      "type": "number"
+    },
+    {
+      "key": "useung_tim",
+      "label": "Useung Tim",
+      "type": "string"
+    },
+    {
+      "key": "useung_gamdok",
+      "label": "Useung Gamdok",
+      "type": "string"
+    },
+    {
+      "key": "gyeonggi_gyeolgwa",
+      "label": "Gyeonggi Gyeolgwa",
+      "type": "string"
+    },
+    {
+      "key": "seungpae",
+      "label": "Seungpae",
+      "type": "string"
+    },
+    {
+      "key": "jun_useung_tim",
+      "label": "Jun Useung Tim",
+      "type": "string"
+    },
+    {
+      "key": "jun_useung_gamdok",
+      "label": "Jun Useung Gamdok",
+      "type": "string"
+    },
+    {
+      "key": "mvp",
+      "label": "Mvp",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "sijeun": "2005",
+      "useung_tim": "삼성화재",
+      "useung_gamdok": "신치용",
+      "gyeonggi_gyeolgwa": "3–1",
+      "seungpae": "OXOO",
+      "jun_useung_tim": "현대캐피탈",
+      "jun_useung_gamdok": "김호철",
+      "mvp": "김세진 (삼성화재, 아포짓 스파이커)"
+    },
+    {
+      "sijeun": "2005-06",
+      "useung_tim": "현대캐피탈",
+      "useung_gamdok": "김호철",
+      "gyeonggi_gyeolgwa": "3–2",
+      "seungpae": "XOOXO",
+      "jun_useung_tim": "삼성화재",
+      "jun_useung_gamdok": "신치용",
+      "mvp": "루니 (현대캐피탈, 아웃사이드 히터)"
+    },
+    {
+      "sijeun": "2006-07",
+      "useung_tim": "현대캐피탈",
+      "useung_gamdok": "김호철",
+      "gyeonggi_gyeolgwa": "3–0",
+      "seungpae": "OOO",
+      "jun_useung_tim": "삼성화재",
+      "jun_useung_gamdok": "신치용",
+      "mvp": "루니 (현대캐피탈, 아웃사이드 히터)"
+    },
+    {
+      "sijeun": "2007-08",
+      "useung_tim": "삼성화재",
+      "useung_gamdok": "신치용",
+      "gyeonggi_gyeolgwa": "3–0",
+      "seungpae": "OOO",
+      "jun_useung_tim": "현대캐피탈",
+      "jun_useung_gamdok": "김호철",
+      "mvp": "안젤코 (삼성화재, 아포짓 스파이커)"
+    },
+    {
+      "sijeun": "2008-09",
+      "useung_tim": "삼성화재",
+      "useung_gamdok": "신치용",
+      "gyeonggi_gyeolgwa": "3–1",
+      "seungpae": "OXOO",
+      "jun_useung_tim": "현대캐피탈",
+      "jun_useung_gamdok": "김호철",
+      "mvp": "최태웅 (삼성화재, 세터)"
+    },
+    {
+      "sijeun": "2009-10",
+      "useung_tim": "삼성화재",
+      "useung_gamdok": "신치용",
+      "gyeonggi_gyeolgwa": "4–3",
+      "seungpae": "OXOOXXO",
+      "jun_useung_tim": "현대캐피탈",
+      "jun_useung_gamdok": "김호철",
+      "mvp": "가빈 (삼성화재, 아포짓 스파이커)"
+    },
+    {
+      "sijeun": "2010-11",
+      "useung_tim": "삼성화재",
+      "useung_gamdok": "신치용",
+      "gyeonggi_gyeolgwa": "4–0",
+      "seungpae": "OOOO",
+      "jun_useung_tim": "대한항공",
+      "jun_useung_gamdok": "신영철",
+      "mvp": "가빈 (삼성화재, 아포짓 스파이커)"
+    },
+    {
+      "sijeun": "2011-12",
+      "useung_tim": "삼성화재",
+      "useung_gamdok": "신치용",
+      "gyeonggi_gyeolgwa": "3–1",
+      "seungpae": "OOXO",
+      "jun_useung_tim": "대한항공",
+      "jun_useung_gamdok": "신영철",
+      "mvp": "가빈 (삼성화재, 아포짓 스파이커)"
+    },
+    {
+      "sijeun": "2012-13",
+      "useung_tim": "삼성화재",
+      "useung_gamdok": "신치용",
+      "gyeonggi_gyeolgwa": "3–0",
+      "seungpae": "OOO",
+      "jun_useung_tim": "대한항공",
+      "jun_useung_gamdok": "김종민",
+      "mvp": "레오 (삼성화재, 아웃사이드 히터)"
+    },
+    {
+      "sijeun": "2013-14",
+      "useung_tim": "삼성화재",
+      "useung_gamdok": "신치용",
+      "gyeonggi_gyeolgwa": "3–1",
+      "seungpae": "XOOO",
+      "jun_useung_tim": "현대캐피탈",
+      "jun_useung_gamdok": "김호철",
+      "mvp": "레오 (삼성화재, 아웃사이드 히터)"
+    },
+    {
+      "sijeun": "2014-15",
+      "useung_tim": "OK저축은행",
+      "useung_gamdok": "김세진",
+      "gyeonggi_gyeolgwa": "3–0",
+      "seungpae": "OOO",
+      "jun_useung_tim": "삼성화재",
+      "jun_useung_gamdok": "신치용",
+      "mvp": "송명근 (OK저축은행, 아웃사이드 히터)"
+    },
+    {
+      "sijeun": "2015-16",
+      "useung_tim": "OK저축은행",
+      "useung_gamdok": "김세진",
+      "gyeonggi_gyeolgwa": "3–1",
+      "seungpae": "OOXO",
+      "jun_useung_tim": "현대캐피탈",
+      "jun_useung_gamdok": "최태웅",
+      "mvp": "시몬 (OK저축은행, 아포짓 스파이커)"
+    },
+    {
+      "sijeun": "2016-17",
+      "useung_tim": "현대캐피탈",
+      "useung_gamdok": "최태웅",
+      "gyeonggi_gyeolgwa": "3–2",
+      "seungpae": "XOXOO",
+      "jun_useung_tim": "대한항공",
+      "jun_useung_gamdok": "박기원",
+      "mvp": "문성민 (현대캐피탈, 아포짓 스파이커)"
+    },
+    {
+      "sijeun": "2017-18",
+      "useung_tim": "대한항공",
+      "useung_gamdok": "박기원",
+      "gyeonggi_gyeolgwa": "3–1",
+      "seungpae": "XOOO",
+      "jun_useung_tim": "현대캐피탈",
+      "jun_useung_gamdok": "최태웅",
+      "mvp": "한선수 (대한항공, 세터)"
+    },
+    {
+      "sijeun": "2018-19",
+      "useung_tim": "현대캐피탈",
+      "useung_gamdok": "최태웅",
+      "gyeonggi_gyeolgwa": "3–0",
+      "seungpae": "OOO",
+      "jun_useung_tim": "대한항공",
+      "jun_useung_gamdok": "박기원",
+      "mvp": "전광인 (현대캐피탈, 아웃사이드 히터)"
+    },
+    {
+      "sijeun": "2019-20",
+      "useung_tim": "코로나19 여파로 취소",
+      "useung_gamdok": "",
+      "gyeonggi_gyeolgwa": "",
+      "seungpae": "",
+      "jun_useung_tim": "",
+      "jun_useung_gamdok": "",
+      "mvp": ""
+    },
+    {
+      "sijeun": "2020-21",
+      "useung_tim": "대한항공",
+      "useung_gamdok": "산틸리",
+      "gyeonggi_gyeolgwa": "3–2",
+      "seungpae": "XOXOO",
+      "jun_useung_tim": "우리카드",
+      "jun_useung_gamdok": "신영철",
+      "mvp": "정지석 (대한항공, 아웃사이드 히터)"
+    },
+    {
+      "sijeun": "2021-22",
+      "useung_tim": "대한항공",
+      "useung_gamdok": "틸리카이넨",
+      "gyeonggi_gyeolgwa": "2–1",
+      "seungpae": "OXO",
+      "jun_useung_tim": "KB손해보험",
+      "jun_useung_gamdok": "후인정",
+      "mvp": "링컨 (대한항공, 아포짓 스파이커)"
+    },
+    {
+      "sijeun": "2022-23",
+      "useung_tim": "대한항공",
+      "useung_gamdok": "틸리카이넨",
+      "gyeonggi_gyeolgwa": "3–0",
+      "seungpae": "OOO",
+      "jun_useung_tim": "현대캐피탈",
+      "jun_useung_gamdok": "최태웅",
+      "mvp": "한선수 (대한항공, 세터)"
+    },
+    {
+      "sijeun": "2023-24",
+      "useung_tim": "대한항공",
+      "useung_gamdok": "틸리카이넨",
+      "gyeonggi_gyeolgwa": "3–0",
+      "seungpae": "OOO",
+      "jun_useung_tim": "OK저축은행",
+      "jun_useung_gamdok": "오기노",
+      "mvp": "정지석 (대한항공, 아웃사이드 히터)"
+    },
+    {
+      "sijeun": "2024-25",
+      "useung_tim": "현대캐피탈",
+      "useung_gamdok": "블랑",
+      "gyeonggi_gyeolgwa": "3–0",
+      "seungpae": "OOO",
+      "jun_useung_tim": "대한항공",
+      "jun_useung_gamdok": "틸리카이넨",
+      "mvp": "레오 (현대캐피탈, 아웃사이드 히터)"
+    }
+  ],
+  "meta": {
+    "title": "남자 V-리그 챔피언결정전 역대 결과 - Free Download",
+    "description": "한국 프로배구 남자부 V-리그 챔피언결정전의 시즌별 우승팀·준우승팀과 감독, 시리즈 결과, 경기별 승패, 챔피언결정전 MVP (2005~2024-25 시즌, 한국어 위키백과 기준). Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "남자 V-리그 챔피언결정전 역대 결과 | ListBase",
+    "seo_description": "Download 남자 V-리그 챔피언결정전 역대 결과 — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/V-리그_챔피언결정전"
+    ]
+  }
+}

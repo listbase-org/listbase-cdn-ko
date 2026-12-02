@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-01T02:17:34.408Z",
-  "total_datasets": 619,
-  "total_records": 464383,
+  "generated": "2026-12-02T02:25:10.460Z",
+  "total_datasets": 620,
+  "total_records": 464404,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 19
+      "dataset_count": 20
     },
     {
       "id": "tech",
@@ -14089,6 +14089,35 @@
         "xlsx": {
           "name": "ko-tv-chaeneol-sports_KO.xlsx",
           "size": 9210
+        }
+      }
+    },
+    {
+      "id": "ko-vleague-namja-chaempieon-gyeoljeongjeon",
+      "name": "남자 V-리그 챔피언결정전 역대 결과",
+      "category": "sports",
+      "record_count": 21,
+      "columns": [
+        "sijeun",
+        "useung_tim",
+        "useung_gamdok",
+        "gyeonggi_gyeolgwa",
+        "seungpae",
+        "jun_useung_tim",
+        "jun_useung_gamdok",
+        "mvp"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/V-리그_챔피언결정전",
+      "updated": "2026-12",
+      "size": 8874,
+      "files": {
+        "csv": {
+          "name": "ko-vleague-namja-chaempieon-gyeoljeongjeon_KO.csv",
+          "size": 2776
+        },
+        "xlsx": {
+          "name": "ko-vleague-namja-chaempieon-gyeoljeongjeon_KO.xlsx",
+          "size": 8149
         }
       }
     },
