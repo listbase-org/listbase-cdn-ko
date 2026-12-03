@@ -1,0 +1,148 @@
+{
+  "id": "ko-gwonyeok-oesang-senteo",
+  "name": "대한민국 권역외상센터 목록",
+  "title": "대한민국 권역외상센터 목록",
+  "description": "보건복지부가 지정한 전국 권역외상센터(중증외상 전문 치료기관)의 권역, 관할 구역, 지정 병원 및 비고(해당 권역응급의료센터) 목록입니다.",
+  "category": "health",
+  "source": "https://ko.wikipedia.org/wiki/권역응급의료센터",
+  "source_url": "https://ko.wikipedia.org/wiki/권역응급의료센터",
+  "updated": "2026-12",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "gwonyeok",
+      "label": "Gwonyeok",
+      "type": "string"
+    },
+    {
+      "key": "gwanhal_guyeok",
+      "label": "Gwanhal Guyeok",
+      "type": "string"
+    },
+    {
+      "key": "jijeong_byeongwon",
+      "label": "Jijeong Byeongwon",
+      "type": "string"
+    },
+    {
+      "key": "bigo",
+      "label": "Bigo",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "gwonyeok": "서울",
+      "gwanhal_guyeok": "서울특별시",
+      "jijeong_byeongwon": "국립중앙의료원",
+      "bigo": "중앙응급의료센터"
+    },
+    {
+      "gwonyeok": "경기북부",
+      "gwanhal_guyeok": "경기북부",
+      "jijeong_byeongwon": "가톨릭대학교 의정부성모병원",
+      "bigo": "경기동북권역응급의료센터"
+    },
+    {
+      "gwonyeok": "경기남부",
+      "gwanhal_guyeok": "경기남부",
+      "jijeong_byeongwon": "아주대학교병원",
+      "bigo": "경기서남권역응급의료센터"
+    },
+    {
+      "gwonyeok": "인천",
+      "gwanhal_guyeok": "인천광역시",
+      "jijeong_byeongwon": "가천대학교 길병원",
+      "bigo": "인천권역응급의료센터"
+    },
+    {
+      "gwonyeok": "충남",
+      "gwanhal_guyeok": "충청남도",
+      "jijeong_byeongwon": "단국대학교병원",
+      "bigo": "충남천안권역응급의료센터"
+    },
+    {
+      "gwonyeok": "충북",
+      "gwanhal_guyeok": "충청북도",
+      "jijeong_byeongwon": "충북대학교병원",
+      "bigo": "충북청주권역응급의료센터"
+    },
+    {
+      "gwonyeok": "대전",
+      "gwanhal_guyeok": "대전광역시, 세종특별자치시",
+      "jijeong_byeongwon": "대전을지대학교병원",
+      "bigo": "대전지역응급의료센터"
+    },
+    {
+      "gwonyeok": "전북",
+      "gwanhal_guyeok": "전북특별자치도",
+      "jijeong_byeongwon": "원광대학교병원",
+      "bigo": "전북익산권역응급의료센터"
+    },
+    {
+      "gwonyeok": "전남",
+      "gwanhal_guyeok": "전라남도",
+      "jijeong_byeongwon": "목포한국병원",
+      "bigo": "전남목포권역응급의료센터"
+    },
+    {
+      "gwonyeok": "광주",
+      "gwanhal_guyeok": "광주광역시",
+      "jijeong_byeongwon": "전남대학교병원",
+      "bigo": "광주권역응급의료센터"
+    },
+    {
+      "gwonyeok": "강원",
+      "gwanhal_guyeok": "강원특별자치도",
+      "jijeong_byeongwon": "연세대학교 원주세브란스기독병원",
+      "bigo": "원주충주권역응급의료센터"
+    },
+    {
+      "gwonyeok": "경북",
+      "gwanhal_guyeok": "경상북도",
+      "jijeong_byeongwon": "안동병원",
+      "bigo": "경북안동권역응급의료센터"
+    },
+    {
+      "gwonyeok": "경남",
+      "gwanhal_guyeok": "경상남도",
+      "jijeong_byeongwon": "경상국립대학교병원",
+      "bigo": "경남진주권역응급의료센터"
+    },
+    {
+      "gwonyeok": "대구",
+      "gwanhal_guyeok": "대구광역시",
+      "jijeong_byeongwon": "경북대학교병원",
+      "bigo": "대구권역응급의료센터"
+    },
+    {
+      "gwonyeok": "울산",
+      "gwanhal_guyeok": "울산광역시",
+      "jijeong_byeongwon": "울산대학교병원",
+      "bigo": "울산권역응급의료센터"
+    },
+    {
+      "gwonyeok": "부산",
+      "gwanhal_guyeok": "부산광역시",
+      "jijeong_byeongwon": "부산대학교병원",
+      "bigo": "부산지역응급의료센터"
+    },
+    {
+      "gwonyeok": "제주",
+      "gwanhal_guyeok": "제주특별자치도",
+      "jijeong_byeongwon": "제주한라병원",
+      "bigo": "제주권역응급의료센터"
+    }
+  ],
+  "meta": {
+    "title": "대한민국 권역외상센터 목록 - Free Download",
+    "description": "보건복지부가 지정한 전국 권역외상센터(중증외상 전문 치료기관)의 권역, 관할 구역, 지정 병원 및 비고(해당 권역응급의료센터) 목록입니다. Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "대한민국 권역외상센터 목록 | ListBase",
+    "seo_description": "Download 대한민국 권역외상센터 목록 — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/권역응급의료센터"
+    ]
+  }
+}

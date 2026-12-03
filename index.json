@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-02T02:25:10.460Z",
-  "total_datasets": 620,
-  "total_records": 464404,
+  "generated": "2026-12-03T02:22:40.560Z",
+  "total_datasets": 621,
+  "total_records": 464421,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "history",
@@ -8044,6 +8044,31 @@
         "xlsx": {
           "name": "ko-gwonyeok-eunggeup-uiryo-senteo_KO.xlsx",
           "size": 8876
+        }
+      }
+    },
+    {
+      "id": "ko-gwonyeok-oesang-senteo",
+      "name": "대한민국 권역외상센터 목록",
+      "category": "health",
+      "record_count": 17,
+      "columns": [
+        "gwonyeok",
+        "gwanhal_guyeok",
+        "jijeong_byeongwon",
+        "bigo"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/권역응급의료센터",
+      "updated": "2026-12",
+      "size": 4988,
+      "files": {
+        "csv": {
+          "name": "ko-gwonyeok-oesang-senteo_KO.csv",
+          "size": 1610
+        },
+        "xlsx": {
+          "name": "ko-gwonyeok-oesang-senteo_KO.xlsx",
+          "size": 7596
         }
       }
     },
