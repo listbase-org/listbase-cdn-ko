@@ -1,0 +1,268 @@
+{
+  "id": "ko-hangugeosik-yeongeo-konglish",
+  "name": "한국어식 영어(콩글리시) 단어 목록",
+  "title": "한국어식 영어(콩글리시) 단어 목록",
+  "description": "한국에서 만들어졌거나 다른 언어를 거쳐 들어와 영어권과 다르게 쓰이는 한국어식 영어(콩글리시) 단어와 원어 표기, 유형, 설명 목록입니다.",
+  "category": "language",
+  "source": "https://ko.wikipedia.org/wiki/한국어식_영어",
+  "source_url": "https://ko.wikipedia.org/wiki/한국어식_영어",
+  "updated": "2026-12",
+  "record_count": 37,
+  "columns": [
+    {
+      "key": "daneo",
+      "label": "Daneo",
+      "type": "string"
+    },
+    {
+      "key": "wono_pyogi",
+      "label": "Wono Pyogi",
+      "type": "string"
+    },
+    {
+      "key": "yuhyeong",
+      "label": "Yuhyeong",
+      "type": "string"
+    },
+    {
+      "key": "seolmyeong",
+      "label": "Seolmyeong",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "daneo": "룸미러",
+      "wono_pyogi": "room mirror",
+      "yuhyeong": "비유럽 언어를 거쳐서 온 말",
+      "seolmyeong": ""
+    },
+    {
+      "daneo": "리모컨",
+      "wono_pyogi": "remocon",
+      "yuhyeong": "비유럽 언어를 거쳐서 온 말",
+      "seolmyeong": ""
+    },
+    {
+      "daneo": "미니 앨범",
+      "wono_pyogi": "mini album",
+      "yuhyeong": "비유럽 언어를 거쳐서 온 말",
+      "seolmyeong": ""
+    },
+    {
+      "daneo": "미싱",
+      "wono_pyogi": "",
+      "yuhyeong": "비유럽 언어를 거쳐서 온 말",
+      "seolmyeong": ""
+    },
+    {
+      "daneo": "백미러",
+      "wono_pyogi": "back mirror",
+      "yuhyeong": "비유럽 언어를 거쳐서 온 말",
+      "seolmyeong": ""
+    },
+    {
+      "daneo": "아파트",
+      "wono_pyogi": "apart",
+      "yuhyeong": "비유럽 언어를 거쳐서 온 말",
+      "seolmyeong": ""
+    },
+    {
+      "daneo": "와이셔츠",
+      "wono_pyogi": "",
+      "yuhyeong": "비유럽 언어를 거쳐서 온 말",
+      "seolmyeong": ""
+    },
+    {
+      "daneo": "오토바이",
+      "wono_pyogi": "",
+      "yuhyeong": "비유럽 언어를 거쳐서 온 말",
+      "seolmyeong": ""
+    },
+    {
+      "daneo": "원룸",
+      "wono_pyogi": "one room",
+      "yuhyeong": "비유럽 언어를 거쳐서 온 말",
+      "seolmyeong": ""
+    },
+    {
+      "daneo": "커닝",
+      "wono_pyogi": "cunning",
+      "yuhyeong": "비유럽 언어를 거쳐서 온 말",
+      "seolmyeong": ""
+    },
+    {
+      "daneo": "피규어",
+      "wono_pyogi": "figure",
+      "yuhyeong": "비유럽 언어를 거쳐서 온 말",
+      "seolmyeong": ""
+    },
+    {
+      "daneo": "핸들",
+      "wono_pyogi": "handle",
+      "yuhyeong": "비유럽 언어를 거쳐서 온 말",
+      "seolmyeong": ""
+    },
+    {
+      "daneo": "탤런트",
+      "wono_pyogi": "talent",
+      "yuhyeong": "영국식/미국식 영어가 아닌 말",
+      "seolmyeong": ""
+    },
+    {
+      "daneo": "핸드폰",
+      "wono_pyogi": "hand phone, 간단히 핸디(handy)",
+      "yuhyeong": "영국식/미국식 영어가 아닌 말",
+      "seolmyeong": ""
+    },
+    {
+      "daneo": "호치키스",
+      "wono_pyogi": "Hotchkiss",
+      "yuhyeong": "특정 회사의 상품명이 보통 명사가 된 경우",
+      "seolmyeong": "스테이플러를 의미하는데 상표에서 온 말이다."
+    },
+    {
+      "daneo": "봉고",
+      "wono_pyogi": "Bongo",
+      "yuhyeong": "특정 회사의 상품명이 보통 명사가 된 경우",
+      "seolmyeong": "기아자동차의 봉고에서 왔다. 봉고는 아프리카에서 유래한 손으로 치는 북이다. 대한민국에서는 승합차를 의미한다."
+    },
+    {
+      "daneo": "지프",
+      "wono_pyogi": "Jeep",
+      "yuhyeong": "특정 회사의 상품명이 보통 명사가 된 경우",
+      "seolmyeong": "SUV 전문 회사명인 지프의 이름에서 온 말이다."
+    },
+    {
+      "daneo": "클랙슨, 클락션",
+      "wono_pyogi": "Klaxon",
+      "yuhyeong": "특정 회사의 상품명이 보통 명사가 된 경우",
+      "seolmyeong": "자동차의 경적을 의미한다. 1930년대 미국 경적제조회사의 상표이다. 미국 영어로는 horn이라고 한다."
+    },
+    {
+      "daneo": "바바리 코트",
+      "wono_pyogi": "Burberry coat",
+      "yuhyeong": "특정 회사의 상품명이 보통 명사가 된 경우",
+      "seolmyeong": "주로 봄과 가을에 입는 코트로, 영국의 버버리 회사의 제품 이름에서 유래한다. 영어로는 trench coat라고 한다."
+    },
+    {
+      "daneo": "포크레인",
+      "wono_pyogi": "Poclain",
+      "yuhyeong": "특정 회사의 상품명이 보통 명사가 된 경우",
+      "seolmyeong": "대한민국에 최초 도입된 굴삭기의 프랑스 기업 이름에서 유래했다. 영어로는 excavator라 부른다."
+    },
+    {
+      "daneo": "MR",
+      "wono_pyogi": "Music Recorded",
+      "yuhyeong": "특정 회사의 상품명이 보통 명사가 된 경우",
+      "seolmyeong": "노래에서 보컬을 제외한 반주를 일컫는 말로, TJ미디어의 반주기 상표 이름에서 온 말이다. 영어권에서는 \"instrumental\"로 칭하며, 한국에서도 음반에는 대개 inst., instrumental로 표기한다. 한편, 일본에서는 \"off vocal\"이라는 표기를 사용하기도 한다."
+    },
+    {
+      "daneo": "콜라",
+      "wono_pyogi": "",
+      "yuhyeong": "특정 회사의 상품명이 보통 명사가 된 경우",
+      "seolmyeong": "원래는 코카콜라 컴퍼니만 사용하는 용어였다. 동양에서 말하는 콜라는 원래 라틴 계열의 언어로 cocon이나 coca, 영어로 coke이며, 코카콜라의 \"코카\"는 콜라나무의 열매 \"coca\"이다."
+    },
+    {
+      "daneo": "맨투맨",
+      "wono_pyogi": "",
+      "yuhyeong": "특정 회사의 상품명이 보통 명사가 된 경우",
+      "seolmyeong": ""
+    },
+    {
+      "daneo": "개그맨 / 개그우먼",
+      "wono_pyogi": "gagman / gagwoman",
+      "yuhyeong": "한국에서 발생한 단어",
+      "seolmyeong": ""
+    },
+    {
+      "daneo": "디카",
+      "wono_pyogi": "dica ← digital camera",
+      "yuhyeong": "한국에서 발생한 단어",
+      "seolmyeong": ""
+    },
+    {
+      "daneo": "랜덤박스",
+      "wono_pyogi": "random box",
+      "yuhyeong": "한국에서 발생한 단어",
+      "seolmyeong": ""
+    },
+    {
+      "daneo": "셀프카메라",
+      "wono_pyogi": "self camera",
+      "yuhyeong": "한국에서 발생한 단어",
+      "seolmyeong": ""
+    },
+    {
+      "daneo": "오피스텔",
+      "wono_pyogi": "officetel = office + hotel",
+      "yuhyeong": "한국에서 발생한 단어",
+      "seolmyeong": ""
+    },
+    {
+      "daneo": "웹툰",
+      "wono_pyogi": "webtoon = web + cartoon",
+      "yuhyeong": "한국에서 발생한 단어",
+      "seolmyeong": ""
+    },
+    {
+      "daneo": "키덜트",
+      "wono_pyogi": "kidult",
+      "yuhyeong": "한국에서 발생한 단어",
+      "seolmyeong": ""
+    },
+    {
+      "daneo": "포켓볼",
+      "wono_pyogi": "pocket ball",
+      "yuhyeong": "한국에서 발생한 단어",
+      "seolmyeong": ""
+    },
+    {
+      "daneo": "미라",
+      "wono_pyogi": "",
+      "yuhyeong": "영어 이외의 유럽어에서 온 말",
+      "seolmyeong": "썩지 않게 보존해 놓은 시체를 의미하는 말로, 과거에 이를 만들 때 쓰던 몰약을 뜻하는 포르투갈어 ‘mirra’에서 온 말이며, 이에 해당하는 영어 단어는 ‘myrrh’이다. 한국어로 미라라 부르는 것을 포르투갈어와 영어로는 각각 ‘múmia’와 ‘mummy’로 부른다."
+    },
+    {
+      "daneo": "스포이트",
+      "wono_pyogi": "",
+      "yuhyeong": "영어 이외의 유럽어에서 온 말",
+      "seolmyeong": "작은 양의 액체를 옮기는 데에 쓰는 실험 도구를 의미하는 말로, 주사기를 뜻하는 네덜란드어 ‘spuit’에서 온 말이다. 한국어로 스포이트라고 부르는 것을 영어로는 ‘pipette’로 부른다."
+    },
+    {
+      "daneo": "아르바이트",
+      "wono_pyogi": "",
+      "yuhyeong": "영어 이외의 유럽어에서 온 말",
+      "seolmyeong": "일, 특히 정규직 노동이라는 뜻의 독일어 ‘Arbeit’라는 단어에서 왔는데, 한국에서는 시간제로 일하는 것을 의미한다. 영어로는 ‘part-time job’이다. 최근 이를 ‘알바’로 줄여 부르는 현상도 있다."
+    },
+    {
+      "daneo": "프로(%)",
+      "wono_pyogi": "",
+      "yuhyeong": "영어 이외의 유럽어에서 온 말",
+      "seolmyeong": "‘percent’의 뜻을 가진 용어의 네덜란드어는 프로센트(procent)인데, 이 말을 축약형으로 사용해서 프로가 되었다고 한다."
+    },
+    {
+      "daneo": "호프집",
+      "wono_pyogi": "",
+      "yuhyeong": "영어 이외의 유럽어에서 온 말",
+      "seolmyeong": "‘생맥주 마시는 술집’을 의미하는 호프는 독일어 ‘Hof’에서 왔는데, 본디 뜻은 ‘마당’, ‘뜰’이며, 농장은 원래 뜻이 아니라 독어에서도 2차적인 뜻이다."
+    },
+    {
+      "daneo": "텔레비전(티비)",
+      "wono_pyogi": "",
+      "yuhyeong": "외래어",
+      "seolmyeong": "television 및 그 약어 TV에서 온 말로 v 발음이 b와 비슷한 발음으로 바뀌고, 강세가 한국어식으로 바뀌어서 사용된다. 과거에 티브이라고 불렀던 이유도 v발음을 b와 구분하기 위해 사용된 표현이다."
+    }
+  ],
+  "meta": {
+    "title": "한국어식 영어(콩글리시) 단어 목록 - Free Download",
+    "description": "한국에서 만들어졌거나 다른 언어를 거쳐 들어와 영어권과 다르게 쓰이는 한국어식 영어(콩글리시) 단어와 원어 표기, 유형, 설명 목록입니다. Contains 37 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "한국어식 영어(콩글리시) 단어 목록 | ListBase",
+    "seo_description": "Download 한국어식 영어(콩글리시) 단어 목록 — 37 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 37 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/한국어식_영어"
+    ]
+  }
+}

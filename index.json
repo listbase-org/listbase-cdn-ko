@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-04T02:17:47.516Z",
-  "total_datasets": 622,
-  "total_records": 464652,
+  "generated": "2026-12-04T02:17:56.052Z",
+  "total_datasets": 623,
+  "total_records": 464689,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "law",
@@ -8843,6 +8843,31 @@
         "xlsx": {
           "name": "ko-hangugeo-yangsusa_KO.xlsx",
           "size": 8107
+        }
+      }
+    },
+    {
+      "id": "ko-hangugeosik-yeongeo-konglish",
+      "name": "한국어식 영어(콩글리시) 단어 목록",
+      "category": "language",
+      "record_count": 37,
+      "columns": [
+        "daneo",
+        "wono_pyogi",
+        "yuhyeong",
+        "seolmyeong"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/한국어식_영어",
+      "updated": "2026-12",
+      "size": 10381,
+      "files": {
+        "csv": {
+          "name": "ko-hangugeosik-yeongeo-konglish_KO.csv",
+          "size": 5365
+        },
+        "xlsx": {
+          "name": "ko-hangugeosik-yeongeo-konglish_KO.xlsx",
+          "size": 9484
         }
       }
     },
