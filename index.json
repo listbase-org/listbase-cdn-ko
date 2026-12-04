@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-03T02:22:40.560Z",
-  "total_datasets": 621,
-  "total_records": 464421,
+  "generated": "2026-12-04T02:17:47.516Z",
+  "total_datasets": 622,
+  "total_records": 464652,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 19
+      "dataset_count": 20
     },
     {
       "id": "economy",
@@ -651,6 +651,36 @@
         "xlsx": {
           "name": "ko-gukbo-1960nyeondae_KO.xlsx",
           "size": 19318
+        }
+      }
+    },
+    {
+      "id": "ko-gukbo-1970-2020nyeondae",
+      "name": "대한민국의 국보 (1970~2020년대 지정)",
+      "category": "culture",
+      "record_count": 231,
+      "columns": [
+        "beonho",
+        "myeongching",
+        "hanja",
+        "yeongmun",
+        "sojaeji",
+        "gwallija",
+        "jijeongil",
+        "jijeong_byeongyeong",
+        "jijeong_sigi"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/대한민국의_국보_(1970년대)",
+      "updated": "2026-12",
+      "size": 113589,
+      "files": {
+        "csv": {
+          "name": "ko-gukbo-1970-2020nyeondae_KO.csv",
+          "size": 66069
+        },
+        "xlsx": {
+          "name": "ko-gukbo-1970-2020nyeondae_KO.xlsx",
+          "size": 33099
         }
       }
     },
