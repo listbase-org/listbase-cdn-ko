@@ -1,0 +1,1642 @@
+{
+  "id": "ko-6-25-jeonjaeng-jeontu",
+  "name": "6·25 전쟁 전투 목록",
+  "title": "6·25 전쟁 전투 목록",
+  "description": "6·25 전쟁(한국 전쟁, 1950~1953년) 중 벌어진 주요 전투와 작전을 시작 연도·월별로 정리한 목록으로, 각 전투의 기간을 포함한다.",
+  "category": "history",
+  "source": "https://ko.wikipedia.org/wiki/6.25_전쟁_전투_목록",
+  "source_url": "https://ko.wikipedia.org/wiki/6.25_전쟁_전투_목록",
+  "updated": "2026-12",
+  "record_count": 266,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "start_year",
+      "label": "Start Year",
+      "type": "string"
+    },
+    {
+      "key": "start_month",
+      "label": "Start Month",
+      "type": "string"
+    },
+    {
+      "key": "period",
+      "label": "Period",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "개성, 문산 전투",
+      "start_year": "1950년",
+      "start_month": "6월",
+      "period": "6월 25일 ~ 6월 26일"
+    },
+    {
+      "name": "고랑포 전투",
+      "start_year": "1950년",
+      "start_month": "6월",
+      "period": "6월 25일 ~ 6월 26일"
+    },
+    {
+      "name": "동두천 전투",
+      "start_year": "1950년",
+      "start_month": "6월",
+      "period": "6월 26일"
+    },
+    {
+      "name": "포천 전투",
+      "start_year": "1950년",
+      "start_month": "6월",
+      "period": "6월 26일"
+    },
+    {
+      "name": "춘천 및 홍천 전투",
+      "start_year": "1950년",
+      "start_month": "6월",
+      "period": "6월 25일 ~ 6월 30일"
+    },
+    {
+      "name": "강릉 전투",
+      "start_year": "1950년",
+      "start_month": "6월",
+      "period": "6월 25일 ~ 6월 27일 주문진항 해전: 7월 2일"
+    },
+    {
+      "name": "주문진항 해전",
+      "start_year": "1950년",
+      "start_month": "6월",
+      "period": "7월 2일"
+    },
+    {
+      "name": "옹진 반도 전투",
+      "start_year": "1950년",
+      "start_month": "6월",
+      "period": "6월 25일 ~ 6월 26일"
+    },
+    {
+      "name": "김포 반도 전투",
+      "start_year": "1950년",
+      "start_month": "6월",
+      "period": "6월 25일 ~ 6월 28일"
+    },
+    {
+      "name": "옥계 전투",
+      "start_year": "1950년",
+      "start_month": "6월",
+      "period": "6월 25일"
+    },
+    {
+      "name": "대한해협 해전",
+      "start_year": "1950년",
+      "start_month": "6월",
+      "period": "6월 25일 ~ 6월 26일"
+    },
+    {
+      "name": "의정부 전투",
+      "start_year": "1950년",
+      "start_month": "6월",
+      "period": "6월 25일 ~ 6월 26일"
+    },
+    {
+      "name": "내촌-태릉 전투",
+      "start_year": "1950년",
+      "start_month": "6월",
+      "period": "6월 26일 ~ 6월 28일"
+    },
+    {
+      "name": "봉일천 전투",
+      "start_year": "1950년",
+      "start_month": "6월",
+      "period": "6월 26일 ~ 6월 27일"
+    },
+    {
+      "name": "창동 전투",
+      "start_year": "1950년",
+      "start_month": "6월",
+      "period": "6월 27일 ~ 6월 28일"
+    },
+    {
+      "name": "미아리 전투",
+      "start_year": "1950년",
+      "start_month": "6월",
+      "period": "6월 27일 ~ 6월 28일"
+    },
+    {
+      "name": "행주도하 작전",
+      "start_year": "1950년",
+      "start_month": "6월",
+      "period": "6월 27일 ~ 6월 28일"
+    },
+    {
+      "name": "한강 전투",
+      "start_year": "1950년",
+      "start_month": "6월",
+      "period": "6월 28일 ~ 7월 3일"
+    },
+    {
+      "name": "오류동 전투",
+      "start_year": "1950년",
+      "start_month": "6월",
+      "period": "6월 29일 ~ 7월 3일"
+    },
+    {
+      "name": "신사동-과천 전투",
+      "start_year": "1950년",
+      "start_month": "6월",
+      "period": "6월 28일 ~ 7월 3일"
+    },
+    {
+      "name": "울진-평해 전투",
+      "start_year": "1950년",
+      "start_month": "6월",
+      "period": "6월 29일 ~ 7월 1일"
+    },
+    {
+      "name": "시흥-안양-수원 전투",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 3일 ~ 7월 4일"
+    },
+    {
+      "name": "오산 전투",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 5일"
+    },
+    {
+      "name": "평택 전투",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 5일 ~ 7월 12일"
+    },
+    {
+      "name": "무극리 전투",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 4일 ~ 7월 10일"
+    },
+    {
+      "name": "동락리 전투",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 5일 ~ 7월 10일"
+    },
+    {
+      "name": "진천 전투",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 5일 ~ 7월 10일"
+    },
+    {
+      "name": "충주-수안보 전투",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 7일 ~ 7월 9일"
+    },
+    {
+      "name": "천안 전투",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 7일 ~ 7월 9일"
+    },
+    {
+      "name": "단양 전투",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 8일 ~ 7월 12일"
+    },
+    {
+      "name": "전의-조치원 전투",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 9일 ~ 7월 11일"
+    },
+    {
+      "name": "구암산 전투",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 10일 ~ 7월 15일"
+    },
+    {
+      "name": "포항 상륙 작전",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 10일 ~ 7월 19일"
+    },
+    {
+      "name": "청주 전투",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 14일 ~ 7월 16일"
+    },
+    {
+      "name": "공주-대평리 전투",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 13일 ~ 7월 16일"
+    },
+    {
+      "name": "이화령-문경 전투",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 13일 ~ 7월 17일"
+    },
+    {
+      "name": "점촌 전투",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 13일 ~ 7월 17일"
+    },
+    {
+      "name": "장항-군산-이리 전투",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 16일 ~ 7월 19일"
+    },
+    {
+      "name": "대전 전투",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 17일 ~ 7월 20일"
+    },
+    {
+      "name": "화령장 전투",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 17일 ~ 7월 25일"
+    },
+    {
+      "name": "영강 전투",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 17일 ~ 7월 30일"
+    },
+    {
+      "name": "원산 정류소 폭격 작전",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 18일"
+    },
+    {
+      "name": "정읍-장성-광주 전투",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 20일 ~ 7월 23일"
+    },
+    {
+      "name": "전주-임실-남원 전투",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 20일 ~ 7월 24일"
+    },
+    {
+      "name": "영덕-포항 전투",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 20일 ~ 7월 22일"
+    },
+    {
+      "name": "영덕-강구 전투",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 22일 ~ 8월 9일"
+    },
+    {
+      "name": "상주 전투",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 22일 ~ 7월 31일"
+    },
+    {
+      "name": "거창 전투",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 24일 ~ 7월 27일"
+    },
+    {
+      "name": "하동 전투",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 25일 ~ 7월 31일"
+    },
+    {
+      "name": "진주 전투",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 25일 ~ 7월 31일"
+    },
+    {
+      "name": "함창 전투",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 26일 ~ 7월 29일"
+    },
+    {
+      "name": "함창-안의 전투",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 26일 ~ 7월 28일"
+    },
+    {
+      "name": "청송 전투",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 28일 ~ 8월 5일"
+    },
+    {
+      "name": "김천 전투",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 29일 ~ 7월 31일"
+    },
+    {
+      "name": "안동 전투",
+      "start_year": "1950년",
+      "start_month": "7월",
+      "period": "7월 30일 ~ 8월 1일"
+    },
+    {
+      "name": "낙동강 방어선 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "7월 말"
+    },
+    {
+      "name": "합천-권빈리 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "7월 31일 ~ 8월 3일"
+    },
+    {
+      "name": "의성 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "8월 1일 ~ 8월 13일"
+    },
+    {
+      "name": "의성 용기동 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "8월 1일 ~ 8월 13일"
+    },
+    {
+      "name": "진동리 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "8월 3일 ~ 8월 4일"
+    },
+    {
+      "name": "낙정-해평 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "8월 3일 ~ 8월 12일"
+    },
+    {
+      "name": "다부동 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "8월 3일 ~ 9월 22일"
+    },
+    {
+      "name": "마산 정찰 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "8월 3일 ~ 8월 13일"
+    },
+    {
+      "name": "킨 특수임무부대 반격 작전",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "8월 6일 ~ 8월 12일"
+    },
+    {
+      "name": "창녕-영산 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "8월 6일 ~ 8월 18일"
+    },
+    {
+      "name": "안강-기계 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "8월 9일 ~ 8월 18일"
+    },
+    {
+      "name": "장사동-독석동 철수 작전",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "8월 10일 ~ 8월 17일"
+    },
+    {
+      "name": "포항지구 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "8월 10일 ~ 8월 19일"
+    },
+    {
+      "name": "포항여중 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "8월 11일"
+    },
+    {
+      "name": "보현산 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "8월 13일 ~ 9월 4일"
+    },
+    {
+      "name": "왜관 전면 융단폭격작전",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "8월 14일 ~ 8월 17일"
+    },
+    {
+      "name": "군의-의흥 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "8월 13일 ~ 8월 29일"
+    },
+    {
+      "name": "수암산-유학산 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "8월 13일 ~ 8월 30일"
+    },
+    {
+      "name": "포남 328고지 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "8월 14일 ~ 8월 30일"
+    },
+    {
+      "name": "포항 탈환 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "8월 15일 ~ 8월 30일"
+    },
+    {
+      "name": "덕적도-영흥도 확보 작전",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "8월 15일 ~ 8월 24일"
+    },
+    {
+      "name": "통영 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "8월 17일 ~ 8월 19일"
+    },
+    {
+      "name": "통영 원문고개 방어 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "8월 19일 ~ 9월 11일"
+    },
+    {
+      "name": "비학산 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "8월 18일 ~ 8월 25일"
+    },
+    {
+      "name": "천평 계곡 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "8월 21일"
+    },
+    {
+      "name": "경주 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "8월 27일 ~ 9월 15일"
+    },
+    {
+      "name": "신녕 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "8월 30일 ~ 9월 15일 신녕 조림산 전투: 8월 30일 ~ 9월 4일"
+    },
+    {
+      "name": "신녕 조림산 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "8월 30일 ~ 9월 4일"
+    },
+    {
+      "name": "가산 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "8월 31일 ~ 9월 4일"
+    },
+    {
+      "name": "창녕 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "8월 31일 ~ 9월 9일"
+    },
+    {
+      "name": "마산 서측방 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "8월 31일 ~ 9월 6일"
+    },
+    {
+      "name": "영산 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "9월 1일 ~ 9월 6일"
+    },
+    {
+      "name": "영천 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "9월 2일 ~ 9월 12일"
+    },
+    {
+      "name": "팔공산 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "9월 5일 ~ 9월 15일"
+    },
+    {
+      "name": "호명리 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "9월 5일 ~ 9월 9일"
+    },
+    {
+      "name": "형산강 방어 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "9월 5일 ~ 9월 13일"
+    },
+    {
+      "name": "곤제봉 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "9월 6일 ~ 9월 13일"
+    },
+    {
+      "name": "홍계동 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "9월 6일 ~ 9월 13일"
+    },
+    {
+      "name": "인천 상륙 작전",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "9월 10일 ~ 9월20일"
+    },
+    {
+      "name": "장사동 상륙 작전",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "9월 14일"
+    },
+    {
+      "name": "포항 반격 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "9월 14일 ~ 9월 22일"
+    },
+    {
+      "name": "안강-기계 반격 전투",
+      "start_year": "1950년",
+      "start_month": "8월",
+      "period": "9월 13일 ~ 9월"
+    },
+    {
+      "name": "신녕-조림산 반격 전투",
+      "start_year": "1950년",
+      "start_month": "9월",
+      "period": "9월 15일 ~ 9월 22일"
+    },
+    {
+      "name": "가산, 팔공산-청주 진격 전투",
+      "start_year": "1950년",
+      "start_month": "9월",
+      "period": "9월 16일 ~ 10월 5일"
+    },
+    {
+      "name": "경인가도 진격 전투",
+      "start_year": "1950년",
+      "start_month": "9월",
+      "period": "9월 16일 ~ 9월 17일"
+    },
+    {
+      "name": "포항-흥해 전투",
+      "start_year": "1950년",
+      "start_month": "9월",
+      "period": "9월 17일 ~ 9월 22일"
+    },
+    {
+      "name": "안강-38선 진격 전투",
+      "start_year": "1950년",
+      "start_month": "9월",
+      "period": "9월 16일 ~ 9월 30일"
+    },
+    {
+      "name": "청송-논산 진격 전투",
+      "start_year": "1950년",
+      "start_month": "9월",
+      "period": "9월 16일 ~ 9월 29일"
+    },
+    {
+      "name": "마산-군산 진격 전투",
+      "start_year": "1950년",
+      "start_month": "9월",
+      "period": "9월 16일 ~ 9월 30일"
+    },
+    {
+      "name": "왜관 탈환 전투",
+      "start_year": "1950년",
+      "start_month": "9월",
+      "period": "9월 18일 ~ 9월 20일"
+    },
+    {
+      "name": "왜관-대전 진격 전투",
+      "start_year": "1950년",
+      "start_month": "9월",
+      "period": "9월 18일 ~ 9월 28일"
+    },
+    {
+      "name": "구산동-의성 진격 전투",
+      "start_year": "1950년",
+      "start_month": "9월",
+      "period": "9월 20일 ~ 9월 24일"
+    },
+    {
+      "name": "경주-서울 진격 전투",
+      "start_year": "1950년",
+      "start_month": "9월",
+      "period": "9월 21일 ~ 10월 7일"
+    },
+    {
+      "name": "울진-38선 진격 전투",
+      "start_year": "1950년",
+      "start_month": "9월",
+      "period": "9월 21일 ~ 9월 29일"
+    },
+    {
+      "name": "서울 수복 전투",
+      "start_year": "1950년",
+      "start_month": "9월",
+      "period": "9월 18일 ~ 9월 28일 282고지 전투 신리-김포 전투: 9월 18일 ~ 9월 21일 영등포 전투: 9월 19일 ~ 9월 22일 행주 한강 도하 작전: 9월 19일 ~ 9월 21일 연희고지 전투: 9월 21일 ~ 9월 24일 104고지 전투: 9월 21일 ~ 9월 22일 서빙고 도하 작전: 9월 25일 ~ 9월 26일 서울 시가 전투: 9월 25일 ~ 9월 28일"
+    },
+    {
+      "name": "282고지 전투",
+      "start_year": "1950년",
+      "start_month": "9월",
+      "period": ""
+    },
+    {
+      "name": "신리-김포 전투",
+      "start_year": "1950년",
+      "start_month": "9월",
+      "period": "9월 18일 ~ 9월 21일"
+    },
+    {
+      "name": "영등포 전투",
+      "start_year": "1950년",
+      "start_month": "9월",
+      "period": "9월 19일 ~ 9월 22일"
+    },
+    {
+      "name": "행주 한강 도하 작전",
+      "start_year": "1950년",
+      "start_month": "9월",
+      "period": "9월 19일 ~ 9월 21일"
+    },
+    {
+      "name": "연희고지 전투",
+      "start_year": "1950년",
+      "start_month": "9월",
+      "period": "9월 21일 ~ 9월 24일"
+    },
+    {
+      "name": "104고지 전투",
+      "start_year": "1950년",
+      "start_month": "9월",
+      "period": "9월 21일 ~ 9월 22일"
+    },
+    {
+      "name": "서빙고 도하 작전",
+      "start_year": "1950년",
+      "start_month": "9월",
+      "period": "9월 25일 ~ 9월 26일"
+    },
+    {
+      "name": "서울 시가 전투",
+      "start_year": "1950년",
+      "start_month": "9월",
+      "period": "9월 25일 ~ 9월 28일"
+    },
+    {
+      "name": "안동-영주-단양 진격 전투",
+      "start_year": "1950년",
+      "start_month": "9월",
+      "period": "9월 22일 ~ 9월 29일"
+    },
+    {
+      "name": "청하-울진 진격 전투",
+      "start_year": "1950년",
+      "start_month": "9월",
+      "period": "9월 22일 ~ 9월 27일"
+    },
+    {
+      "name": "다부동-개성 진격 전투",
+      "start_year": "1950년",
+      "start_month": "9월",
+      "period": "9월 23일 ~ 10월 17일"
+    },
+    {
+      "name": "북한강 전투",
+      "start_year": "1950년",
+      "start_month": "9월",
+      "period": "9월 29일 ~ 10월 7일"
+    },
+    {
+      "name": "의정부 탈환 전투",
+      "start_year": "1950년",
+      "start_month": "9월",
+      "period": "9월 29일 ~ 10월 3일"
+    },
+    {
+      "name": "양평-연천 진격 전투",
+      "start_year": "1950년",
+      "start_month": "9월",
+      "period": "9월 30일 ~ 10월 10일"
+    },
+    {
+      "name": "원주-횡성-춘천 진격 전투",
+      "start_year": "1950년",
+      "start_month": "9월",
+      "period": "9월 30일 ~ 10월 6일"
+    },
+    {
+      "name": "38선 돌파 작전",
+      "start_year": "1950년",
+      "start_month": "10월",
+      "period": "10월 1일 ~ 10월 15일"
+    },
+    {
+      "name": "양양-간성 진격 전투",
+      "start_year": "1950년",
+      "start_month": "10월",
+      "period": "10월 1일 ~ 10월 3일"
+    },
+    {
+      "name": "양구-신고산-안변 진격 전투",
+      "start_year": "1950년",
+      "start_month": "10월",
+      "period": "10월 1일 ~ 10월 9일"
+    },
+    {
+      "name": "고성-고저 진격 전투",
+      "start_year": "1950년",
+      "start_month": "10월",
+      "period": "10월 4일 ~ 10월 7일"
+    },
+    {
+      "name": "원산 전투",
+      "start_year": "1950년",
+      "start_month": "10월",
+      "period": "10월 8일 ~ 10월 15일"
+    },
+    {
+      "name": "금천-사리원-황주 진격 전투",
+      "start_year": "1950년",
+      "start_month": "10월",
+      "period": "10월 9일 ~ 10월 17일"
+    },
+    {
+      "name": "철원-곡산 진격 전투",
+      "start_year": "1950년",
+      "start_month": "10월",
+      "period": "10월 9일 ~ 10월 18일"
+    },
+    {
+      "name": "영흥만 소해작전",
+      "start_year": "1950년",
+      "start_month": "10월",
+      "period": "10월 10일 ~ 10월 25일"
+    },
+    {
+      "name": "원산 상륙 작전",
+      "start_year": "1950년",
+      "start_month": "10월",
+      "period": "10월 10일 ~ 10월 14일"
+    },
+    {
+      "name": "구화-시변-율리 진격 전투",
+      "start_year": "1950년",
+      "start_month": "10월",
+      "period": "10월 11일 ~ 10월 17일"
+    },
+    {
+      "name": "금천 전투",
+      "start_year": "1950년",
+      "start_month": "10월",
+      "period": "10월 12일 ~ 10월 14일"
+    },
+    {
+      "name": "신고산-원산-양덕 진격 전투",
+      "start_year": "1950년",
+      "start_month": "10월",
+      "period": "10월 14일 ~ 10월 19일"
+    },
+    {
+      "name": "영흥-함흥-성진 진격 전투",
+      "start_year": "1950년",
+      "start_month": "10월",
+      "period": "10월 16일 ~ 10월 30일"
+    },
+    {
+      "name": "원산 평정 전투",
+      "start_year": "1950년",
+      "start_month": "10월",
+      "period": "10월 16일 ~ 10월 26일"
+    },
+    {
+      "name": "원산-장진호 진격 전투",
+      "start_year": "1950년",
+      "start_month": "10월",
+      "period": "10월 16일 ~ 11월 30일"
+    },
+    {
+      "name": "평양 전투",
+      "start_year": "1950년",
+      "start_month": "10월",
+      "period": "10월 18일 ~ 10월 20일"
+    },
+    {
+      "name": "목포 전투",
+      "start_year": "1950년",
+      "start_month": "10월",
+      "period": "10월 19일 ~ 11월 26일"
+    },
+    {
+      "name": "숙천 및 순천 공수작전",
+      "start_year": "1950년",
+      "start_month": "10월",
+      "period": "10월 20일 ~ 10월 22일"
+    },
+    {
+      "name": "성천-개천-희천 진격 전투",
+      "start_year": "1950년",
+      "start_month": "10월",
+      "period": "10월 20일 ~ 10월 22일"
+    },
+    {
+      "name": "평양-영변-운산 진격 전투",
+      "start_year": "1950년",
+      "start_month": "10월",
+      "period": "10월 22일 ~ 10월 25일"
+    },
+    {
+      "name": "초산 전투",
+      "start_year": "1950년",
+      "start_month": "10월",
+      "period": "10월 23일 ~ 10월 26일"
+    },
+    {
+      "name": "덕천-구장동 진격 전투",
+      "start_year": "1950년",
+      "start_month": "10월",
+      "period": "10월 24일 ~ 10월 25일"
+    },
+    {
+      "name": "중공군 1차 대공세",
+      "start_year": "1950년",
+      "start_month": "10월",
+      "period": "10월 25일 온정리 전투: 10월 25일 ~ 10월 28일 운산-영변 전투: 10월 25일 ~ 11월 1일"
+    },
+    {
+      "name": "온정리 전투",
+      "start_year": "1950년",
+      "start_month": "10월",
+      "period": "10월 25일 ~ 10월 28일"
+    },
+    {
+      "name": "운산-영변 전투",
+      "start_year": "1950년",
+      "start_month": "10월",
+      "period": "10월 25일 ~ 11월 1일"
+    },
+    {
+      "name": "함흥 전투",
+      "start_year": "1950년",
+      "start_month": "10월",
+      "period": "10월 27일 ~ 11월 5일"
+    },
+    {
+      "name": "이원-혜산진 진격 전투",
+      "start_year": "1950년",
+      "start_month": "10월",
+      "period": "10월 27일 ~ 11월 22일"
+    },
+    {
+      "name": "간성-고성 전투",
+      "start_year": "1950년",
+      "start_month": "10월",
+      "period": "10월 27일 ~ 11월 26일"
+    },
+    {
+      "name": "태천-구성 진격 전투",
+      "start_year": "1950년",
+      "start_month": "10월",
+      "period": "10월 28일 ~ 11월 1일"
+    },
+    {
+      "name": "곽산-정차동 진격 전투",
+      "start_year": "1950년",
+      "start_month": "10월",
+      "period": "10월 29일 ~ 11월 1일"
+    },
+    {
+      "name": "길주-청진-부령 진격 전투",
+      "start_year": "1950년",
+      "start_month": "11월",
+      "period": "11월 1일 ~ 11월 30일"
+    },
+    {
+      "name": "개천-비호산 전투",
+      "start_year": "1950년",
+      "start_month": "11월",
+      "period": "11월 2일 ~ 11월 4일"
+    },
+    {
+      "name": "진남포항 소해 작전",
+      "start_year": "1950년",
+      "start_month": "11월",
+      "period": "11월 2일 ~ 11월 7일"
+    },
+    {
+      "name": "제1차 청천강 전투",
+      "start_year": "1950년",
+      "start_month": "11월",
+      "period": "11월 3일 ~ 11월 5일"
+    },
+    {
+      "name": "박천-태천-용산동 전투 (en",
+      "start_year": "1950년",
+      "start_month": "11월",
+      "period": "Battle of Pakchon, zh:博川戰役): 11월 4일 ~ 11월 6일"
+    },
+    {
+      "name": "마전리-동양리 전투",
+      "start_year": "1950년",
+      "start_month": "11월",
+      "period": "11월 10일 ~ 12월 2일"
+    },
+    {
+      "name": "합수 전투",
+      "start_year": "1950년",
+      "start_month": "11월",
+      "period": "11월 17일 ~ 11월 26일"
+    },
+    {
+      "name": "제1차 덕천 전투",
+      "start_year": "1950년",
+      "start_month": "11월",
+      "period": "11월 22일 ~ 11월 26일"
+    },
+    {
+      "name": "중공군 2차 대공세",
+      "start_year": "1950년",
+      "start_month": "11월",
+      "period": "11월 25일 영원 전투: 11월 25일 ~ 11월 27일 제2차 덕천 전투: 11월 25일 ~ 11월 27일 제2차 청천강 전투: 11월 24일 ~ 11월 30일 와원 전투: 11월 27일 ~ 11월 30일 무산-혜산진 전투: 11월 27일 ~ 11월 30일 군우리 전투: 11월 29일 ~ 12월 1일"
+    },
+    {
+      "name": "영원 전투",
+      "start_year": "1950년",
+      "start_month": "11월",
+      "period": "11월 25일 ~ 11월 27일"
+    },
+    {
+      "name": "제2차 덕천 전투",
+      "start_year": "1950년",
+      "start_month": "11월",
+      "period": "11월 25일 ~ 11월 27일"
+    },
+    {
+      "name": "제2차 청천강 전투",
+      "start_year": "1950년",
+      "start_month": "11월",
+      "period": "11월 24일 ~ 11월 30일"
+    },
+    {
+      "name": "와원 전투",
+      "start_year": "1950년",
+      "start_month": "11월",
+      "period": "11월 27일 ~ 11월 30일"
+    },
+    {
+      "name": "무산-혜산진 전투",
+      "start_year": "1950년",
+      "start_month": "11월",
+      "period": "11월 27일 ~ 11월 30일"
+    },
+    {
+      "name": "군우리 전투",
+      "start_year": "1950년",
+      "start_month": "11월",
+      "period": "11월 29일 ~ 12월 1일"
+    },
+    {
+      "name": "장진호 전투",
+      "start_year": "1950년",
+      "start_month": "11월",
+      "period": "11월 27일 ~ 12월 11일"
+    },
+    {
+      "name": "UN군의 동해안 철수 작전",
+      "start_year": "1950년",
+      "start_month": "12월",
+      "period": "12월 초"
+    },
+    {
+      "name": "UN군의 서해안 철수 작전",
+      "start_year": "1950년",
+      "start_month": "12월",
+      "period": "12월 초"
+    },
+    {
+      "name": "평양-38선 철수 작전",
+      "start_year": "1950년",
+      "start_month": "12월",
+      "period": "12월 1일 ~ 12월 4일"
+    },
+    {
+      "name": "혜산진, 길주-흥남 철수 작전",
+      "start_year": "1950년",
+      "start_month": "12월",
+      "period": "12월 1일 ~ 12월 6일"
+    },
+    {
+      "name": "원산-함흥 전투",
+      "start_year": "1950년",
+      "start_month": "12월",
+      "period": "12월 3일 ~ 12월 15일"
+    },
+    {
+      "name": "합수, 청진-흥남 철수 작전",
+      "start_year": "1950년",
+      "start_month": "12월",
+      "period": "12월 7일 ~ 12월 16일"
+    },
+    {
+      "name": "흥남 철수 작전",
+      "start_year": "1950년",
+      "start_month": "12월",
+      "period": "12월 14일 ~ 12월 24일"
+    },
+    {
+      "name": "양양-서림 전투",
+      "start_year": "1950년",
+      "start_month": "12월",
+      "period": "12월 21일 ~ 12월 31일"
+    },
+    {
+      "name": "홍천 전투",
+      "start_year": "1950년",
+      "start_month": "12월",
+      "period": "12월 21일 ~ 12월 31일"
+    },
+    {
+      "name": "현리 전투",
+      "start_year": "1950년",
+      "start_month": "12월",
+      "period": "12월 24일 ~ 12월 31일"
+    },
+    {
+      "name": "중공군 3차 대공세",
+      "start_year": "1950년",
+      "start_month": "12월",
+      "period": "12월 31일 제2차 동두천 전투: 12월 11일 ~ 1951년 1월 3일 서울 철수 전투: 12월 31일 ~ 1951년 1월 4일"
+    },
+    {
+      "name": "제2차 동두천 전투",
+      "start_year": "1950년",
+      "start_month": "12월",
+      "period": "12월 11일 ~ 1951년 1월 3일"
+    },
+    {
+      "name": "서울 철수 전투",
+      "start_year": "1950년",
+      "start_month": "12월",
+      "period": "12월 31일 ~ 1951년 1월 4일"
+    },
+    {
+      "name": "고양 전투",
+      "start_year": "1951년",
+      "start_month": "1월",
+      "period": "1월 2일 ~ 1월 3일"
+    },
+    {
+      "name": "황해도 피난민 구출 작전",
+      "start_year": "1951년",
+      "start_month": "1월",
+      "period": "1월 5일 ~ 1월 31일"
+    },
+    {
+      "name": "원주 전투",
+      "start_year": "1951년",
+      "start_month": "1월",
+      "period": "1월 6일 ~ 1월 12일"
+    },
+    {
+      "name": "적성리 전투",
+      "start_year": "1951년",
+      "start_month": "1월",
+      "period": "1월 12일 ~ 1월 15일"
+    },
+    {
+      "name": "남대리 전투",
+      "start_year": "1951년",
+      "start_month": "1월",
+      "period": "1월 14일 ~ 1월 19일"
+    },
+    {
+      "name": "영월 전투",
+      "start_year": "1951년",
+      "start_month": "1월",
+      "period": "1월 19일 ~ 1월 24일"
+    },
+    {
+      "name": "중공군 4차 대공세",
+      "start_year": "1951년",
+      "start_month": "1월",
+      "period": "1월 25일"
+    },
+    {
+      "name": "금량장 전투 (tr",
+      "start_year": "1951년",
+      "start_month": "1월",
+      "period": "Kumyangjang-ni Muharebesi): 1월 25일 ~ 1월 27일"
+    },
+    {
+      "name": "인천 기습 상륙 작전",
+      "start_year": "1951년",
+      "start_month": "1월",
+      "period": "1월 25일 ~ 1월 27일"
+    },
+    {
+      "name": "이천 381고지 전투",
+      "start_year": "1951년",
+      "start_month": "1월",
+      "period": "1월 29일 ~ 1월 30일"
+    },
+    {
+      "name": "모락산 전투",
+      "start_year": "1951년",
+      "start_month": "1월",
+      "period": "1월 30일 ~ 2월 4일"
+    },
+    {
+      "name": "쌍터널 부근 전투 (영어판)",
+      "start_year": "1951년",
+      "start_month": "1월",
+      "period": "1월 31일 ~ 2월 2일"
+    },
+    {
+      "name": "수리산 전투",
+      "start_year": "1951년",
+      "start_month": "1월",
+      "period": "1월 23일 ~ 1월 31일"
+    },
+    {
+      "name": "제2차 인천 상륙 작전",
+      "start_year": "1951년",
+      "start_month": "2월",
+      "period": "2월 1일 ~ 2월 10일"
+    },
+    {
+      "name": "횡성 전투",
+      "start_year": "1951년",
+      "start_month": "2월",
+      "period": "2월 5일 ~ 2월 13일"
+    },
+    {
+      "name": "지평리 전투",
+      "start_year": "1951년",
+      "start_month": "2월",
+      "period": "2월 13일 ~ 2월 16일"
+    },
+    {
+      "name": "해군의 옹진 전투",
+      "start_year": "1951년",
+      "start_month": "2월",
+      "period": "2월 20일 ~ 2월 22일"
+    },
+    {
+      "name": "전략도서 확보 작전",
+      "start_year": "1951년",
+      "start_month": "2월",
+      "period": "2월 13일 ~ 1952년 2월 12일"
+    },
+    {
+      "name": "원산항 봉쇄 작전",
+      "start_year": "1951년",
+      "start_month": "2월",
+      "period": "2월 14일 ~ 1953년 7월 27일"
+    },
+    {
+      "name": "사창리 전투",
+      "start_year": "1951년",
+      "start_month": "4월",
+      "period": "4월 22일 ~ 4월 24일"
+    },
+    {
+      "name": "장승천 전투",
+      "start_year": "1951년",
+      "start_month": "4월",
+      "period": "4월 22일 ~ 4월 23일"
+    },
+    {
+      "name": "율동 전투",
+      "start_year": "1951년",
+      "start_month": "4월",
+      "period": ""
+    },
+    {
+      "name": "임진강 전투",
+      "start_year": "1951년",
+      "start_month": "4월",
+      "period": "4월 22일 ~ 4월 25일"
+    },
+    {
+      "name": "금굴산 전투",
+      "start_year": "1951년",
+      "start_month": "4월",
+      "period": "4월 22일 ~ 4월 25일"
+    },
+    {
+      "name": "글로스터 고지 전투 (235고지 전투)",
+      "start_year": "1951년",
+      "start_month": "4월",
+      "period": ""
+    },
+    {
+      "name": "적성 전투",
+      "start_year": "1951년",
+      "start_month": "4월",
+      "period": "4월 22일 ~ 4월 25일"
+    },
+    {
+      "name": "가평 전투",
+      "start_year": "1951년",
+      "start_month": "4월",
+      "period": "4월 23일 ~ 4월 25일"
+    },
+    {
+      "name": "중공군 2차 춘계공세",
+      "start_year": "1951년",
+      "start_month": "5월",
+      "period": "1951년 5월 16일 현리 전투: 5월 16일 ~ 5월 22일 벙커 고지 전투: 5월 16일 ~ 5월 19일 용문산 전투: 5월 18일 ~ 5월 21일 대관령 전투: 5월 22일 ~ 5월 25일"
+    },
+    {
+      "name": "현리 전투",
+      "start_year": "1951년",
+      "start_month": "5월",
+      "period": "5월 16일 ~ 5월 22일"
+    },
+    {
+      "name": "벙커 고지 전투",
+      "start_year": "1951년",
+      "start_month": "5월",
+      "period": "5월 16일 ~ 5월 19일"
+    },
+    {
+      "name": "용문산 전투",
+      "start_year": "1951년",
+      "start_month": "5월",
+      "period": "5월 18일 ~ 5월 21일"
+    },
+    {
+      "name": "대관령 전투",
+      "start_year": "1951년",
+      "start_month": "5월",
+      "period": "5월 22일 ~ 5월 25일"
+    },
+    {
+      "name": "인제 전투",
+      "start_year": "1951년",
+      "start_month": "5월",
+      "period": "5월 30일 ~ 5월 31일"
+    },
+    {
+      "name": "자일리 전투",
+      "start_year": "1951년",
+      "start_month": "5월",
+      "period": "5월 30일"
+    },
+    {
+      "name": "향로봉 전투",
+      "start_year": "1951년",
+      "start_month": "8월",
+      "period": "8월 18일 ~ 8월 23일"
+    },
+    {
+      "name": "피의 능선 전투",
+      "start_year": "1951년",
+      "start_month": "8월",
+      "period": "8월 18일 ~ 9월 7일"
+    },
+    {
+      "name": "스트랭글 작전",
+      "start_year": "1951년",
+      "start_month": "8월",
+      "period": "8월 18일 ~ 1952년 5월 30일"
+    },
+    {
+      "name": "펀치볼 전투",
+      "start_year": "1951년",
+      "start_month": "8월",
+      "period": "8월 31일 ~ 9월 20일"
+    },
+    {
+      "name": "가칠봉 전투",
+      "start_year": "1951년",
+      "start_month": "9월",
+      "period": "9월 4일 ~ 10월 12일"
+    },
+    {
+      "name": "단장의 능선 전투",
+      "start_year": "1951년",
+      "start_month": "9월",
+      "period": "9월 13일 ~ 10월 13일"
+    },
+    {
+      "name": "적근산 삼현 전투",
+      "start_year": "1951년",
+      "start_month": "9월",
+      "period": "9월 21일 ~ 9월 22일"
+    },
+    {
+      "name": "백석산 전투",
+      "start_year": "1951년",
+      "start_month": "9월",
+      "period": "9월 24일 ~ 10월 1일"
+    },
+    {
+      "name": "마량산 전투",
+      "start_year": "1951년",
+      "start_month": "10월",
+      "period": "10월 3일 ~ 10월 8일"
+    },
+    {
+      "name": "연천 313고지 전투",
+      "start_year": "1951년",
+      "start_month": "10월",
+      "period": "10월 3일 ~ 10월 5일"
+    },
+    {
+      "name": "학당리 전투",
+      "start_year": "1951년",
+      "start_month": "10월",
+      "period": "10월 11일 ~ 10월 13일"
+    },
+    {
+      "name": "월비산 전투",
+      "start_year": "1951년",
+      "start_month": "10월",
+      "period": "10월 12일 ~ 10월 15일"
+    },
+    {
+      "name": "김화 400고지 전투",
+      "start_year": "1952년",
+      "start_month": "6월",
+      "period": "6월 21일"
+    },
+    {
+      "name": "수력발전소 폭격 작전",
+      "start_year": "1952년",
+      "start_month": "6월",
+      "period": "6월 23일 ~ 6월 27일"
+    },
+    {
+      "name": "불모고지 전투",
+      "start_year": "1952년",
+      "start_month": "6월",
+      "period": "6월 26일 ~ 8월 1일"
+    },
+    {
+      "name": "수도고지 전투",
+      "start_year": "1952년",
+      "start_month": "7월",
+      "period": "7월 7일 ~ 10월 14일"
+    },
+    {
+      "name": "지형능선 전투",
+      "start_year": "1952년",
+      "start_month": "7월",
+      "period": "7월 7일 ~ 10월 14일"
+    },
+    {
+      "name": "154고지 전투",
+      "start_year": "1952년",
+      "start_month": "7월",
+      "period": "7월 8일 ~ 7월 9일"
+    },
+    {
+      "name": "351고지 전투",
+      "start_year": "1952년",
+      "start_month": "7월",
+      "period": "7월 10일 ~ 11월 10일"
+    },
+    {
+      "name": "평양대공습 작전",
+      "start_year": "1952년",
+      "start_month": "7월",
+      "period": "7월 11일 ~ 8월 29일"
+    },
+    {
+      "name": "고양대 전투",
+      "start_year": "1952년",
+      "start_month": "9월",
+      "period": "9월 6일 ~ 12월 13일"
+    },
+    {
+      "name": "854, 812고지 전투",
+      "start_year": "1952년",
+      "start_month": "9월",
+      "period": "9월 21일 ~ 1953년 6월 17일"
+    },
+    {
+      "name": "피의고지 및 독수리고지(748, 572고지) 전투",
+      "start_year": "1952년",
+      "start_month": "9월",
+      "period": "9월 28일 ~ 10월 2일"
+    },
+    {
+      "name": "노리 고지 전투",
+      "start_year": "1952년",
+      "start_month": "9월",
+      "period": "9월 29일 ~ 9월 30일"
+    },
+    {
+      "name": "백마고지 전투",
+      "start_year": "1952년",
+      "start_month": "10월",
+      "period": "10월 6일 ~ 10월 14일"
+    },
+    {
+      "name": "화살머리고지 전투",
+      "start_year": "1952년",
+      "start_month": "10월",
+      "period": "10월 6일 ~ 10월 10일"
+    },
+    {
+      "name": "크리스마스 고지 전투",
+      "start_year": "1952년",
+      "start_month": "10월",
+      "period": "10월 6일 ~ 10월 7일"
+    },
+    {
+      "name": "1090고지 전투",
+      "start_year": "1952년",
+      "start_month": "10월",
+      "period": "10월 13일 ~ 10월 14일"
+    },
+    {
+      "name": "체로키 스트라이크 작전",
+      "start_year": "1952년",
+      "start_month": "10월",
+      "period": "10월 9일 ~ 1953년 7월 27일"
+    },
+    {
+      "name": "저격능선 전투",
+      "start_year": "1952년",
+      "start_month": "10월",
+      "period": "10월 14일 ~ 11월 24일"
+    },
+    {
+      "name": "삼각고지 전투",
+      "start_year": "1952년",
+      "start_month": "10월",
+      "period": "10월 21일 ~ 10월 25일"
+    },
+    {
+      "name": "고왕산 전투",
+      "start_year": "1952년",
+      "start_month": "10월",
+      "period": "10월 23일"
+    },
+    {
+      "name": "180고지 전투",
+      "start_year": "1953년",
+      "start_month": "3월",
+      "period": "3월 10일"
+    },
+    {
+      "name": "폭찹힐 전투",
+      "start_year": "1953년",
+      "start_month": "3월",
+      "period": "3월 23일 ~ 7월 8일"
+    },
+    {
+      "name": "네바다 전초 전투",
+      "start_year": "1953년",
+      "start_month": "3월",
+      "period": "3월 28일 ~ 3월 30일"
+    },
+    {
+      "name": "나부리 전투",
+      "start_year": "1953년",
+      "start_month": "5월",
+      "period": "5월 2일"
+    },
+    {
+      "name": "제3차 후크고지 전투 (en",
+      "start_year": "1953년",
+      "start_month": "5월",
+      "period": "Third Battle of the Hook, fr:Bataille pour le Crochet, tr:Vegas Çatışması): 5월 2일 ~ 5월 28일"
+    },
+    {
+      "name": "저수지 폭격 작전",
+      "start_year": "1953년",
+      "start_month": "5월",
+      "period": "5월 13일 ~ 5월 29일"
+    },
+    {
+      "name": "요크/엉클 고지 전투",
+      "start_year": "1953년",
+      "start_month": "5월",
+      "period": "5월 19일 ~ 5월 20일"
+    },
+    {
+      "name": "M-1고지 전투",
+      "start_year": "1953년",
+      "start_month": "6월",
+      "period": "6월 10일 ~ 6월 23일"
+    },
+    {
+      "name": "화살머리고지 전투",
+      "start_year": "1953년",
+      "start_month": "6월",
+      "period": "6월 29일 ~ 7월 11일"
+    },
+    {
+      "name": "중가산 전투",
+      "start_year": "1953년",
+      "start_month": "7월",
+      "period": "7월 8일 ~ 27일"
+    },
+    {
+      "name": "중공군 7.13 대공세",
+      "start_year": "1953년",
+      "start_month": "7월",
+      "period": "7월 13일 ~ 7월 27일"
+    },
+    {
+      "name": "베티고지 전투",
+      "start_year": "1953년",
+      "start_month": "7월",
+      "period": "7월 13일 ~ 7월 16일"
+    },
+    {
+      "name": "금성 전투",
+      "start_year": "1953년",
+      "start_month": "7월",
+      "period": "7월 13일 ~ 7월 20일"
+    },
+    {
+      "name": "김화 351고지 전투",
+      "start_year": "1953년",
+      "start_month": "7월",
+      "period": "7월 14일 ~ 27일"
+    },
+    {
+      "name": "북정령 전투",
+      "start_year": "1953년",
+      "start_month": "7월",
+      "period": "7월 20일 ~ 26일"
+    },
+    {
+      "name": "425고지 전투",
+      "start_year": "1953년",
+      "start_month": "7월",
+      "period": "7월 20일 ~ 22일"
+    }
+  ],
+  "meta": {
+    "title": "6·25 전쟁 전투 목록 - Free Download",
+    "description": "6·25 전쟁(한국 전쟁, 1950~1953년) 중 벌어진 주요 전투와 작전을 시작 연도·월별로 정리한 목록으로, 각 전투의 기간을 포함한다. Contains 266 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "6·25 전쟁 전투 목록 | ListBase",
+    "seo_description": "Download 6·25 전쟁 전투 목록 — 266 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 266 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/6.25_전쟁_전투_목록"
+    ]
+  }
+}

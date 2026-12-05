@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-04T02:17:56.052Z",
-  "total_datasets": 623,
-  "total_records": 464689,
+  "generated": "2026-12-05T02:19:31.798Z",
+  "total_datasets": 624,
+  "total_records": 464955,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "language",
@@ -8284,6 +8284,31 @@
         "xlsx": {
           "name": "ko-yeondobyeol-jasallyul_KO.xlsx",
           "size": 8280
+        }
+      }
+    },
+    {
+      "id": "ko-6-25-jeonjaeng-jeontu",
+      "name": "6·25 전쟁 전투 목록",
+      "category": "history",
+      "record_count": 266,
+      "columns": [
+        "name",
+        "start_year",
+        "start_month",
+        "period"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/6.25_전쟁_전투_목록",
+      "updated": "2026-12",
+      "size": 43582,
+      "files": {
+        "csv": {
+          "name": "ko-6-25-jeonjaeng-jeontu_KO.csv",
+          "size": 18850
+        },
+        "xlsx": {
+          "name": "ko-6-25-jeonjaeng-jeontu_KO.xlsx",
+          "size": 15771
         }
       }
     },
