@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-05T02:19:31.798Z",
-  "total_datasets": 624,
-  "total_records": 464955,
+  "generated": "2026-12-05T02:19:40.609Z",
+  "total_datasets": 625,
+  "total_records": 465006,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "language",
@@ -8362,6 +8362,31 @@
         "xlsx": {
           "name": "ko-balhae-gugwang_KO.xlsx",
           "size": 7607
+        }
+      }
+    },
+    {
+      "id": "ko-cheoldo-sago",
+      "name": "대한민국의 철도 사고 목록",
+      "category": "history",
+      "record_count": 51,
+      "columns": [
+        "sago",
+        "nalja",
+        "yeondo",
+        "gaeyo"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/대한민국의_철도_사고_목록",
+      "updated": "2026-12",
+      "size": 38153,
+      "files": {
+        "csv": {
+          "name": "ko-cheoldo-sago_KO.csv",
+          "size": 32730
+        },
+        "xlsx": {
+          "name": "ko-cheoldo-sago_KO.xlsx",
+          "size": 18825
         }
       }
     },
