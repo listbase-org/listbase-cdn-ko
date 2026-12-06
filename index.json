@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-05T02:19:40.609Z",
-  "total_datasets": 625,
-  "total_records": 465006,
+  "generated": "2026-12-06T02:26:09.653Z",
+  "total_datasets": 626,
+  "total_records": 465164,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "politics",
@@ -9672,6 +9672,31 @@
         "xlsx": {
           "name": "ko-mama-daesang_KO.xlsx",
           "size": 8211
+        }
+      }
+    },
+    {
+      "id": "ko-mbc-gayo-daejejeon-susangja",
+      "name": "MBC 가요대제전 역대 수상자 (1966~2005)",
+      "category": "music",
+      "record_count": 158,
+      "columns": [
+        "연도",
+        "시상식_명칭",
+        "시상_구분",
+        "수상자"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/MBC_가요대제전의_수상자_목록",
+      "updated": "2026-12",
+      "size": 33536,
+      "files": {
+        "csv": {
+          "name": "ko-mbc-gayo-daejejeon-susangja_KO.csv",
+          "size": 16327
+        },
+        "xlsx": {
+          "name": "ko-mbc-gayo-daejejeon-susangja_KO.xlsx",
+          "size": 11945
         }
       }
     },
