@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-06T02:26:09.653Z",
-  "total_datasets": 626,
-  "total_records": 465164,
+  "generated": "2026-12-06T02:26:18.656Z",
+  "total_datasets": 627,
+  "total_records": 465326,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "politics",
@@ -9724,6 +9724,30 @@
         "xlsx": {
           "name": "ko-melon-music-awards_KO.xlsx",
           "size": 7929
+        }
+      }
+    },
+    {
+      "id": "ko-sbs-gayo-daejeon-susangja",
+      "name": "SBS 가요대전 역대 수상자",
+      "category": "music",
+      "record_count": 162,
+      "columns": [
+        "연도",
+        "시상_구분",
+        "수상자"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/SBS_가요대전의_수상자_목록",
+      "updated": "2026-12",
+      "size": 21214,
+      "files": {
+        "csv": {
+          "name": "ko-sbs-gayo-daejeon-susangja_KO.csv",
+          "size": 8240
+        },
+        "xlsx": {
+          "name": "ko-sbs-gayo-daejeon-susangja_KO.xlsx",
+          "size": 11193
         }
       }
     },
