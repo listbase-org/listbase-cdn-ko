@@ -1,0 +1,665 @@
+{
+  "id": "ko-je9hoe-jibang-seongeo-gwangyeok-danchejang",
+  "name": "제9회 전국동시지방선거 광역자치단체장 선거 결과 (2026)",
+  "title": "제9회 전국동시지방선거 광역자치단체장 선거 결과 (2026)",
+  "description": "2026년 제9회 전국동시지방선거 광역자치단체장(시장·도지사) 선거의 선거구별 후보, 정당, 득표수, 득표율, 당락 및 유권자 수.",
+  "category": "politics",
+  "source": "https://ko.wikipedia.org/wiki/제9회_전국동시지방선거_광역자치단체장",
+  "source_url": "https://ko.wikipedia.org/wiki/제9회_전국동시지방선거_광역자치단체장",
+  "updated": "2026-12",
+  "record_count": 54,
+  "columns": [
+    {
+      "key": "seongeogu",
+      "label": "Seongeogu",
+      "type": "string"
+    },
+    {
+      "key": "yugwonja_su",
+      "label": "Yugwonja Su",
+      "type": "number"
+    },
+    {
+      "key": "giho",
+      "label": "Giho",
+      "type": "number"
+    },
+    {
+      "key": "hubo",
+      "label": "Hubo",
+      "type": "string"
+    },
+    {
+      "key": "jeongdang",
+      "label": "Jeongdang",
+      "type": "string"
+    },
+    {
+      "key": "deukpyo_su",
+      "label": "Deukpyo Su",
+      "type": "number"
+    },
+    {
+      "key": "deukpyoyul",
+      "label": "Deukpyoyul",
+      "type": "number"
+    },
+    {
+      "key": "dangnak",
+      "label": "Dangnak",
+      "type": "string"
+    },
+    {
+      "key": "bigo",
+      "label": "Bigo",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "seongeogu": "서울특별시장",
+      "yugwonja_su": 8319134,
+      "giho": 1,
+      "hubo": "정원오",
+      "jeongdang": "더불어민주당",
+      "deukpyo_su": 2515560,
+      "deukpyoyul": 48.07,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "서울특별시장",
+      "yugwonja_su": 8319134,
+      "giho": 2,
+      "hubo": "오세훈",
+      "jeongdang": "국민의힘",
+      "deukpyo_su": 2575819,
+      "deukpyoyul": 49.22,
+      "dangnak": "당선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "서울특별시장",
+      "yugwonja_su": 8319134,
+      "giho": 4,
+      "hubo": "김정철",
+      "jeongdang": "개혁신당",
+      "deukpyo_su": 43321,
+      "deukpyoyul": 0.82,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "서울특별시장",
+      "yugwonja_su": 8319134,
+      "giho": 5,
+      "hubo": "유지혜",
+      "jeongdang": "여성의당",
+      "deukpyo_su": 43967,
+      "deukpyoyul": 0.84,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "서울특별시장",
+      "yugwonja_su": 8319134,
+      "giho": 6,
+      "hubo": "이강산",
+      "jeongdang": "자유통일당",
+      "deukpyo_su": "",
+      "deukpyoyul": "",
+      "dangnak": "사퇴",
+      "bigo": "사퇴"
+    },
+    {
+      "seongeogu": "서울특별시장",
+      "yugwonja_su": 8319134,
+      "giho": 7,
+      "hubo": "권영국",
+      "jeongdang": "정의당",
+      "deukpyo_su": 54315,
+      "deukpyoyul": 1.03,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "전남광주통합특별시장",
+      "yugwonja_su": 2747725,
+      "giho": 1,
+      "hubo": "민형배",
+      "jeongdang": "더불어민주당",
+      "deukpyo_su": 1283402,
+      "deukpyoyul": 79.01,
+      "dangnak": "당선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "전남광주통합특별시장",
+      "yugwonja_su": 2747725,
+      "giho": 2,
+      "hubo": "이정현",
+      "jeongdang": "국민의힘",
+      "deukpyo_su": 189718,
+      "deukpyoyul": 11.68,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "전남광주통합특별시장",
+      "yugwonja_su": 2747725,
+      "giho": 5,
+      "hubo": "이종욱",
+      "jeongdang": "진보당",
+      "deukpyo_su": 60371,
+      "deukpyoyul": 3.71,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "전남광주통합특별시장",
+      "yugwonja_su": 2747725,
+      "giho": 6,
+      "hubo": "강은미",
+      "jeongdang": "정의당",
+      "deukpyo_su": 62616,
+      "deukpyoyul": 3.85,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "전남광주통합특별시장",
+      "yugwonja_su": 2747725,
+      "giho": 7,
+      "hubo": "김광만",
+      "jeongdang": "무소속",
+      "deukpyo_su": 28125,
+      "deukpyoyul": 1.73,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "부산광역시장",
+      "yugwonja_su": 2857335,
+      "giho": 1,
+      "hubo": "전재수",
+      "jeongdang": "더불어민주당",
+      "deukpyo_su": 885608,
+      "deukpyoyul": 50.52,
+      "dangnak": "당선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "부산광역시장",
+      "yugwonja_su": 2857335,
+      "giho": 2,
+      "hubo": "박형준",
+      "jeongdang": "국민의힘",
+      "deukpyo_su": 839667,
+      "deukpyoyul": 47.9,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "부산광역시장",
+      "yugwonja_su": 2857335,
+      "giho": 4,
+      "hubo": "정이한",
+      "jeongdang": "개혁신당",
+      "deukpyo_su": 27418,
+      "deukpyoyul": 1.56,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "대구광역시장",
+      "yugwonja_su": 2049683,
+      "giho": 1,
+      "hubo": "김부겸",
+      "jeongdang": "더불어민주당",
+      "deukpyo_su": 586927,
+      "deukpyoyul": 45.05,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "대구광역시장",
+      "yugwonja_su": 2049683,
+      "giho": 2,
+      "hubo": "추경호",
+      "jeongdang": "국민의힘",
+      "deukpyo_su": 702421,
+      "deukpyoyul": 53.92,
+      "dangnak": "당선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "대구광역시장",
+      "yugwonja_su": 2049683,
+      "giho": 4,
+      "hubo": "이수찬",
+      "jeongdang": "개혁신당",
+      "deukpyo_su": 13324,
+      "deukpyoyul": 1.02,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "인천광역시장",
+      "yugwonja_su": 2663459,
+      "giho": 1,
+      "hubo": "박찬대",
+      "jeongdang": "더불어민주당",
+      "deukpyo_su": 809426,
+      "deukpyoyul": 52.84,
+      "dangnak": "당선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "인천광역시장",
+      "yugwonja_su": 2663459,
+      "giho": 2,
+      "hubo": "유정복",
+      "jeongdang": "국민의힘",
+      "deukpyo_su": 705622,
+      "deukpyoyul": 46.06,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "인천광역시장",
+      "yugwonja_su": 2663459,
+      "giho": 4,
+      "hubo": "이기붕",
+      "jeongdang": "개혁신당",
+      "deukpyo_su": 16788,
+      "deukpyoyul": 1.09,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "대전광역시장",
+      "yugwonja_su": 1250891,
+      "giho": 1,
+      "hubo": "허태정",
+      "jeongdang": "더불어민주당",
+      "deukpyo_su": 394391,
+      "deukpyoyul": 53.48,
+      "dangnak": "당선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "대전광역시장",
+      "yugwonja_su": 1250891,
+      "giho": 2,
+      "hubo": "이장우",
+      "jeongdang": "국민의힘",
+      "deukpyo_su": 325589,
+      "deukpyoyul": 44.15,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "대전광역시장",
+      "yugwonja_su": 1250891,
+      "giho": 4,
+      "hubo": "강희린",
+      "jeongdang": "개혁신당",
+      "deukpyo_su": 17370,
+      "deukpyoyul": 2.35,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "울산광역시장",
+      "yugwonja_su": 936171,
+      "giho": 1,
+      "hubo": "김상욱",
+      "jeongdang": "더불어민주당",
+      "deukpyo_su": 285294,
+      "deukpyoyul": 48.73,
+      "dangnak": "당선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "울산광역시장",
+      "yugwonja_su": 936171,
+      "giho": 2,
+      "hubo": "김두겸",
+      "jeongdang": "국민의힘",
+      "deukpyo_su": 267789,
+      "deukpyoyul": 45.74,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "울산광역시장",
+      "yugwonja_su": 936171,
+      "giho": 5,
+      "hubo": "김종훈",
+      "jeongdang": "진보당",
+      "deukpyo_su": "",
+      "deukpyoyul": "",
+      "dangnak": "사퇴",
+      "bigo": "사퇴"
+    },
+    {
+      "seongeogu": "울산광역시장",
+      "yugwonja_su": 936171,
+      "giho": 6,
+      "hubo": "박맹우",
+      "jeongdang": "무소속",
+      "deukpyo_su": 32363,
+      "deukpyoyul": 5.52,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "세종특별자치시장",
+      "yugwonja_su": 309134,
+      "giho": 1,
+      "hubo": "조상호",
+      "jeongdang": "더불어민주당",
+      "deukpyo_su": 116846,
+      "deukpyoyul": 61.03,
+      "dangnak": "당선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "세종특별자치시장",
+      "yugwonja_su": 309134,
+      "giho": 2,
+      "hubo": "최민호",
+      "jeongdang": "국민의힘",
+      "deukpyo_su": 68944,
+      "deukpyoyul": 36.01,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "세종특별자치시장",
+      "yugwonja_su": 309134,
+      "giho": 4,
+      "hubo": "하헌휘",
+      "jeongdang": "개혁신당",
+      "deukpyo_su": 5641,
+      "deukpyoyul": 2.94,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "경기도지사",
+      "yugwonja_su": 11878997,
+      "giho": 1,
+      "hubo": "추미애",
+      "jeongdang": "더불어민주당",
+      "deukpyo_su": 3760080,
+      "deukpyoyul": 55.04,
+      "dangnak": "당선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "경기도지사",
+      "yugwonja_su": 11878997,
+      "giho": 2,
+      "hubo": "양향자",
+      "jeongdang": "국민의힘",
+      "deukpyo_su": 2689879,
+      "deukpyoyul": 39.37,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "경기도지사",
+      "yugwonja_su": 11878997,
+      "giho": 4,
+      "hubo": "조응천",
+      "jeongdang": "개혁신당",
+      "deukpyo_su": 295232,
+      "deukpyoyul": 4.32,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "경기도지사",
+      "yugwonja_su": 11878997,
+      "giho": 5,
+      "hubo": "홍성규",
+      "jeongdang": "진보당",
+      "deukpyo_su": 46677,
+      "deukpyoyul": 0.68,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "경기도지사",
+      "yugwonja_su": 11878997,
+      "giho": 6,
+      "hubo": "김현욱",
+      "jeongdang": "국민연합",
+      "deukpyo_su": 39360,
+      "deukpyoyul": 0.57,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "강원특별자치도지사",
+      "yugwonja_su": 1329742,
+      "giho": 1,
+      "hubo": "우상호",
+      "jeongdang": "더불어민주당",
+      "deukpyo_su": 437583,
+      "deukpyoyul": 51.81,
+      "dangnak": "당선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "강원특별자치도지사",
+      "yugwonja_su": 1329742,
+      "giho": 2,
+      "hubo": "김진태",
+      "jeongdang": "국민의힘",
+      "deukpyo_su": 406950,
+      "deukpyoyul": 48.18,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "충청북도지사",
+      "yugwonja_su": 1396588,
+      "giho": 1,
+      "hubo": "신용한",
+      "jeongdang": "더불어민주당",
+      "deukpyo_su": 445868,
+      "deukpyoyul": 54.57,
+      "dangnak": "당선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "충청북도지사",
+      "yugwonja_su": 1396588,
+      "giho": 2,
+      "hubo": "김영환",
+      "jeongdang": "국민의힘",
+      "deukpyo_su": 371067,
+      "deukpyoyul": 45.42,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "충청남도지사",
+      "yugwonja_su": 1857239,
+      "giho": 1,
+      "hubo": "박수현",
+      "jeongdang": "더불어민주당",
+      "deukpyo_su": 563507,
+      "deukpyoyul": 52.53,
+      "dangnak": "당선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "충청남도지사",
+      "yugwonja_su": 1857239,
+      "giho": 2,
+      "hubo": "김태흠",
+      "jeongdang": "국민의힘",
+      "deukpyo_su": 509167,
+      "deukpyoyul": 47.46,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "전북특별자치도지사",
+      "yugwonja_su": 1509854,
+      "giho": 1,
+      "hubo": "이원택",
+      "jeongdang": "더불어민주당",
+      "deukpyo_su": 473436,
+      "deukpyoyul": 51.22,
+      "dangnak": "당선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "전북특별자치도지사",
+      "yugwonja_su": 1509854,
+      "giho": 2,
+      "hubo": "양정무",
+      "jeongdang": "국민의힘",
+      "deukpyo_su": 38100,
+      "deukpyoyul": 4.12,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "전북특별자치도지사",
+      "yugwonja_su": 1509854,
+      "giho": 5,
+      "hubo": "백승재",
+      "jeongdang": "진보당",
+      "deukpyo_su": 15738,
+      "deukpyoyul": 1.7,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "전북특별자치도지사",
+      "yugwonja_su": 1509854,
+      "giho": 6,
+      "hubo": "김성수",
+      "jeongdang": "무소속",
+      "deukpyo_su": 10757,
+      "deukpyoyul": 1.16,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "전북특별자치도지사",
+      "yugwonja_su": 1509854,
+      "giho": 7,
+      "hubo": "김관영",
+      "jeongdang": "무소속",
+      "deukpyo_su": 386152,
+      "deukpyoyul": 41.78,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "경상북도지사",
+      "yugwonja_su": 2202861,
+      "giho": 1,
+      "hubo": "오중기",
+      "jeongdang": "더불어민주당",
+      "deukpyo_su": 427956,
+      "deukpyoyul": 32.75,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "경상북도지사",
+      "yugwonja_su": 2202861,
+      "giho": 2,
+      "hubo": "이철우",
+      "jeongdang": "국민의힘",
+      "deukpyo_su": 878556,
+      "deukpyoyul": 67.24,
+      "dangnak": "당선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "경상남도지사",
+      "yugwonja_su": 2775745,
+      "giho": 1,
+      "hubo": "김경수",
+      "jeongdang": "더불어민주당",
+      "deukpyo_su": 852911,
+      "deukpyoyul": 48.71,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "경상남도지사",
+      "yugwonja_su": 2775745,
+      "giho": 2,
+      "hubo": "박완수",
+      "jeongdang": "국민의힘",
+      "deukpyo_su": 897975,
+      "deukpyoyul": 51.28,
+      "dangnak": "당선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "경상남도지사",
+      "yugwonja_su": 2775745,
+      "giho": 5,
+      "hubo": "전희영",
+      "jeongdang": "진보당",
+      "deukpyo_su": "",
+      "deukpyoyul": "",
+      "dangnak": "사퇴",
+      "bigo": "사퇴"
+    },
+    {
+      "seongeogu": "제주특별자치도지사",
+      "yugwonja_su": 565350,
+      "giho": 1,
+      "hubo": "위성곤",
+      "jeongdang": "더불어민주당",
+      "deukpyo_su": 197897,
+      "deukpyoyul": 63.11,
+      "dangnak": "당선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "제주특별자치도지사",
+      "yugwonja_su": 565350,
+      "giho": 2,
+      "hubo": "문성유",
+      "jeongdang": "국민의힘",
+      "deukpyo_su": 105251,
+      "deukpyoyul": 33.56,
+      "dangnak": "낙선",
+      "bigo": ""
+    },
+    {
+      "seongeogu": "제주특별자치도지사",
+      "yugwonja_su": 565350,
+      "giho": 5,
+      "hubo": "양윤녕",
+      "jeongdang": "무소속",
+      "deukpyo_su": 10416,
+      "deukpyoyul": 3.32,
+      "dangnak": "낙선",
+      "bigo": ""
+    }
+  ],
+  "meta": {
+    "title": "제9회 전국동시지방선거 광역자치단체장 선거 결과 (2026) - Free Download",
+    "description": "2026년 제9회 전국동시지방선거 광역자치단체장(시장·도지사) 선거의 선거구별 후보, 정당, 득표수, 득표율, 당락 및 유권자 수. Contains 54 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "제9회 전국동시지방선거 광역자치단체장 선거 결과 (2026) | ListBase",
+    "seo_description": "Download 제9회 전국동시지방선거 광역자치단체장 선거 결과 (2026) — 54 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 54 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/제9회_전국동시지방선거_광역자치단체장"
+    ]
+  }
+}

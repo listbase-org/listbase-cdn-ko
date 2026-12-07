@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-07T02:22:43.902Z",
-  "total_datasets": 628,
-  "total_records": 465363,
+  "generated": "2026-12-07T02:22:53.531Z",
+  "total_datasets": 629,
+  "total_records": 465417,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "reference",
@@ -10068,6 +10068,36 @@
         "xlsx": {
           "name": "ko-hapdong-chammo-uijang_KO.xlsx",
           "size": 10780
+        }
+      }
+    },
+    {
+      "id": "ko-je9hoe-jibang-seongeo-gwangyeok-danchejang",
+      "name": "제9회 전국동시지방선거 광역자치단체장 선거 결과 (2026)",
+      "category": "politics",
+      "record_count": 54,
+      "columns": [
+        "seongeogu",
+        "yugwonja_su",
+        "giho",
+        "hubo",
+        "jeongdang",
+        "deukpyo_su",
+        "deukpyoyul",
+        "dangnak",
+        "bigo"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/제9회_전국동시지방선거_광역자치단체장",
+      "updated": "2026-12",
+      "size": 16737,
+      "files": {
+        "csv": {
+          "name": "ko-je9hoe-jibang-seongeo-gwangyeok-danchejang_KO.csv",
+          "size": 5171
+        },
+        "xlsx": {
+          "name": "ko-je9hoe-jibang-seongeo-gwangyeok-danchejang_KO.xlsx",
+          "size": 9813
         }
       }
     },
