@@ -1,0 +1,226 @@
+{
+  "id": "ko-hanguk-jeontongcha",
+  "name": "한국의 전통차 종류",
+  "title": "한국의 전통차 종류",
+  "description": "인삼차·유자차·오미자차·쌍화차 등 한국 전통차의 종류를 재료별(뿌리, 곡물·견과, 과일, 식물 잎, 기타, 녹차)로 분류하고 설명을 덧붙인 목록.",
+  "category": "food",
+  "source": "https://ko.wikipedia.org/wiki/전통차",
+  "source_url": "https://ko.wikipedia.org/wiki/전통차",
+  "updated": "2026-12",
+  "record_count": 37,
+  "columns": [
+    {
+      "key": "ireum",
+      "label": "Ireum",
+      "type": "string"
+    },
+    {
+      "key": "bunryu",
+      "label": "Bunryu",
+      "type": "string"
+    },
+    {
+      "key": "seolmyeong",
+      "label": "Seolmyeong",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "ireum": "인삼차",
+      "bunryu": "뿌리차",
+      "seolmyeong": "인삼차는 (人蔘茶) 보통 수삼, 건삼 (干蔘:말린 인삼이다.), 홍삼 (红蔘)등으로 만드는데, 재료가 되는 인삼을 얇게 저민 후 물에 몇 시간 동안 끓이며, 꿀 또는 설탕 을 첨가한다. 보통 물 500mL와 인삼 50g로 보통 조리하는데, 대추 를 같이 넣기도 한다. 겨울에 자주 감기 에 걸리는 사람에게 좋으며, 위통 치료 효과를 갖고 있다. 그러나, 열이나 고혈압이 있는 사람이 섭취하면, 인삼의 양기가 악으로 작용할 수 있다."
+    },
+    {
+      "ireum": "당귀차",
+      "bunryu": "뿌리차",
+      "seolmyeong": "당귀차(當歸茶)는 한약재로 쓰이는 당귀 로 만드는데, 몇 시간 동안 물에 삶는데, 생강을 첨가할 수 있다. 산후 조리에 좋으며, 열을 내리지만, 오래 섭취하면 부작용으로 손발 끝이 차가워지는 증상이 생긴다. 설사가 있는 사람은 먹어서는 안된다."
+    },
+    {
+      "ireum": "생강차",
+      "bunryu": "뿌리차",
+      "seolmyeong": ""
+    },
+    {
+      "ireum": "칡차",
+      "bunryu": "뿌리차",
+      "seolmyeong": "칡차는 덩굴 식물인 칡 의 뿌리를 오랫동안 달여 만든 차이다."
+    },
+    {
+      "ireum": "둥굴레차",
+      "bunryu": "뿌리차",
+      "seolmyeong": "둥굴레차는 둥굴레 를 이용하여, 둥굴레를 달여 만든 차이다."
+    },
+    {
+      "ireum": "마차",
+      "bunryu": "뿌리차",
+      "seolmyeong": "마차 (麻茶)는 산약차로 불리기도 한다. 마 를 이용해 만든다."
+    },
+    {
+      "ireum": "보리차",
+      "bunryu": "곡물과 견과로 만든 차",
+      "seolmyeong": "보리차는(菩提茶)는 대한민국 내에서 소비량이 많은 차 중의 하나이며, 볶은 보리 를 갈아 그것을 명주 보에 넣고 물에 달인 차이다. 일부 가정에서는 물 대신 많이 음용하기도 한다."
+    },
+    {
+      "ireum": "옥수수차",
+      "bunryu": "곡물과 견과로 만든 차",
+      "seolmyeong": "옥수수차는 볶은 옥수수로 만들거나 옥수수 의 수염 으로 만든 차이다."
+    },
+    {
+      "ireum": "현미차",
+      "bunryu": "곡물과 견과로 만든 차",
+      "seolmyeong": "현미차(玄米茶)는 볶은 현미 를 이용하여, 보리차 와 비슷하게 만든 차이다."
+    },
+    {
+      "ireum": "율무차",
+      "bunryu": "곡물과 견과로 만든 차",
+      "seolmyeong": "율무차 역시 대한민국 내 소비량이 많은 차이며, 다른 점이 있다면 율무 를 갈아 만들기 때문에 걸쭉한 맛과 고소한 맛이 난다."
+    },
+    {
+      "ireum": "결명자차",
+      "bunryu": "곡물과 견과로 만든 차",
+      "seolmyeong": "결명자차(決明子茶)는 결명자 를 이용해 만든 차이다."
+    },
+    {
+      "ireum": "수정과",
+      "bunryu": "과일로 만든 차",
+      "seolmyeong": "수정과는 감, 생강, 계피 등을 첨가하여 만드는 음료이다."
+    },
+    {
+      "ireum": "유자차",
+      "bunryu": "과일로 만든 차",
+      "seolmyeong": "유자차(柚子茶)는 유자 를 슬라이스하여 설탕, 꿀에 잰후 물에 타먹는 음료이다."
+    },
+    {
+      "ireum": "구기자차",
+      "bunryu": "과일로 만든 차",
+      "seolmyeong": "구기자차(枸杞子茶) - 구기자 를 건조시켜 만든 차이다."
+    },
+    {
+      "ireum": "대추차",
+      "bunryu": "과일로 만든 차",
+      "seolmyeong": "대추 를 말려, 그것을 저며 물에 달인 차이다."
+    },
+    {
+      "ireum": "오미자차",
+      "bunryu": "과일로 만든 차",
+      "seolmyeong": "오미자차(五味子茶): 오미자 는 5가지 맛으로 구성되어 있어 오미자라고 하는데, 오미자를 물에 끓여 만든다."
+    },
+    {
+      "ireum": "매실차",
+      "bunryu": "과일로 만든 차",
+      "seolmyeong": "매실차(梅实茶)는 녹색 과일 매실 에 설탕 을 이용하여 켜켜이 쌓아 재는데, 초보자들은 가끔 잘못하여 매실주 를 만들기도 한다."
+    },
+    {
+      "ireum": "모과차",
+      "bunryu": "과일로 만든 차",
+      "seolmyeong": ""
+    },
+    {
+      "ireum": "산수유차",
+      "bunryu": "과일로 만든 차",
+      "seolmyeong": "산수유차(山茱萸茶)는 붉게 익은 산수유 열매로 만든 차이다."
+    },
+    {
+      "ireum": "탱자차",
+      "bunryu": "과일로 만든 차",
+      "seolmyeong": "탱자차(橙子茶) 탱자 로 만들며, 모과차, 유자차 와 비슷하게 만든다. 그러나, 알콜화 과정이 일어나지는 않다."
+    },
+    {
+      "ireum": "뽕잎차",
+      "bunryu": "식물 잎으로 만든 차",
+      "seolmyeong": "뽕잎차는 뽕잎을 말린 후에 만든 차이다."
+    },
+    {
+      "ireum": "감잎차",
+      "bunryu": "식물 잎으로 만든 차",
+      "seolmyeong": "감잎차는 감잎을 말려 만드는데, 녹찻잎과 섞기도 한다."
+    },
+    {
+      "ireum": "솔잎차",
+      "bunryu": "식물 잎으로 만든 차",
+      "seolmyeong": "솔잎차는 소나무 잎으로 만든다."
+    },
+    {
+      "ireum": "국화차",
+      "bunryu": "식물 잎으로 만든 차",
+      "seolmyeong": "국화차(菊花茶)는 매실차, 탱자차 와 비슷하게 만든다. 단, 벌꿀로 만들고, 알콜화가 잘 일어나지 않는다."
+    },
+    {
+      "ireum": "이슬차",
+      "bunryu": "식물 잎으로 만든 차",
+      "seolmyeong": "이슬차는 수국 과 단풍잎 으로 만든다."
+    },
+    {
+      "ireum": "영지버섯차",
+      "bunryu": "기타",
+      "seolmyeong": "영지버섯차(灵芝茶)는 영지버섯 으로 만든 차이다."
+    },
+    {
+      "ireum": "송화밀수",
+      "bunryu": "기타",
+      "seolmyeong": "송화 밀수(松花蜜水)는 소나무의 꽃가루와 벌꿀을 물에 타먹는 것이다."
+    },
+    {
+      "ireum": "귤피차",
+      "bunryu": "기타",
+      "seolmyeong": "귤피차(橘皮茶)는 말린 귤 껍질로 만든 차이다."
+    },
+    {
+      "ireum": "귤강차",
+      "bunryu": "기타",
+      "seolmyeong": "귤강차(橘姜茶)는 말린 귤 껍질을 벌꿀 과 함께 끓인 차이다."
+    },
+    {
+      "ireum": "쌍화차",
+      "bunryu": "기타",
+      "seolmyeong": "쌍화차(双花茶)는 숙지황, 당귀, 천궁, 작약, 계피, 감초로 만든 차이다. 특이하게 약국에서 판매한다."
+    },
+    {
+      "ireum": "두충차",
+      "bunryu": "기타",
+      "seolmyeong": "두충차(杜仲茶)는 두충나무 의 껍질로 만든다."
+    },
+    {
+      "ireum": "동규자차",
+      "bunryu": "기타",
+      "seolmyeong": "동규자차(冬葵子茶)는 동규자 의 종자로 만든 차이다."
+    },
+    {
+      "ireum": "살구차",
+      "bunryu": "기타",
+      "seolmyeong": "살구차는 초여름에 익는 살구 의 씨, 그리고 살구 껍질을 이용해 만든 차이다."
+    },
+    {
+      "ireum": "감로차",
+      "bunryu": "기타",
+      "seolmyeong": "감로차(甘露茶)는 산수국의 잎으로 따서 만든 차이다."
+    },
+    {
+      "ireum": "보성녹차",
+      "bunryu": "녹차",
+      "seolmyeong": "전라남도 보성군 에서 나는 녹차이다. 감 잎을 첨가하기도 한다."
+    },
+    {
+      "ireum": "하동녹차",
+      "bunryu": "녹차",
+      "seolmyeong": "경상남도 하동군 에서 나는 녹차이다."
+    },
+    {
+      "ireum": "황차 (黃茶)",
+      "bunryu": "녹차",
+      "seolmyeong": "녹찻잎를 반발효 시킨 것으로, 풍미가 깊다."
+    }
+  ],
+  "meta": {
+    "title": "한국의 전통차 종류 - Free Download",
+    "description": "인삼차·유자차·오미자차·쌍화차 등 한국 전통차의 종류를 재료별(뿌리, 곡물·견과, 과일, 식물 잎, 기타, 녹차)로 분류하고 설명을 덧붙인 목록. Contains 37 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "한국의 전통차 종류 | ListBase",
+    "seo_description": "Download 한국의 전통차 종류 — 37 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 37 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/전통차"
+    ]
+  }
+}

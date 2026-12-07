@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-06T02:26:18.656Z",
-  "total_datasets": 627,
-  "total_records": 465326,
+  "generated": "2026-12-07T02:22:43.902Z",
+  "total_datasets": 628,
+  "total_records": 465363,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "geography",
@@ -4381,6 +4381,30 @@
         "xlsx": {
           "name": "ko-hanguk-guksu_KO.xlsx",
           "size": 8981
+        }
+      }
+    },
+    {
+      "id": "ko-hanguk-jeontongcha",
+      "name": "한국의 전통차 종류",
+      "category": "food",
+      "record_count": 37,
+      "columns": [
+        "ireum",
+        "bunryu",
+        "seolmyeong"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/전통차",
+      "updated": "2026-12",
+      "size": 9210,
+      "files": {
+        "csv": {
+          "name": "ko-hanguk-jeontongcha_KO.csv",
+          "size": 5267
+        },
+        "xlsx": {
+          "name": "ko-hanguk-jeontongcha_KO.xlsx",
+          "size": 9294
         }
       }
     },
