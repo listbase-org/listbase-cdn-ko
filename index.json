@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-07T02:22:53.531Z",
-  "total_datasets": 629,
-  "total_records": 465417,
+  "generated": "2026-12-08T02:17:26.286Z",
+  "total_datasets": 630,
+  "total_records": 465469,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "music",
@@ -9377,6 +9377,42 @@
         "xlsx": {
           "name": "ko-jibang-beobwon_KO.xlsx",
           "size": 7552
+        }
+      }
+    },
+    {
+      "id": "ko-tanhaek-sochu-mongnok",
+      "name": "대한민국의 탄핵소추안 목록",
+      "category": "law",
+      "record_count": 52,
+      "columns": [
+        "성명",
+        "직책",
+        "발의일",
+        "국회_의결일",
+        "재적",
+        "찬성",
+        "반대",
+        "기권",
+        "무효",
+        "국회_결과",
+        "헌재_결정일",
+        "헌재_인용",
+        "헌재_기각",
+        "헌재_각하",
+        "헌재_결과"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/탄핵",
+      "updated": "2026-12",
+      "size": 25240,
+      "files": {
+        "csv": {
+          "name": "ko-tanhaek-sochu-mongnok_KO.csv",
+          "size": 5950
+        },
+        "xlsx": {
+          "name": "ko-tanhaek-sochu-mongnok_KO.xlsx",
+          "size": 10457
         }
       }
     },
