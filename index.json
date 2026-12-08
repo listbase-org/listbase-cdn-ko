@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-08T02:17:26.286Z",
-  "total_datasets": 630,
-  "total_records": 465469,
+  "generated": "2026-12-08T02:17:35.046Z",
+  "total_datasets": 631,
+  "total_records": 465519,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "education",
@@ -1387,6 +1387,33 @@
         "xlsx": {
           "name": "ko-sido-jiyeongnae-chongsaengsan-2023_KO.xlsx",
           "size": 7388
+        }
+      }
+    },
+    {
+      "id": "ko-yeondobyeol-muyeok-suji",
+      "name": "대한민국의 연도별 수출입 및 무역수지 (1960~2010년)",
+      "category": "economy",
+      "record_count": 50,
+      "columns": [
+        "연도",
+        "수출금액_천달러",
+        "수출증가율_퍼센트",
+        "수입금액_천달러",
+        "수입증가율_퍼센트",
+        "무역수지_천달러"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/대한민국의_무역수지",
+      "updated": "2026-12",
+      "size": 14197,
+      "files": {
+        "csv": {
+          "name": "ko-yeondobyeol-muyeok-suji_KO.csv",
+          "size": 2772
+        },
+        "xlsx": {
+          "name": "ko-yeondobyeol-muyeok-suji_KO.xlsx",
+          "size": 8931
         }
       }
     },
