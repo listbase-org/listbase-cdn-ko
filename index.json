@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-08T02:17:35.046Z",
-  "total_datasets": 631,
-  "total_records": 465519,
+  "generated": "2026-12-08T02:17:44.543Z",
+  "total_datasets": 632,
+  "total_records": 465538,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "music",
@@ -9468,6 +9468,29 @@
         "xlsx": {
           "name": "ko-teukheocheongjang_KO.xlsx",
           "size": 9754
+        }
+      }
+    },
+    {
+      "id": "ko-yeondobyeol-sahyeong-jiphaeng",
+      "name": "대한민국의 연도별 사형 집행 인원 (1979~1997년)",
+      "category": "law",
+      "record_count": 19,
+      "columns": [
+        "연도",
+        "사형집행_인원"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/대한민국의_사형제",
+      "updated": "2026-12",
+      "size": 2840,
+      "files": {
+        "csv": {
+          "name": "ko-yeondobyeol-sahyeong-jiphaeng_KO.csv",
+          "size": 250
+        },
+        "xlsx": {
+          "name": "ko-yeondobyeol-sahyeong-jiphaeng_KO.xlsx",
+          "size": 6930
         }
       }
     },
