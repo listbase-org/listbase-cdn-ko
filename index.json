@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-08T02:17:44.543Z",
-  "total_datasets": 632,
-  "total_records": 465538,
+  "generated": "2026-12-09T02:24:19.604Z",
+  "total_datasets": 633,
+  "total_records": 465557,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "finance",
@@ -3672,6 +3672,34 @@
         "xlsx": {
           "name": "ko-seoul-bohosu_KO.xlsx",
           "size": 18635
+        }
+      }
+    },
+    {
+      "id": "ko-seoul-saengtae-gyeonggwan-bojeon-jiyeok",
+      "name": "서울특별시의 생태경관보전지역",
+      "category": "environment",
+      "record_count": 19,
+      "columns": [
+        "yuhyeong",
+        "ireum",
+        "daepyo_wichi",
+        "myeonjeok_m2",
+        "choecho_jijeong",
+        "hwakdae_byeongyeong",
+        "jijeong_sayu"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/서울특별시의_생태경관보전지역",
+      "updated": "2026-12",
+      "size": 7858,
+      "files": {
+        "csv": {
+          "name": "ko-seoul-saengtae-gyeonggwan-bojeon-jiyeok_KO.csv",
+          "size": 2600
+        },
+        "xlsx": {
+          "name": "ko-seoul-saengtae-gyeonggwan-bojeon-jiyeok_KO.xlsx",
+          "size": 8418
         }
       }
     },

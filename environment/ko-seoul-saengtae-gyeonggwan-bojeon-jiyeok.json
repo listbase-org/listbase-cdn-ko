@@ -1,0 +1,232 @@
+{
+  "id": "ko-seoul-saengtae-gyeonggwan-bojeon-jiyeok",
+  "name": "서울특별시의 생태경관보전지역",
+  "title": "서울특별시의 생태경관보전지역",
+  "description": "서울특별시가 지정한 생태경관보전지역의 유형(하천·산림·습지 등), 이름, 대표 위치, 면적(㎡), 최초 지정일, 확대·변경일, 지정 사유.",
+  "category": "environment",
+  "source": "https://ko.wikipedia.org/wiki/서울특별시의_생태경관보전지역",
+  "source_url": "https://ko.wikipedia.org/wiki/서울특별시의_생태경관보전지역",
+  "updated": "2026-12",
+  "record_count": 19,
+  "columns": [
+    {
+      "key": "yuhyeong",
+      "label": "Yuhyeong",
+      "type": "string"
+    },
+    {
+      "key": "ireum",
+      "label": "Ireum",
+      "type": "string"
+    },
+    {
+      "key": "daepyo_wichi",
+      "label": "Daepyo Wichi",
+      "type": "string"
+    },
+    {
+      "key": "myeonjeok_m2",
+      "label": "Myeonjeok M2",
+      "type": "number"
+    },
+    {
+      "key": "choecho_jijeong",
+      "label": "Choecho Jijeong",
+      "type": "string"
+    },
+    {
+      "key": "hwakdae_byeongyeong",
+      "label": "Hwakdae Byeongyeong",
+      "type": "string"
+    },
+    {
+      "key": "jijeong_sayu",
+      "label": "Jijeong Sayu",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "yuhyeong": "하천",
+      "ireum": "한강 밤섬",
+      "daepyo_wichi": "영등포구 여의도동 84-8, 마포구 당인동 314",
+      "myeonjeok_m2": 279281,
+      "choecho_jijeong": "1999년 8월 10일",
+      "hwakdae_byeongyeong": "2008년 12월 18일, 2014년 9월 18일",
+      "jijeong_sayu": "도심 속 철새도래지"
+    },
+    {
+      "yuhyeong": "하천",
+      "ireum": "탄천",
+      "daepyo_wichi": "강남구 대치동 4-20 등 강남구· 송파구 (탄천2교~대곡교)",
+      "myeonjeok_m2": 1151466,
+      "choecho_jijeong": "2002년 4월 15일",
+      "hwakdae_byeongyeong": "2008년 12월 18일",
+      "jijeong_sayu": "도심 속 자연하천"
+    },
+    {
+      "yuhyeong": "하천",
+      "ireum": "암사동",
+      "daepyo_wichi": "강동구 암사동 616",
+      "myeonjeok_m2": 270279,
+      "choecho_jijeong": "2002년 12월 30일",
+      "hwakdae_byeongyeong": "2008년 12월 18일, 2021년 12월 30일",
+      "jijeong_sayu": "한강변 자연호안"
+    },
+    {
+      "yuhyeong": "하천",
+      "ireum": "고덕동",
+      "daepyo_wichi": "강동구 고덕동 396",
+      "myeonjeok_m2": 320377,
+      "choecho_jijeong": "2004년 10월 20일",
+      "hwakdae_byeongyeong": "2007년 12월 27일",
+      "jijeong_sayu": "한강변 자연호안"
+    },
+    {
+      "yuhyeong": "하천",
+      "ireum": "성내천 하류",
+      "daepyo_wichi": "송파구 방이동 88-6",
+      "myeonjeok_m2": 69566,
+      "choecho_jijeong": "2009년 11월 26일",
+      "hwakdae_byeongyeong": "",
+      "jijeong_sayu": "도심 속 자연하천"
+    },
+    {
+      "yuhyeong": "하천",
+      "ireum": "한강 강서",
+      "daepyo_wichi": "강서구 개화동 168-2",
+      "myeonjeok_m2": 282747,
+      "choecho_jijeong": "2024년 12월 26일",
+      "hwakdae_byeongyeong": "",
+      "jijeong_sayu": "도심 속 자연하천, 생물다양성 풍부"
+    },
+    {
+      "yuhyeong": "습지",
+      "ireum": "둔촌동",
+      "daepyo_wichi": "강동구 둔촌동 212",
+      "myeonjeok_m2": 29952,
+      "choecho_jijeong": "2000년 3월 6일",
+      "hwakdae_byeongyeong": "2002년 12월 5일, 2013년 7월 4일",
+      "jijeong_sayu": "습지와 오리나무림"
+    },
+    {
+      "yuhyeong": "습지",
+      "ireum": "방이동",
+      "daepyo_wichi": "송파구 방이동 439-2",
+      "myeonjeok_m2": 58909,
+      "choecho_jijeong": "2002년 4월 15일",
+      "hwakdae_byeongyeong": "2005년 11월 24일",
+      "jijeong_sayu": "생물다양성 풍부"
+    },
+    {
+      "yuhyeong": "습지",
+      "ireum": "진관내동",
+      "daepyo_wichi": "은평구 진관동 282-1",
+      "myeonjeok_m2": 16639,
+      "choecho_jijeong": "2002년 12월 30일",
+      "hwakdae_byeongyeong": "",
+      "jijeong_sayu": "생물다양성 풍부"
+    },
+    {
+      "yuhyeong": "습지",
+      "ireum": "헌인릉",
+      "daepyo_wichi": "서초구 내곡동 산13-1",
+      "myeonjeok_m2": 56639,
+      "choecho_jijeong": "2005년 11월 24일",
+      "hwakdae_byeongyeong": "",
+      "jijeong_sayu": "오리나무림 발달"
+    },
+    {
+      "yuhyeong": "산림",
+      "ireum": "청계산 원터골",
+      "daepyo_wichi": "서초구 원지동 산4-38",
+      "myeonjeok_m2": 146281,
+      "choecho_jijeong": "2004년 10월 20일",
+      "hwakdae_byeongyeong": "",
+      "jijeong_sayu": "낙엽활엽수림대 발달"
+    },
+    {
+      "yuhyeong": "산림",
+      "ireum": "남산",
+      "daepyo_wichi": "중구 예장동 산5-6",
+      "myeonjeok_m2": 705101,
+      "choecho_jijeong": "2006년 7월 27일",
+      "hwakdae_byeongyeong": "2007년 12월 27일",
+      "jijeong_sayu": "남북 녹지축의 거점, 신갈나무 등 자연성 유지"
+    },
+    {
+      "yuhyeong": "산림",
+      "ireum": "불암산 삼육대",
+      "daepyo_wichi": "노원구 공릉동 산223-1",
+      "myeonjeok_m2": 204271,
+      "choecho_jijeong": "2006년 7월 27일",
+      "hwakdae_byeongyeong": "",
+      "jijeong_sayu": "서어나무 군집 분포"
+    },
+    {
+      "yuhyeong": "산림",
+      "ireum": "창덕궁 후원",
+      "daepyo_wichi": "종로구 와룡동 2-71",
+      "myeonjeok_m2": 440707,
+      "choecho_jijeong": "2006년 7월 27일",
+      "hwakdae_byeongyeong": "",
+      "jijeong_sayu": "도심 속 자연성 유지, 갈참나무 군집 분포"
+    },
+    {
+      "yuhyeong": "산림",
+      "ireum": "봉산",
+      "daepyo_wichi": "은평구 신사동 산93-16",
+      "myeonjeok_m2": 73478,
+      "choecho_jijeong": "2007년 12월 27일",
+      "hwakdae_byeongyeong": "",
+      "jijeong_sayu": "대규모 팥배나무 군집"
+    },
+    {
+      "yuhyeong": "산림",
+      "ireum": "인왕산",
+      "daepyo_wichi": "서대문구 홍제동 산1-1",
+      "myeonjeok_m2": 258098,
+      "choecho_jijeong": "2007년 12월 27일",
+      "hwakdae_byeongyeong": "",
+      "jijeong_sayu": "기암과 소나무 등 수려한 자연경관"
+    },
+    {
+      "yuhyeong": "산림",
+      "ireum": "관악산",
+      "daepyo_wichi": "관악구 신림동 산56-1",
+      "myeonjeok_m2": 748174,
+      "choecho_jijeong": "2009년 11월 26일",
+      "hwakdae_byeongyeong": "",
+      "jijeong_sayu": "회양목 군락 자생지"
+    },
+    {
+      "yuhyeong": "산림",
+      "ireum": "백사실 계곡",
+      "daepyo_wichi": "종로구 부암동 산7",
+      "myeonjeok_m2": 132353,
+      "choecho_jijeong": "2009년 11월 26일",
+      "hwakdae_byeongyeong": "2020년 6월 4일",
+      "jijeong_sayu": "자연생태와 경관 우수"
+    },
+    {
+      "yuhyeong": "합계 (18곳)",
+      "ireum": "합계 (18곳)",
+      "daepyo_wichi": "합계 (18곳)",
+      "myeonjeok_m2": 5244318,
+      "choecho_jijeong": "",
+      "hwakdae_byeongyeong": "",
+      "jijeong_sayu": ""
+    }
+  ],
+  "meta": {
+    "title": "서울특별시의 생태경관보전지역 - Free Download",
+    "description": "서울특별시가 지정한 생태경관보전지역의 유형(하천·산림·습지 등), 이름, 대표 위치, 면적(㎡), 최초 지정일, 확대·변경일, 지정 사유. Contains 19 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "서울특별시의 생태경관보전지역 | ListBase",
+    "seo_description": "Download 서울특별시의 생태경관보전지역 — 19 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 19 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/서울특별시의_생태경관보전지역"
+    ]
+  }
+}
