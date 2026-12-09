@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-09T02:24:19.604Z",
-  "total_datasets": 633,
-  "total_records": 465557,
+  "generated": "2026-12-09T02:24:28.241Z",
+  "total_datasets": 634,
+  "total_records": 465617,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "tourism",
@@ -15323,6 +15323,38 @@
         "xlsx": {
           "name": "ko-yoil-mit-sigan-yongeo_KO.xlsx",
           "size": 7584
+        }
+      }
+    },
+    {
+      "id": "ko-yuksip-gapja",
+      "name": "육십갑자(60간지) 목록",
+      "category": "time",
+      "record_count": 60,
+      "columns": [
+        "sunseo",
+        "ganji",
+        "hangul",
+        "eumyang",
+        "ohaeng",
+        "sibiji",
+        "junggugeo_pinyin",
+        "ilboneo_eumdok",
+        "ilboneo_hundok",
+        "beteuname",
+        "choegeun_yeondo"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/간지",
+      "updated": "2026-12",
+      "size": 25158,
+      "files": {
+        "csv": {
+          "name": "ko-yuksip-gapja_KO.csv",
+          "size": 8927
+        },
+        "xlsx": {
+          "name": "ko-yuksip-gapja_KO.xlsx",
+          "size": 12286
         }
       }
     },
