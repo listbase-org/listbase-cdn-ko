@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-10T02:20:24.217Z",
-  "total_datasets": 635,
-  "total_records": 465756,
+  "generated": "2026-12-10T02:20:33.102Z",
+  "total_datasets": 636,
+  "total_records": 465907,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "law",
@@ -8997,6 +8997,31 @@
         "xlsx": {
           "name": "ko-hangugeosik-yeongeo-konglish_KO.xlsx",
           "size": 9484
+        }
+      }
+    },
+    {
+      "id": "ko-inteonet-sinjoeo",
+      "name": "대한민국의 인터넷 신조어 목록",
+      "category": "language",
+      "record_count": 151,
+      "columns": [
+        "sinjoeo",
+        "cho_seong",
+        "tteut",
+        "gubun"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/대한민국의_인터넷_신조어_목록",
+      "updated": "2026-12",
+      "size": 44018,
+      "files": {
+        "csv": {
+          "name": "ko-inteonet-sinjoeo_KO.csv",
+          "size": 29966
+        },
+        "xlsx": {
+          "name": "ko-inteonet-sinjoeo_KO.xlsx",
+          "size": 20995
         }
       }
     },
