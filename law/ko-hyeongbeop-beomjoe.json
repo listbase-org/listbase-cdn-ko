@@ -1,0 +1,736 @@
+{
+  "id": "ko-hyeongbeop-beomjoe",
+  "name": "대한민국 형법상 범죄 목록",
+  "title": "대한민국 형법상 범죄 목록",
+  "description": "대한민국 형법에 규정된 범죄(죄명)를 보호법익에 따른 대분류·중분류별로 정리한 목록.",
+  "category": "law",
+  "source": "https://ko.wikipedia.org/wiki/대한민국_형법상_범죄_목록",
+  "source_url": "https://ko.wikipedia.org/wiki/대한민국_형법상_범죄_목록",
+  "updated": "2026-12",
+  "record_count": 139,
+  "columns": [
+    {
+      "key": "joemyeong",
+      "label": "Joemyeong",
+      "type": "string"
+    },
+    {
+      "key": "daebunryu",
+      "label": "Daebunryu",
+      "type": "string"
+    },
+    {
+      "key": "jungbunryu",
+      "label": "Jungbunryu",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "joemyeong": "내란죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "외환유치죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "국기에 관한 죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "국교에 관한 죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "직무유기죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": "공무원의 직무에 관한 죄"
+    },
+    {
+      "joemyeong": "직권남용죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": "공무원의 직무에 관한 죄"
+    },
+    {
+      "joemyeong": "불법체포, 불법감금죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": "공무원의 직무에 관한 죄"
+    },
+    {
+      "joemyeong": "폭행·가혹행위죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": "공무원의 직무에 관한 죄"
+    },
+    {
+      "joemyeong": "피의사실공표죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": "공무원의 직무에 관한 죄"
+    },
+    {
+      "joemyeong": "공무상비밀누설죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": "공무원의 직무에 관한 죄"
+    },
+    {
+      "joemyeong": "선거방해죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": "공무원의 직무에 관한 죄"
+    },
+    {
+      "joemyeong": "수뢰죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": "공무원의 직무에 관한 죄"
+    },
+    {
+      "joemyeong": "사전수뢰죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": "공무원의 직무에 관한 죄"
+    },
+    {
+      "joemyeong": "제3자 뇌물공여죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": "공무원의 직무에 관한 죄"
+    },
+    {
+      "joemyeong": "수뢰후부청처사죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": "공무원의 직무에 관한 죄"
+    },
+    {
+      "joemyeong": "사후수리죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": "공무원의 직무에 관한 죄"
+    },
+    {
+      "joemyeong": "알선수리죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": "공무원의 직무에 관한 죄"
+    },
+    {
+      "joemyeong": "증뢰죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": "공무원의 직무에 관한 죄"
+    },
+    {
+      "joemyeong": "공무집행방해죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": "공무방해에 관한 죄"
+    },
+    {
+      "joemyeong": "직무강요죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": "공무방해에 관한 죄"
+    },
+    {
+      "joemyeong": "위계에 의한 공무집행방해죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": "공무방해에 관한 죄"
+    },
+    {
+      "joemyeong": "법정·국회의장모욕죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": "공무방해에 관한 죄"
+    },
+    {
+      "joemyeong": "인권옹호직무방해죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": "공무방해에 관한 죄"
+    },
+    {
+      "joemyeong": "공무상비밀표시무효죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": "공무방해에 관한 죄"
+    },
+    {
+      "joemyeong": "공용서류 등 무효죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": "공무방해에 관한 죄"
+    },
+    {
+      "joemyeong": "공용물파괴죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": "공무방해에 관한 죄"
+    },
+    {
+      "joemyeong": "공무상 보관물 무효죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": "공무방해에 관한 죄"
+    },
+    {
+      "joemyeong": "특수공무방해죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": "공무방해에 관한 죄"
+    },
+    {
+      "joemyeong": "도주죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": "도주와 범인은닉의 죄"
+    },
+    {
+      "joemyeong": "집합명령위반죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": "도주와 범인은닉의 죄"
+    },
+    {
+      "joemyeong": "특수도주죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": "도주와 범인은닉의 죄"
+    },
+    {
+      "joemyeong": "도주원조죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": "도주와 범인은닉의 죄"
+    },
+    {
+      "joemyeong": "범인은닉죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": "도주와 범인은닉의 죄"
+    },
+    {
+      "joemyeong": "위증죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": "위증과 증거인멸의 죄"
+    },
+    {
+      "joemyeong": "증거인멸죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": "위증과 증거인멸의 죄"
+    },
+    {
+      "joemyeong": "무고죄",
+      "daebunryu": "국가의 존립·안전과 권위에 대한 죄",
+      "jungbunryu": "무고의 죄"
+    },
+    {
+      "joemyeong": "범죄단체조직죄",
+      "daebunryu": "사회질서에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "소요죄",
+      "daebunryu": "사회질서에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "다중불해산죄",
+      "daebunryu": "사회질서에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "전시공수계약불이행·방해죄",
+      "daebunryu": "사회질서에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "공무원자격사칭죄",
+      "daebunryu": "사회질서에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "폭발물에 관한 죄",
+      "daebunryu": "사회질서에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "방화죄",
+      "daebunryu": "사회질서에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "공공위험죄",
+      "daebunryu": "사회질서에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "진화방해죄",
+      "daebunryu": "사회질서에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "실화죄",
+      "daebunryu": "사회질서에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "폭발물파열죄",
+      "daebunryu": "사회질서에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "가스 등 공작물손괴죄",
+      "daebunryu": "사회질서에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "일수죄",
+      "daebunryu": "사회질서에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "방수방해죄",
+      "daebunryu": "사회질서에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "과실일수죄",
+      "daebunryu": "사회질서에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "수리방해죄",
+      "daebunryu": "사회질서에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "교통방해의 죄",
+      "daebunryu": "사회질서에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "음용수에 관한 죄",
+      "daebunryu": "사회질서에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "아편에 관한 죄",
+      "daebunryu": "사회질서에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "통화위조변조죄",
+      "daebunryu": "공공의 신용에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "기타 통화에 관한 죄",
+      "daebunryu": "공공의 신용에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "유가증권에 관한 죄",
+      "daebunryu": "공공의 신용에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "우표·인지에 관한 죄",
+      "daebunryu": "공공의 신용에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "문서에 관한 죄",
+      "daebunryu": "공공의 신용에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "공문서위조변조죄",
+      "daebunryu": "공공의 신용에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "허위공문서작성죄",
+      "daebunryu": "공공의 신용에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "공정증서원본 등 부실기재죄",
+      "daebunryu": "공공의 신용에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "허위공문서 등 행사죄",
+      "daebunryu": "공공의 신용에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "공문서부정행사죄",
+      "daebunryu": "공공의 신용에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "사문서위조변조죄",
+      "daebunryu": "공공의 신용에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "기타 사문서에 관한 죄",
+      "daebunryu": "공공의 신용에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "인장에 관한 죄",
+      "daebunryu": "공공의 신용에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "신앙에 관한 죄",
+      "daebunryu": "도덕적 질서에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "풍속을 해하는 죄",
+      "daebunryu": "도덕적 질서에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "음행매개죄",
+      "daebunryu": "도덕적 질서에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "음란물건반포죄",
+      "daebunryu": "도덕적 질서에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "음란물건제조죄",
+      "daebunryu": "도덕적 질서에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "공연음란죄",
+      "daebunryu": "도덕적 질서에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "도박죄",
+      "daebunryu": "도덕적 질서에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "도박개장죄",
+      "daebunryu": "도덕적 질서에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "복표죄",
+      "daebunryu": "도덕적 질서에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "살인죄",
+      "daebunryu": "생명·신체에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "존속살해죄",
+      "daebunryu": "생명·신체에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "영아살해죄",
+      "daebunryu": "생명·신체에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "촉탁·승낙에 의한 살인죄(동의살인죄)",
+      "daebunryu": "생명·신체에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "자살교사·방조죄",
+      "daebunryu": "생명·신체에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "위계·위력에 의한 살인죄",
+      "daebunryu": "생명·신체에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "살인예비·음모죄",
+      "daebunryu": "생명·신체에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "상해죄",
+      "daebunryu": "생명·신체에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "상해치사죄",
+      "daebunryu": "생명·신체에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "폭행죄",
+      "daebunryu": "생명·신체에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "특수폭행죄",
+      "daebunryu": "생명·신체에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "폭행치사상죄",
+      "daebunryu": "생명·신체에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "과실치사상죄",
+      "daebunryu": "생명·신체에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "업무상 과실치사상죄",
+      "daebunryu": "생명·신체에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "낙태죄",
+      "daebunryu": "생명·신체에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "유기죄",
+      "daebunryu": "생명·신체에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "학대죄",
+      "daebunryu": "생명·신체에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "아동혹사죄",
+      "daebunryu": "생명·신체에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "명예훼손죄",
+      "daebunryu": "명예·신용에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "사자명예훼손죄",
+      "daebunryu": "명예·신용에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "출판명예훼손죄",
+      "daebunryu": "명예·신용에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "모욕죄",
+      "daebunryu": "명예·신용에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "신용훼손죄",
+      "daebunryu": "명예·신용에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "업무방해죄",
+      "daebunryu": "명예·신용에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "경매·입찰방해죄",
+      "daebunryu": "명예·신용에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "비밀침해죄",
+      "daebunryu": "사생활의 평온에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "업무상 비밀누설죄",
+      "daebunryu": "사생활의 평온에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "주거침입죄·퇴거불응죄",
+      "daebunryu": "사생활의 평온에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "주거수색죄",
+      "daebunryu": "사생활의 평온에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "권리행사방해죄",
+      "daebunryu": "사생활의 평온에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "강요죄",
+      "daebunryu": "사생활의 평온에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "점유강취죄",
+      "daebunryu": "사생활의 평온에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "준점유강취죄",
+      "daebunryu": "사생활의 평온에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "중권리행사방해죄",
+      "daebunryu": "사생활의 평온에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "강제집행면탈죄",
+      "daebunryu": "사생활의 평온에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "재산죄",
+      "daebunryu": "재산에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "절도죄",
+      "daebunryu": "재산에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "야간주거침입절도죄",
+      "daebunryu": "재산에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "특수절도죄",
+      "daebunryu": "재산에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "강도죄",
+      "daebunryu": "재산에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "준강도죄",
+      "daebunryu": "재산에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "약취강도죄",
+      "daebunryu": "재산에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "강도상해치상죄·강도살인치사죄",
+      "daebunryu": "재산에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "강도강간죄",
+      "daebunryu": "재산에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "해상강도죄",
+      "daebunryu": "재산에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "사기와 공갈의 죄",
+      "daebunryu": "재산에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "사기죄",
+      "daebunryu": "재산에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "준사기죄",
+      "daebunryu": "재산에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "부당이득죄",
+      "daebunryu": "재산에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "공갈죄",
+      "daebunryu": "재산에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "횡령죄",
+      "daebunryu": "재산에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "업무상 횡령죄",
+      "daebunryu": "재산에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "점유이탈물횡령죄",
+      "daebunryu": "재산에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "배임죄",
+      "daebunryu": "재산에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "업무상 배임죄",
+      "daebunryu": "재산에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "배임수증재죄",
+      "daebunryu": "재산에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "장물죄",
+      "daebunryu": "재산에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "재물·문서손괴죄",
+      "daebunryu": "재산에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "공익건조물파괴죄",
+      "daebunryu": "재산에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "중손괴죄",
+      "daebunryu": "재산에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "특수손괴죄",
+      "daebunryu": "재산에 대한 죄",
+      "jungbunryu": ""
+    },
+    {
+      "joemyeong": "경계침범죄",
+      "daebunryu": "재산에 대한 죄",
+      "jungbunryu": ""
+    }
+  ],
+  "meta": {
+    "title": "대한민국 형법상 범죄 목록 - Free Download",
+    "description": "대한민국 형법에 규정된 범죄(죄명)를 보호법익에 따른 대분류·중분류별로 정리한 목록. Contains 139 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "대한민국 형법상 범죄 목록 | ListBase",
+    "seo_description": "Download 대한민국 형법상 범죄 목록 — 139 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 139 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/대한민국_형법상_범죄_목록"
+    ]
+  }
+}
