@@ -1,0 +1,274 @@
+{
+  "id": "ko-jeongbo-boan-sago",
+  "name": "대한민국의 정보 보안 사고 목록",
+  "title": "대한민국의 정보 보안 사고 목록",
+  "description": "대한민국에서 발생한 주요 정보 보안 사고(해킹, 개인정보 유출, DDoS 공격 등)의 발생 시기, 관련 기관·기업, 사고 유형, 피해 규모.",
+  "category": "tech",
+  "source": "https://ko.wikipedia.org/wiki/대한민국의_정보_보안_사고_목록",
+  "source_url": "https://ko.wikipedia.org/wiki/대한민국의_정보_보안_사고_목록",
+  "updated": "2026-12",
+  "record_count": 38,
+  "columns": [
+    {
+      "key": "sigi",
+      "label": "Sigi",
+      "type": "string"
+    },
+    {
+      "key": "gigwan",
+      "label": "Gigwan",
+      "type": "string"
+    },
+    {
+      "key": "yuhyeong",
+      "label": "Yuhyeong",
+      "type": "string"
+    },
+    {
+      "key": "pihae_gyumo",
+      "label": "Pihae Gyumo",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "sigi": "2003년 1월",
+      "gigwan": "KT",
+      "yuhyeong": "DNS서버공격",
+      "pihae_gyumo": "9시간 간 마비"
+    },
+    {
+      "sigi": "2005년 5월",
+      "gigwan": "엔씨소프트",
+      "yuhyeong": "개인정보유출",
+      "pihae_gyumo": "50만명"
+    },
+    {
+      "sigi": "2008년 2월",
+      "gigwan": "옥션",
+      "yuhyeong": "개인정보유출",
+      "pihae_gyumo": "1,863만명"
+    },
+    {
+      "sigi": "2008년 4월",
+      "gigwan": "하나로텔레콤",
+      "yuhyeong": "개인정보유출",
+      "pihae_gyumo": "600만명"
+    },
+    {
+      "sigi": "2008년 9월",
+      "gigwan": "GS칼텍스",
+      "yuhyeong": "개인정보유출",
+      "pihae_gyumo": "1,125만명"
+    },
+    {
+      "sigi": "2009년 7월",
+      "gigwan": "정부기관, 포털, 은행",
+      "yuhyeong": "사이트 마비",
+      "pihae_gyumo": ""
+    },
+    {
+      "sigi": "2010년 3월",
+      "gigwan": "신세계몰",
+      "yuhyeong": "개인정보유출",
+      "pihae_gyumo": "820만명"
+    },
+    {
+      "sigi": "2011년 3월",
+      "gigwan": "정부기관, 포털, 은행",
+      "yuhyeong": "사이트 마비",
+      "pihae_gyumo": ""
+    },
+    {
+      "sigi": "2011년 4월",
+      "gigwan": "현대캐피탈",
+      "yuhyeong": "개인정보유출",
+      "pihae_gyumo": "175만명"
+    },
+    {
+      "sigi": "2011년 4월",
+      "gigwan": "농협",
+      "yuhyeong": "전산망 마비",
+      "pihae_gyumo": "수백억원 추정"
+    },
+    {
+      "sigi": "2011년 7월",
+      "gigwan": "SK컴즈",
+      "yuhyeong": "개인정보유출",
+      "pihae_gyumo": "3,500만명"
+    },
+    {
+      "sigi": "2011년 8월",
+      "gigwan": "한국앱손",
+      "yuhyeong": "개인정보유출",
+      "pihae_gyumo": "35만명"
+    },
+    {
+      "sigi": "2011년 10월",
+      "gigwan": "선거관리위원회",
+      "yuhyeong": "사이트 마비",
+      "pihae_gyumo": ""
+    },
+    {
+      "sigi": "2011년 11월",
+      "gigwan": "넥슨",
+      "yuhyeong": "개인정보유출",
+      "pihae_gyumo": "1,320만명"
+    },
+    {
+      "sigi": "2012년 3월",
+      "gigwan": "SK텔레콤, KT",
+      "yuhyeong": "개인정보유출",
+      "pihae_gyumo": "20만명"
+    },
+    {
+      "sigi": "2012년 5월",
+      "gigwan": "EBS",
+      "yuhyeong": "개인정보유출",
+      "pihae_gyumo": "400만명"
+    },
+    {
+      "sigi": "2012년 6월",
+      "gigwan": "코웨이",
+      "yuhyeong": "개인정보유출",
+      "pihae_gyumo": "198만명"
+    },
+    {
+      "sigi": "2012년 7월",
+      "gigwan": "KT",
+      "yuhyeong": "개인정보유출",
+      "pihae_gyumo": "870만명"
+    },
+    {
+      "sigi": "2013년 3월",
+      "gigwan": "MBC, KBS, 신한은행, 농협 등",
+      "yuhyeong": "전산망 마비",
+      "pihae_gyumo": ""
+    },
+    {
+      "sigi": "2013년 4월",
+      "gigwan": "SC제일은행, 씨티은행",
+      "yuhyeong": "개인정보유출",
+      "pihae_gyumo": "13만명"
+    },
+    {
+      "sigi": "2013년 5월",
+      "gigwan": "민족문제연구소",
+      "yuhyeong": "개인정보유출",
+      "pihae_gyumo": "912명"
+    },
+    {
+      "sigi": "2013년 6월",
+      "gigwan": "새누리당, 군장병, 청와대, 주한미군",
+      "yuhyeong": "개인정보유출",
+      "pihae_gyumo": "294만명"
+    },
+    {
+      "sigi": "2014년 1월",
+      "gigwan": "KB국민카드, 롯데카드, NH농협은행",
+      "yuhyeong": "개인정보유출",
+      "pihae_gyumo": "2,000만명"
+    },
+    {
+      "sigi": "2014년 3월",
+      "gigwan": "KT",
+      "yuhyeong": "개인정보유출",
+      "pihae_gyumo": "1,200만명"
+    },
+    {
+      "sigi": "2014년 3월",
+      "gigwan": "SKT, LG U+ 등",
+      "yuhyeong": "개인정보유출",
+      "pihae_gyumo": "1,230만명"
+    },
+    {
+      "sigi": "2014년 3월",
+      "gigwan": "국토교통부",
+      "yuhyeong": "개인정보유출",
+      "pihae_gyumo": "2,000만명"
+    },
+    {
+      "sigi": "2015년 9월",
+      "gigwan": "뽐뿌",
+      "yuhyeong": "개인정보유출",
+      "pihae_gyumo": "200만명"
+    },
+    {
+      "sigi": "2016년 7월",
+      "gigwan": "인터파크",
+      "yuhyeong": "개인정보유출",
+      "pihae_gyumo": "1,030만 건"
+    },
+    {
+      "sigi": "2017년 4월",
+      "gigwan": "야피존",
+      "yuhyeong": "가상화폐유출",
+      "pihae_gyumo": "55억원"
+    },
+    {
+      "sigi": "2017년 6월",
+      "gigwan": "빗썸",
+      "yuhyeong": "개인정보유출",
+      "pihae_gyumo": "3만 6천명"
+    },
+    {
+      "sigi": "2017년 7월",
+      "gigwan": "유진투자선물, 디비피아 등 20개 업체",
+      "yuhyeong": "개인정보유출",
+      "pihae_gyumo": "3,300만 건"
+    },
+    {
+      "sigi": "2017년 9월",
+      "gigwan": "이스트소프트",
+      "yuhyeong": "개인정보유출",
+      "pihae_gyumo": "13만 건"
+    },
+    {
+      "sigi": "2017년 9월",
+      "gigwan": "하나투어",
+      "yuhyeong": "개인정보유출",
+      "pihae_gyumo": "100만 건"
+    },
+    {
+      "sigi": "2017년 12월",
+      "gigwan": "유빗(구 야피존)",
+      "yuhyeong": "가상화폐유출",
+      "pihae_gyumo": "172억원"
+    },
+    {
+      "sigi": "2018년 6월",
+      "gigwan": "코인레일",
+      "yuhyeong": "가상화폐유출",
+      "pihae_gyumo": "400억원"
+    },
+    {
+      "sigi": "2018년 6월",
+      "gigwan": "빗썸",
+      "yuhyeong": "가상화폐유출",
+      "pihae_gyumo": "350억원"
+    },
+    {
+      "sigi": "2019년 4월",
+      "gigwan": "네이버",
+      "yuhyeong": "개인정보유출",
+      "pihae_gyumo": "2,200여명"
+    },
+    {
+      "sigi": "2019년 11월",
+      "gigwan": "업비트",
+      "yuhyeong": "가상화폐유출",
+      "pihae_gyumo": "580억원"
+    }
+  ],
+  "meta": {
+    "title": "대한민국의 정보 보안 사고 목록 - Free Download",
+    "description": "대한민국에서 발생한 주요 정보 보안 사고(해킹, 개인정보 유출, DDoS 공격 등)의 발생 시기, 관련 기관·기업, 사고 유형, 피해 규모. Contains 38 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "대한민국의 정보 보안 사고 목록 | ListBase",
+    "seo_description": "Download 대한민국의 정보 보안 사고 목록 — 38 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 38 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/대한민국의_정보_보안_사고_목록"
+    ]
+  }
+}

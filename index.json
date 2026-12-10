@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-10T02:20:33.102Z",
-  "total_datasets": 636,
-  "total_records": 465907,
+  "generated": "2026-12-10T02:20:42.553Z",
+  "total_datasets": 637,
+  "total_records": 465945,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 18
+      "dataset_count": 19
     },
     {
       "id": "time",
@@ -14644,6 +14644,31 @@
         "xlsx": {
           "name": "ko-imoji-ireum_KO.xlsx",
           "size": 105574
+        }
+      }
+    },
+    {
+      "id": "ko-jeongbo-boan-sago",
+      "name": "대한민국의 정보 보안 사고 목록",
+      "category": "tech",
+      "record_count": 38,
+      "columns": [
+        "sigi",
+        "gigwan",
+        "yuhyeong",
+        "pihae_gyumo"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/대한민국의_정보_보안_사고_목록",
+      "updated": "2026-12",
+      "size": 7521,
+      "files": {
+        "csv": {
+          "name": "ko-jeongbo-boan-sago_KO.csv",
+          "size": 2567
+        },
+        "xlsx": {
+          "name": "ko-jeongbo-boan-sago_KO.xlsx",
+          "size": 8353
         }
       }
     },
