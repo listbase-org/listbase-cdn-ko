@@ -1,0 +1,160 @@
+{
+  "id": "ko-jeongdang-jeongchaek-yeonguso",
+  "name": "대한민국 정당 정책연구소 목록",
+  "title": "대한민국 정당 정책연구소 목록",
+  "description": "정당법에 따라 설립된 대한민국 정당 부설 정책연구소(정책연구원) 목록 – 연구소명, 소속 정당, 이사장, 원장, 설립일, 법인 등록일.",
+  "category": "politics",
+  "source": "https://ko.wikipedia.org/wiki/대한민국의_정당_목록",
+  "source_url": "https://ko.wikipedia.org/wiki/대한민국의_정당_목록",
+  "updated": "2026-12",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "jeongchaek_yeonguwon",
+      "label": "Jeongchaek Yeonguwon",
+      "type": "string"
+    },
+    {
+      "key": "jeongdang",
+      "label": "Jeongdang",
+      "type": "string"
+    },
+    {
+      "key": "isajang",
+      "label": "Isajang",
+      "type": "string"
+    },
+    {
+      "key": "wonjang",
+      "label": "Wonjang",
+      "type": "string"
+    },
+    {
+      "key": "seollibil",
+      "label": "Seollibil",
+      "type": "string"
+    },
+    {
+      "key": "beobin_deungnogil",
+      "label": "Beobin Deungnogil",
+      "type": "date"
+    }
+  ],
+  "rows": [
+    {
+      "jeongchaek_yeonguwon": "민주연구원",
+      "jeongdang": "더불어민주당",
+      "isajang": "정청래",
+      "wonjang": "이재영",
+      "seollibil": "2008년 8월 21일",
+      "beobin_deungnogil": "2008-09-04"
+    },
+    {
+      "jeongchaek_yeonguwon": "여의도연구원",
+      "jeongdang": "국민의힘",
+      "isajang": "장동혁",
+      "wonjang": "조승환",
+      "seollibil": "1995년 2월 3일",
+      "beobin_deungnogil": "2004-11-26"
+    },
+    {
+      "jeongchaek_yeonguwon": "혁신정책연구원",
+      "jeongdang": "조국혁신당",
+      "isajang": "조국",
+      "wonjang": "조국",
+      "seollibil": "2024년 6월 11일",
+      "beobin_deungnogil": "2024-06-11"
+    },
+    {
+      "jeongchaek_yeonguwon": "진보정책연구원",
+      "jeongdang": "진보당",
+      "isajang": "김재연",
+      "wonjang": "신석진",
+      "seollibil": "2018년 1월 12일",
+      "beobin_deungnogil": "2018-01-12"
+    },
+    {
+      "jeongchaek_yeonguwon": "개혁연구원",
+      "jeongdang": "개혁신당",
+      "isajang": "이준석",
+      "wonjang": "김두수",
+      "seollibil": "2023년 11월 15일",
+      "beobin_deungnogil": "2023-11-15"
+    },
+    {
+      "jeongchaek_yeonguwon": "기본소득정책연구소",
+      "jeongdang": "기본소득당",
+      "isajang": "용혜인",
+      "wonjang": "오준호",
+      "seollibil": "2020년 10월 27일",
+      "beobin_deungnogil": "2020-10-27"
+    },
+    {
+      "jeongchaek_yeonguwon": "불평등연구소",
+      "jeongdang": "사회민주당",
+      "isajang": "천호선",
+      "wonjang": "천호선",
+      "seollibil": "2024년 11월 21일",
+      "beobin_deungnogil": "2024-11-21"
+    },
+    {
+      "jeongchaek_yeonguwon": "혁신과미래연구원",
+      "jeongdang": "민주평화당",
+      "isajang": "(공석)",
+      "wonjang": "오세문",
+      "seollibil": "2018년 10월 30일",
+      "beobin_deungnogil": "2018-10-30"
+    },
+    {
+      "jeongchaek_yeonguwon": "민주평화연구원",
+      "jeongdang": "민주평화당",
+      "isajang": "(공석)",
+      "wonjang": "(공석)",
+      "seollibil": "2018년 3월 15일",
+      "beobin_deungnogil": "2018-03-15"
+    },
+    {
+      "jeongchaek_yeonguwon": "새미래연구원",
+      "jeongdang": "새미래민주당",
+      "isajang": "전병헌",
+      "wonjang": "김성주",
+      "seollibil": "2024년 6월 25일",
+      "beobin_deungnogil": "2024-06-25"
+    },
+    {
+      "jeongchaek_yeonguwon": "애국정책전략연구원",
+      "jeongdang": "우리공화당",
+      "isajang": "조원진",
+      "wonjang": "이주천",
+      "seollibil": "2018년 12월 11일",
+      "beobin_deungnogil": "2018-12-11"
+    },
+    {
+      "jeongchaek_yeonguwon": "광화문연구원",
+      "jeongdang": "자유통일당",
+      "isajang": "김종대",
+      "wonjang": "(공석)",
+      "seollibil": "2024년 12월 24일",
+      "beobin_deungnogil": "2024-12-24"
+    },
+    {
+      "jeongchaek_yeonguwon": "정의정책연구소",
+      "jeongdang": "정의당",
+      "isajang": "조돈문",
+      "wonjang": "(공석)",
+      "seollibil": "2013년 12월 11일",
+      "beobin_deungnogil": "2012-12-11"
+    }
+  ],
+  "meta": {
+    "title": "대한민국 정당 정책연구소 목록 - Free Download",
+    "description": "정당법에 따라 설립된 대한민국 정당 부설 정책연구소(정책연구원) 목록 – 연구소명, 소속 정당, 이사장, 원장, 설립일, 법인 등록일. Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "대한민국 정당 정책연구소 목록 | ListBase",
+    "seo_description": "Download 대한민국 정당 정책연구소 목록 — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/대한민국의_정당_목록"
+    ]
+  }
+}

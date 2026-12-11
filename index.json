@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-10T02:20:42.553Z",
-  "total_datasets": 637,
-  "total_records": 465945,
+  "generated": "2026-12-11T02:22:19.821Z",
+  "total_datasets": 638,
+  "total_records": 465958,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "reference",
@@ -10285,6 +10285,33 @@
         "xlsx": {
           "name": "ko-jeongdang_KO.xlsx",
           "size": 8249
+        }
+      }
+    },
+    {
+      "id": "ko-jeongdang-jeongchaek-yeonguso",
+      "name": "대한민국 정당 정책연구소 목록",
+      "category": "politics",
+      "record_count": 13,
+      "columns": [
+        "jeongchaek_yeonguwon",
+        "jeongdang",
+        "isajang",
+        "wonjang",
+        "seollibil",
+        "beobin_deungnogil"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/대한민국의_정당_목록",
+      "updated": "2026-12",
+      "size": 5151,
+      "files": {
+        "csv": {
+          "name": "ko-jeongdang-jeongchaek-yeonguso_KO.csv",
+          "size": 1363
+        },
+        "xlsx": {
+          "name": "ko-jeongdang-jeongchaek-yeonguso_KO.xlsx",
+          "size": 7730
         }
       }
     },
