@@ -1,0 +1,391 @@
+{
+  "id": "ko-namul-jaeryo",
+  "name": "나물 재료 목록 (채소·해초·버섯 등)",
+  "title": "나물 재료 목록 (채소·해초·버섯 등)",
+  "description": "한국 요리의 나물로 쓰이는 재료 목록 – 채소, 해초, 버섯 및 기타로 분류하고 세부 종류(예: 취나물 – 참취, 곰취)를 함께 정리.",
+  "category": "food",
+  "source": "https://ko.wikipedia.org/wiki/나물",
+  "source_url": "https://ko.wikipedia.org/wiki/나물",
+  "updated": "2026-12",
+  "record_count": 70,
+  "columns": [
+    {
+      "key": "jaeryo",
+      "label": "Jaeryo",
+      "type": "string"
+    },
+    {
+      "key": "bunryu",
+      "label": "Bunryu",
+      "type": "string"
+    },
+    {
+      "key": "sebu_jongnyu",
+      "label": "Sebu Jongnyu",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "jaeryo": "애호박",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "박",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "방아",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "방풍",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "움",
+      "bunryu": "채소",
+      "sebu_jongnyu": "콩나물, 숙주나물"
+    },
+    {
+      "jaeryo": "비름",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "봄동",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "부추",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "참나물",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "초피",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "취나물",
+      "bunryu": "채소",
+      "sebu_jongnyu": "참취, 곰취, 서덜취"
+    },
+    {
+      "jaeryo": "곤달비",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "달래",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "다래순",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "더덕",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "돌나물",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "도라지",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "두릅",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "음나무순",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "가지",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "갓",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "근대",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "깻잎",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "꿩의다리",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "고비",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "고들빼기",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "고구마순",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "곤드레",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "고사리",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "광대나물",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "메밀",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "머위",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "미나리",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "민들레",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "무",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "무순",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "명이",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "냉이",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "노각",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "오이",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "파",
+      "bunryu": "채소",
+      "sebu_jongnyu": "대파, 쪽파, 실파"
+    },
+    {
+      "jaeryo": "파드득나물",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "풀솜대",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "삼나물",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "세발나물",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "섬쑥부쟁이",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "시금치",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "시래기",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "씀바귀",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "쑥갓",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "쑥",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "땅두릅",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "우산나물",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "원추리",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "유채",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "윤판나물",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "윤판나물아재비",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "헛개나무",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "딱주",
+      "bunryu": "채소",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "미역",
+      "bunryu": "해초",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "파래",
+      "bunryu": "해초",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "톳",
+      "bunryu": "해초",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "느타리",
+      "bunryu": "버섯",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "팽이",
+      "bunryu": "버섯",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "표고",
+      "bunryu": "버섯",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "송이",
+      "bunryu": "버섯",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "양송이",
+      "bunryu": "버섯",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "곤약",
+      "bunryu": "기타",
+      "sebu_jongnyu": ""
+    },
+    {
+      "jaeryo": "묵",
+      "bunryu": "기타",
+      "sebu_jongnyu": "도토리묵, 메밀묵, 녹두묵 청포묵 황포묵, 청포묵, 황포묵"
+    },
+    {
+      "jaeryo": "쇠심",
+      "bunryu": "기타",
+      "sebu_jongnyu": ""
+    }
+  ],
+  "meta": {
+    "title": "나물 재료 목록 (채소·해초·버섯 등) - Free Download",
+    "description": "한국 요리의 나물로 쓰이는 재료 목록 – 채소, 해초, 버섯 및 기타로 분류하고 세부 종류(예: 취나물 – 참취, 곰취)를 함께 정리. Contains 70 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "나물 재료 목록 (채소·해초·버섯 등) | ListBase",
+    "seo_description": "Download 나물 재료 목록 (채소·해초·버섯 등) — 70 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 70 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/나물"
+    ]
+  }
+}
