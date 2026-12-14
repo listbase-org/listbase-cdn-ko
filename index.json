@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-14T02:27:49.656Z",
-  "total_datasets": 639,
-  "total_records": 466028,
+  "generated": "2026-12-14T02:27:58.351Z",
+  "total_datasets": 640,
+  "total_records": 466095,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "sports",
@@ -13906,6 +13906,31 @@
         "xlsx": {
           "name": "ko-jonggyo-ingu_KO.xlsx",
           "size": 7498
+        }
+      }
+    },
+    {
+      "id": "ko-nodong-jaengui",
+      "name": "대한민국의 주요 노동쟁의 목록 (1963~2011)",
+      "category": "society",
+      "record_count": 67,
+      "columns": [
+        "yeondae",
+        "sigi",
+        "naeyong",
+        "yeondo"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/대한민국의_노동쟁의_목록",
+      "updated": "2026-12",
+      "size": 15172,
+      "files": {
+        "csv": {
+          "name": "ko-nodong-jaengui_KO.csv",
+          "size": 8096
+        },
+        "xlsx": {
+          "name": "ko-nodong-jaengui_KO.xlsx",
+          "size": 10669
         }
       }
     },
