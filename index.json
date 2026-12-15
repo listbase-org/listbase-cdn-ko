@@ -1,12 +1,12 @@
 {
   "lang": "ko",
-  "generated": "2026-12-15T02:30:32.932Z",
-  "total_datasets": 641,
-  "total_records": 466105,
+  "generated": "2026-12-15T02:31:22.724Z",
+  "total_datasets": 642,
+  "total_records": 466119,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "culture",
@@ -319,6 +319,29 @@
         "xlsx": {
           "name": "ko-kamis-pummok-code_KO.xlsx",
           "size": 9157
+        }
+      }
+    },
+    {
+      "id": "ko-nongchon-jinheungcheong-yeonhyeok",
+      "name": "농촌진흥청 연혁 (1949~2018)",
+      "category": "agriculture",
+      "record_count": 14,
+      "columns": [
+        "nalja",
+        "naeyong"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/농촌진흥청",
+      "updated": "2026-12",
+      "size": 3846,
+      "files": {
+        "csv": {
+          "name": "ko-nongchon-jinheungcheong-yeonhyeok_KO.csv",
+          "size": 1577
+        },
+        "xlsx": {
+          "name": "ko-nongchon-jinheungcheong-yeonhyeok_KO.xlsx",
+          "size": 7409
         }
       }
     },

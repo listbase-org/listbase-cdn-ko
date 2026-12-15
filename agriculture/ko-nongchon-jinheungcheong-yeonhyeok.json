@@ -1,0 +1,92 @@
+{
+  "id": "ko-nongchon-jinheungcheong-yeonhyeok",
+  "name": "농촌진흥청 연혁 (1949~2018)",
+  "title": "농촌진흥청 연혁 (1949~2018)",
+  "description": "대한민국 농업 연구·지도 기관인 농촌진흥청의 연혁: 1949년 중앙농업기술원 설치, 1957년 농사원 설치, 1962년 농촌진흥청 발족, 소속 부처 변경, 2014년 전북혁신도시 이전 등 주요 연월일과 내용.",
+  "category": "agriculture",
+  "source": "https://ko.wikipedia.org/wiki/농촌진흥청",
+  "source_url": "https://ko.wikipedia.org/wiki/농촌진흥청",
+  "updated": "2026-12",
+  "record_count": 14,
+  "columns": [
+    {
+      "key": "nalja",
+      "label": "Nalja",
+      "type": "date"
+    },
+    {
+      "key": "naeyong",
+      "label": "Naeyong",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nalja": "1949-01-06",
+      "naeyong": "농림부에 중앙농업기술원 설치."
+    },
+    {
+      "nalja": "1949-10-07",
+      "naeyong": "중앙농업기술원으로부터 토양 및 토성에 관한 사무를 이관받아 농림부 소속으로 중앙토양연구소 설치. 농림부 소속으로 중앙가축위생연구소 설치."
+    },
+    {
+      "nalja": "1952-05-10",
+      "naeyong": "중앙농업기술원으로부터 축산에 관한 사무를 이관받아 농림부 소속으로 중앙축산기술원 설치."
+    },
+    {
+      "nalja": "1953-05-20",
+      "naeyong": "중앙농업기술원으로부터 원예에 관한 사무를 이관받아 농림부 소속으로 중앙원예기술원 설치."
+    },
+    {
+      "nalja": "1957-05-28",
+      "naeyong": "중앙토양연구소, 중앙농업기술원, 중앙원예기술원, 중앙축산기술원 및 중앙가축위생연구소를 통합하여 농사원 설치."
+    },
+    {
+      "nalja": "1961-12-26",
+      "naeyong": "농림부 소속으로 농림부훈련원 설치."
+    },
+    {
+      "nalja": "1962-04-01",
+      "naeyong": "농사원과 농림부훈련원을 통합하여 농림부의 외청으로 농촌진흥청을 설치."
+    },
+    {
+      "nalja": "1973-03-03",
+      "naeyong": "농수산부의 외청으로 소속 변경."
+    },
+    {
+      "nalja": "1987-01-01",
+      "naeyong": "농림수산부의 외청으로 소속 변경."
+    },
+    {
+      "nalja": "1996-08-08",
+      "naeyong": "농림부의 외청으로 소속 변경."
+    },
+    {
+      "nalja": "2008-02-29",
+      "naeyong": "농림수산식품부의 외청으로 소속 변경."
+    },
+    {
+      "nalja": "2013-03-23",
+      "naeyong": "농림축산식품부의 외청으로 소속 변경."
+    },
+    {
+      "nalja": "2014-07-25",
+      "naeyong": "전라북도 전주시 완산구 소재 전북혁신도시로 이전."
+    },
+    {
+      "nalja": "2018-07-01",
+      "naeyong": "전라북도 전주시의 행정구역 개편으로 전북혁신도시 지역인, 덕진구 장동 일부, 만성동 일부와 완산구에서 편입된 중동을 관할로 덕진구 혁신동이 신설되어, 덕진구로 주소 변경"
+    }
+  ],
+  "meta": {
+    "title": "농촌진흥청 연혁 (1949~2018) - Free Download",
+    "description": "대한민국 농업 연구·지도 기관인 농촌진흥청의 연혁: 1949년 중앙농업기술원 설치, 1957년 농사원 설치, 1962년 농촌진흥청 발족, 소속 부처 변경, 2014년 전북혁신도시 이전 등 주요 연월일과 내용. Contains 14 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "농촌진흥청 연혁 (1949~2018) | ListBase",
+    "seo_description": "Download 농촌진흥청 연혁 (1949~2018) — 14 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 14 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/농촌진흥청"
+    ]
+  }
+}
