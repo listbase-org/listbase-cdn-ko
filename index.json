@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-14T02:27:58.351Z",
-  "total_datasets": 640,
-  "total_records": 466095,
+  "generated": "2026-12-15T02:30:32.932Z",
+  "total_datasets": 641,
+  "total_records": 466105,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "history",
@@ -8153,6 +8153,31 @@
         "xlsx": {
           "name": "ko-chigwa-daehak_KO.xlsx",
           "size": 7572
+        }
+      }
+    },
+    {
+      "id": "ko-gidaesumyeong-chui",
+      "name": "대한민국의 기대수명 추이 (1970~2019)",
+      "category": "health",
+      "record_count": 10,
+      "columns": [
+        "yeondo",
+        "jeonche",
+        "namja",
+        "yeoja"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/기대수명",
+      "updated": "2026-12",
+      "size": 2599,
+      "files": {
+        "csv": {
+          "name": "ko-gidaesumyeong-chui_KO.csv",
+          "size": 313
+        },
+        "xlsx": {
+          "name": "ko-gidaesumyeong-chui_KO.xlsx",
+          "size": 6932
         }
       }
     },
