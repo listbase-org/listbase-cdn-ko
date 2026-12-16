@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-15T02:31:22.724Z",
-  "total_datasets": 642,
-  "total_records": 466119,
+  "generated": "2026-12-16T02:17:55.932Z",
+  "total_datasets": 643,
+  "total_records": 466137,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "sports",
@@ -14063,6 +14063,36 @@
         "xlsx": {
           "name": "ko-sido-gaguwonsubyeol-gagu-2020_KO.xlsx",
           "size": 8112
+        }
+      }
+    },
+    {
+      "id": "ko-sido-geocheo-jongnyubyeol-gagu-2020",
+      "name": "시·도별 거처의 종류별 일반가구 수 (2020 인구주택총조사)",
+      "category": "society",
+      "record_count": 18,
+      "columns": [
+        "sido",
+        "ilban_gagu",
+        "jutaek_gye",
+        "danddok_jutaek",
+        "apateu",
+        "yeollip_jutaek",
+        "dasedae_jutaek",
+        "bigeojuyong_geonmul_nae_jutaek",
+        "jutaek_ioe_geocheo"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/대한민국의_인구",
+      "updated": "2026-12",
+      "size": 8000,
+      "files": {
+        "csv": {
+          "name": "ko-sido-geocheo-jongnyubyeol-gagu-2020_KO.csv",
+          "size": 1686
+        },
+        "xlsx": {
+          "name": "ko-sido-geocheo-jongnyubyeol-gagu-2020_KO.xlsx",
+          "size": 8165
         }
       }
     },

@@ -1,0 +1,269 @@
+{
+  "id": "ko-sido-geocheo-jongnyubyeol-gagu-2020",
+  "name": "시·도별 거처의 종류별 일반가구 수 (2020 인구주택총조사)",
+  "title": "시·도별 거처의 종류별 일반가구 수 (2020 인구주택총조사)",
+  "description": "2020년 인구주택총조사 기준 전국 및 17개 시·도별 일반가구 수를 거처의 종류(단독주택, 아파트, 연립주택, 다세대주택, 비거주용 건물 내 주택, 주택 이외의 거처)별로 정리한 통계 (통계청).",
+  "category": "society",
+  "source": "https://ko.wikipedia.org/wiki/대한민국의_인구",
+  "source_url": "https://ko.wikipedia.org/wiki/대한민국의_인구",
+  "updated": "2026-12",
+  "record_count": 18,
+  "columns": [
+    {
+      "key": "sido",
+      "label": "Sido",
+      "type": "string"
+    },
+    {
+      "key": "ilban_gagu",
+      "label": "Ilban Gagu",
+      "type": "number"
+    },
+    {
+      "key": "jutaek_gye",
+      "label": "Jutaek Gye",
+      "type": "number"
+    },
+    {
+      "key": "danddok_jutaek",
+      "label": "Danddok Jutaek",
+      "type": "number"
+    },
+    {
+      "key": "apateu",
+      "label": "Apateu",
+      "type": "number"
+    },
+    {
+      "key": "yeollip_jutaek",
+      "label": "Yeollip Jutaek",
+      "type": "number"
+    },
+    {
+      "key": "dasedae_jutaek",
+      "label": "Dasedae Jutaek",
+      "type": "number"
+    },
+    {
+      "key": "bigeojuyong_geonmul_nae_jutaek",
+      "label": "Bigeojuyong Geonmul Nae Jutaek",
+      "type": "number"
+    },
+    {
+      "key": "jutaek_ioe_geocheo",
+      "label": "Jutaek Ioe Geocheo",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "sido": "전국",
+      "ilban_gagu": 20926710,
+      "jutaek_gye": 19837389,
+      "danddok_jutaek": 6354329,
+      "apateu": 10780401,
+      "yeollip_jutaek": 442203,
+      "dasedae_jutaek": 1944785,
+      "bigeojuyong_geonmul_nae_jutaek": 315671,
+      "jutaek_ioe_geocheo": 1089321
+    },
+    {
+      "sido": "서울특별시",
+      "ilban_gagu": 3982290,
+      "jutaek_gye": 3683310,
+      "danddok_jutaek": 1039028,
+      "apateu": 1712861,
+      "yeollip_jutaek": 104115,
+      "dasedae_jutaek": 748699,
+      "bigeojuyong_geonmul_nae_jutaek": 78607,
+      "jutaek_ioe_geocheo": 298980
+    },
+    {
+      "sido": "부산광역시",
+      "ilban_gagu": 1405037,
+      "jutaek_gye": 1322009,
+      "danddok_jutaek": 337455,
+      "apateu": 797968,
+      "yeollip_jutaek": 27198,
+      "dasedae_jutaek": 139930,
+      "bigeojuyong_geonmul_nae_jutaek": 19458,
+      "jutaek_ioe_geocheo": 83028
+    },
+    {
+      "sido": "대구광역시",
+      "ilban_gagu": 985816,
+      "jutaek_gye": 960486,
+      "danddok_jutaek": 322945,
+      "apateu": 566115,
+      "yeollip_jutaek": 8251,
+      "dasedae_jutaek": 49301,
+      "bigeojuyong_geonmul_nae_jutaek": 13874,
+      "jutaek_ioe_geocheo": 25330
+    },
+    {
+      "sido": "인천광역시",
+      "ilban_gagu": 1147200,
+      "jutaek_gye": 1055432,
+      "danddok_jutaek": 179944,
+      "apateu": 629920,
+      "yeollip_jutaek": 24445,
+      "dasedae_jutaek": 208000,
+      "bigeojuyong_geonmul_nae_jutaek": 13123,
+      "jutaek_ioe_geocheo": 91768
+    },
+    {
+      "sido": "광주광역시",
+      "ilban_gagu": 599217,
+      "jutaek_gye": 582628,
+      "danddok_jutaek": 159456,
+      "apateu": 400719,
+      "yeollip_jutaek": 8574,
+      "dasedae_jutaek": 6505,
+      "bigeojuyong_geonmul_nae_jutaek": 7374,
+      "jutaek_ioe_geocheo": 16589
+    },
+    {
+      "sido": "대전광역시",
+      "ilban_gagu": 631208,
+      "jutaek_gye": 615567,
+      "danddok_jutaek": 218414,
+      "apateu": 348641,
+      "yeollip_jutaek": 9300,
+      "dasedae_jutaek": 30858,
+      "bigeojuyong_geonmul_nae_jutaek": 8354,
+      "jutaek_ioe_geocheo": 15641
+    },
+    {
+      "sido": "울산광역시",
+      "ilban_gagu": 444087,
+      "jutaek_gye": 430451,
+      "danddok_jutaek": 127243,
+      "apateu": 268986,
+      "yeollip_jutaek": 6143,
+      "dasedae_jutaek": 19817,
+      "bigeojuyong_geonmul_nae_jutaek": 8262,
+      "jutaek_ioe_geocheo": 13636
+    },
+    {
+      "sido": "세종특별자치시",
+      "ilban_gagu": 139106,
+      "jutaek_gye": 135591,
+      "danddok_jutaek": 28587,
+      "apateu": 104335,
+      "yeollip_jutaek": 850,
+      "dasedae_jutaek": 948,
+      "bigeojuyong_geonmul_nae_jutaek": 871,
+      "jutaek_ioe_geocheo": 3515
+    },
+    {
+      "sido": "경기도",
+      "ilban_gagu": 5098431,
+      "jutaek_gye": 4787657,
+      "danddok_jutaek": 1071852,
+      "apateu": 2975034,
+      "yeollip_jutaek": 112907,
+      "dasedae_jutaek": 572542,
+      "bigeojuyong_geonmul_nae_jutaek": 55322,
+      "jutaek_ioe_geocheo": 310774
+    },
+    {
+      "sido": "강원도",
+      "ilban_gagu": 661039,
+      "jutaek_gye": 641082,
+      "danddok_jutaek": 294458,
+      "apateu": 308470,
+      "yeollip_jutaek": 15723,
+      "dasedae_jutaek": 9160,
+      "bigeojuyong_geonmul_nae_jutaek": 13271,
+      "jutaek_ioe_geocheo": 19957
+    },
+    {
+      "sido": "충청북도",
+      "ilban_gagu": 678922,
+      "jutaek_gye": 658530,
+      "danddok_jutaek": 286038,
+      "apateu": 332947,
+      "yeollip_jutaek": 12722,
+      "dasedae_jutaek": 15492,
+      "bigeojuyong_geonmul_nae_jutaek": 11331,
+      "jutaek_ioe_geocheo": 20392
+    },
+    {
+      "sido": "충청남도",
+      "ilban_gagu": 892222,
+      "jutaek_gye": 854747,
+      "danddok_jutaek": 381458,
+      "apateu": 413317,
+      "yeollip_jutaek": 16885,
+      "dasedae_jutaek": 29934,
+      "bigeojuyong_geonmul_nae_jutaek": 13153,
+      "jutaek_ioe_geocheo": 37475
+    },
+    {
+      "sido": "전라북도",
+      "ilban_gagu": 755575,
+      "jutaek_gye": 736040,
+      "danddok_jutaek": 335620,
+      "apateu": 365885,
+      "yeollip_jutaek": 13258,
+      "dasedae_jutaek": 9979,
+      "bigeojuyong_geonmul_nae_jutaek": 11298,
+      "jutaek_ioe_geocheo": 19535
+    },
+    {
+      "sido": "전라남도",
+      "ilban_gagu": 761518,
+      "jutaek_gye": 731295,
+      "danddok_jutaek": 392815,
+      "apateu": 303068,
+      "yeollip_jutaek": 13129,
+      "dasedae_jutaek": 8016,
+      "bigeojuyong_geonmul_nae_jutaek": 14267,
+      "jutaek_ioe_geocheo": 30223
+    },
+    {
+      "sido": "경상북도",
+      "ilban_gagu": 1131819,
+      "jutaek_gye": 1094085,
+      "danddok_jutaek": 539012,
+      "apateu": 473297,
+      "yeollip_jutaek": 24112,
+      "dasedae_jutaek": 37479,
+      "bigeojuyong_geonmul_nae_jutaek": 20185,
+      "jutaek_ioe_geocheo": 37734
+    },
+    {
+      "sido": "경상남도",
+      "ilban_gagu": 1350155,
+      "jutaek_gye": 1303829,
+      "danddok_jutaek": 520671,
+      "apateu": 711467,
+      "yeollip_jutaek": 21584,
+      "dasedae_jutaek": 30363,
+      "bigeojuyong_geonmul_nae_jutaek": 19744,
+      "jutaek_ioe_geocheo": 46326
+    },
+    {
+      "sido": "제주특별자치도",
+      "ilban_gagu": 263068,
+      "jutaek_gye": 244650,
+      "danddok_jutaek": 119333,
+      "apateu": 67371,
+      "yeollip_jutaek": 23007,
+      "dasedae_jutaek": 27762,
+      "bigeojuyong_geonmul_nae_jutaek": 7177,
+      "jutaek_ioe_geocheo": 18418
+    }
+  ],
+  "meta": {
+    "title": "시·도별 거처의 종류별 일반가구 수 (2020 인구주택총조사) - Free Download",
+    "description": "2020년 인구주택총조사 기준 전국 및 17개 시·도별 일반가구 수를 거처의 종류(단독주택, 아파트, 연립주택, 다세대주택, 비거주용 건물 내 주택, 주택 이외의 거처)별로 정리한 통계 (통계청). Contains 18 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "시·도별 거처의 종류별 일반가구 수 (2020 인구주택총조사) | ListBase",
+    "seo_description": "Download 시·도별 거처의 종류별 일반가구 수 (2020 인구주택총조사) — 18 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 18 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/대한민국의_인구"
+    ]
+  }
+}
