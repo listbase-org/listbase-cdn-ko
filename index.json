@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-16T02:17:55.932Z",
-  "total_datasets": 643,
-  "total_records": 466137,
+  "generated": "2026-12-16T02:20:59.795Z",
+  "total_datasets": 644,
+  "total_records": 466151,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "language",
@@ -8435,6 +8435,31 @@
         "xlsx": {
           "name": "ko-yeondobyeol-jasallyul_KO.xlsx",
           "size": 8280
+        }
+      }
+    },
+    {
+      "id": "ko-1925-gukse-josa-doby-ingu",
+      "name": "1925년 간이 국세조사 도별 인구 (한반도 13도)",
+      "category": "history",
+      "record_count": 14,
+      "columns": [
+        "haengjeong_guyeok",
+        "ingu",
+        "namseong",
+        "yeoseong"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/대한민국의_인구",
+      "updated": "2026-12",
+      "size": 3550,
+      "files": {
+        "csv": {
+          "name": "ko-1925-gukse-josa-doby-ingu_KO.csv",
+          "size": 646
+        },
+        "xlsx": {
+          "name": "ko-1925-gukse-josa-doby-ingu_KO.xlsx",
+          "size": 7276
         }
       }
     },

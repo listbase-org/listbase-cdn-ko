@@ -1,0 +1,130 @@
+{
+  "id": "ko-1925-gukse-josa-doby-ingu",
+  "name": "1925년 간이 국세조사 도별 인구 (한반도 13도)",
+  "title": "1925년 간이 국세조사 도별 인구 (한반도 13도)",
+  "description": "1925년 조선총독부 간이 국세조사 기준 한반도 전체 및 13개 도(경기도~함경남도)의 인구와 남녀별 인구.",
+  "category": "history",
+  "source": "https://ko.wikipedia.org/wiki/대한민국의_인구",
+  "source_url": "https://ko.wikipedia.org/wiki/대한민국의_인구",
+  "updated": "2026-12",
+  "record_count": 14,
+  "columns": [
+    {
+      "key": "haengjeong_guyeok",
+      "label": "Haengjeong Guyeok",
+      "type": "string"
+    },
+    {
+      "key": "ingu",
+      "label": "Ingu",
+      "type": "number"
+    },
+    {
+      "key": "namseong",
+      "label": "Namseong",
+      "type": "number"
+    },
+    {
+      "key": "yeoseong",
+      "label": "Yeoseong",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "haengjeong_guyeok": "전국",
+      "ingu": 19522945,
+      "namseong": 10020943,
+      "yeoseong": 9502002
+    },
+    {
+      "haengjeong_guyeok": "경기도",
+      "ingu": 2019108,
+      "namseong": 1043655,
+      "yeoseong": 975453
+    },
+    {
+      "haengjeong_guyeok": "강원도",
+      "ingu": 1332352,
+      "namseong": 697979,
+      "yeoseong": 634373
+    },
+    {
+      "haengjeong_guyeok": "충청북도",
+      "ingu": 847476,
+      "namseong": 437772,
+      "yeoseong": 409704
+    },
+    {
+      "haengjeong_guyeok": "충청남도",
+      "ingu": 1282038,
+      "namseong": 662996,
+      "yeoseong": 619042
+    },
+    {
+      "haengjeong_guyeok": "전라북도",
+      "ingu": 1369010,
+      "namseong": 709521,
+      "yeoseong": 659489
+    },
+    {
+      "haengjeong_guyeok": "전라남도",
+      "ingu": 2158513,
+      "namseong": 1090485,
+      "yeoseong": 1068028
+    },
+    {
+      "haengjeong_guyeok": "경상북도",
+      "ingu": 2332572,
+      "namseong": 1192054,
+      "yeoseong": 1140518
+    },
+    {
+      "haengjeong_guyeok": "경상남도",
+      "ingu": 2021887,
+      "namseong": 1031510,
+      "yeoseong": 990377
+    },
+    {
+      "haengjeong_guyeok": "황해도",
+      "ingu": 1461879,
+      "namseong": 741283,
+      "yeoseong": 720596
+    },
+    {
+      "haengjeong_guyeok": "평안북도",
+      "ingu": 1417091,
+      "namseong": 728384,
+      "yeoseong": 688707
+    },
+    {
+      "haengjeong_guyeok": "평안남도",
+      "ingu": 1241777,
+      "namseong": 631030,
+      "yeoseong": 610747
+    },
+    {
+      "haengjeong_guyeok": "함경북도",
+      "ingu": 626246,
+      "namseong": 325526,
+      "yeoseong": 300720
+    },
+    {
+      "haengjeong_guyeok": "함경남도",
+      "ingu": 1412996,
+      "namseong": 728748,
+      "yeoseong": 684248
+    }
+  ],
+  "meta": {
+    "title": "1925년 간이 국세조사 도별 인구 (한반도 13도) - Free Download",
+    "description": "1925년 조선총독부 간이 국세조사 기준 한반도 전체 및 13개 도(경기도~함경남도)의 인구와 남녀별 인구. Contains 14 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "1925년 간이 국세조사 도별 인구 (한반도 13도) | ListBase",
+    "seo_description": "Download 1925년 간이 국세조사 도별 인구 (한반도 13도) — 14 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 14 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/대한민국의_인구"
+    ]
+  }
+}
