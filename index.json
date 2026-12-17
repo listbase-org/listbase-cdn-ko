@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-16T02:20:59.795Z",
-  "total_datasets": 644,
-  "total_records": 466151,
+  "generated": "2026-12-17T02:19:26.643Z",
+  "total_datasets": 645,
+  "total_records": 466612,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "education",
@@ -1331,6 +1331,29 @@
         "xlsx": {
           "name": "ko-jiha-jawon-maejangnyang_KO.xlsx",
           "size": 7990
+        }
+      }
+    },
+    {
+      "id": "ko-nonggong-danji",
+      "name": "대한민국의 농공단지 목록",
+      "category": "economy",
+      "record_count": 461,
+      "columns": [
+        "sido",
+        "danji_myeong"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/대한민국의_농공단지_목록",
+      "updated": "2026-12",
+      "size": 42825,
+      "files": {
+        "csv": {
+          "name": "ko-nonggong-danji_KO.csv",
+          "size": 18422
+        },
+        "xlsx": {
+          "name": "ko-nonggong-danji_KO.xlsx",
+          "size": 14158
         }
       }
     },

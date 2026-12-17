@@ -1,0 +1,1880 @@
+{
+  "id": "ko-nonggong-danji",
+  "name": "대한민국의 농공단지 목록",
+  "title": "대한민국의 농공단지 목록",
+  "description": "대한민국 시·도별 농공단지(농어촌 지역 산업단지) 및 특화단지 목록.",
+  "category": "economy",
+  "source": "https://ko.wikipedia.org/wiki/대한민국의_농공단지_목록",
+  "source_url": "https://ko.wikipedia.org/wiki/대한민국의_농공단지_목록",
+  "updated": "2026-12",
+  "record_count": 461,
+  "columns": [
+    {
+      "key": "sido",
+      "label": "Sido",
+      "type": "string"
+    },
+    {
+      "key": "danji_myeong",
+      "label": "Danji Myeong",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "sido": "부산광역시",
+      "danji_myeong": "정관농공단지"
+    },
+    {
+      "sido": "대구광역시",
+      "danji_myeong": "구지농공단지"
+    },
+    {
+      "sido": "대구광역시",
+      "danji_myeong": "군위농공단지"
+    },
+    {
+      "sido": "대구광역시",
+      "danji_myeong": "옥포농공단지"
+    },
+    {
+      "sido": "대구광역시",
+      "danji_myeong": "효령농공단지"
+    },
+    {
+      "sido": "광주광역시",
+      "danji_myeong": "소촌농공단지"
+    },
+    {
+      "sido": "울산광역시",
+      "danji_myeong": "달천농공단지"
+    },
+    {
+      "sido": "울산광역시",
+      "danji_myeong": "두서농공단지"
+    },
+    {
+      "sido": "울산광역시",
+      "danji_myeong": "두동농공단지"
+    },
+    {
+      "sido": "울산광역시",
+      "danji_myeong": "상북농공단지"
+    },
+    {
+      "sido": "세종특별자치시",
+      "danji_myeong": "노장농공단지"
+    },
+    {
+      "sido": "세종특별자치시",
+      "danji_myeong": "부용농공단지"
+    },
+    {
+      "sido": "세종특별자치시",
+      "danji_myeong": "응암농공단지"
+    },
+    {
+      "sido": "세종특별자치시",
+      "danji_myeong": "청송농공단지"
+    },
+    {
+      "sido": "경기도",
+      "danji_myeong": "미양농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "갈말농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "거두농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "고성해양심층수전용농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "공근농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "귀둔농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "근덕농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "김화농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "당림농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "대포제1농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "대포제2농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "대포제3농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "도계농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "동송농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "동화농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "묵계농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "문막농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "방림농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "북방농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "상오안농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "수동농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "양덕원농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "양양제2그린농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "영월농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "영월제3농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "예미농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "우천농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "우천제2농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "원천농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "원통농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "장성농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "주문진농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "주문진제2농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "증산농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "창촌농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "철암농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "태장농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "퇴계농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "팔괴농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "평창농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "포월농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "하리농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "함백농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "향목농공단지"
+    },
+    {
+      "sido": "강원특별자치도",
+      "danji_myeong": "화전농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "가금농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "가주농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "강저농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "고암농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "광혜원농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "광혜원제2농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "괴산농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "괴산발효식품농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "구일농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "금성농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "금왕농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "내수농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "대강농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "덕산농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "도안농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "동이농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "매포자원순환농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "문백전기·전자농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "법화농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "보은농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "봉양농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "사리농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "삼성농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "삼승농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "송학농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "양화농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "영동농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "옥천농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "옥천의료기기농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "용산농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "용탄농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "음성농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "이원농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "이월농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "이월전기·전자농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "장안농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "적성농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "주덕농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "증평농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "진천농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "청산농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "초평농공단지"
+    },
+    {
+      "sido": "충청북도",
+      "danji_myeong": "현도농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "가야곡2농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "가야곡농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "갈산2전문농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "갈산전문농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "강경농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "검상농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "결성전문농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "계룡농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "계룡제2산업단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "고덕농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "고북농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "관작전문농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "광천김특화농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "광천농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "구항농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "금성농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "노성특화농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "당진농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "대천농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "도고농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "동면농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "동산농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "둔포농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "둔포제2농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "득산농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "면천농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "명천자동차전문단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "목천농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "배미농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "백석농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "보물농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "복수농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "비봉농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "삽교전문농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "서천김가공특화단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "석문농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "성연농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "송악농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "수석농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "신암농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "신인농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "신창농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "신평농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "양지농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "양지제2농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "연무농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "연산농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "영인농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "예덕농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "예산농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "우성농공전문단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "운곡2농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "운곡농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "웅천농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "웅천석재농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "월미2농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "월미농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "유구농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "은산패션전문농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "은진농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "은하농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "은하전문농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "응봉농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "의당복합농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "인삼약초특화농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "장기농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "장항원수농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "장항원수제2농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "정산농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "정안1농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "정안2농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "종천2농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "종천농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "주산농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "주포농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "주포제2농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "증곡전문농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "직산농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "청소농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "추부농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "탕정농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "태안농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "학당농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "한진농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "합덕농공단지"
+    },
+    {
+      "sido": "충청남도",
+      "danji_myeong": "화성농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "가남농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "고부농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "고수농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "광치1농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "광치2농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "낭산농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "노암농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "노암제2농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "노암제3농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "농소농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "대동전문농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "만경농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "무주농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "무주제2농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "백구농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "복분자농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "봉황농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "부안농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "부안제2농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "부안제3농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "북면농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "삼기농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "서수농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "서흥농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "성산농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "소성특화농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "신용전문농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "신태인농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "신평농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "쌍암농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "아산농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "안성농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "어현농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "오수농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "옥구농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "왕궁농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "월촌농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "이서특별농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "인계농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "인월농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "임실농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "임실제2농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "임피농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "장계농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "장수농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "줄포농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "진안연장농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "진안제2농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "진안홍삼한방농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "천천농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "철도산업농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "태인농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "풍산농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "풍산제2농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "함열농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "황등농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "황산농공단지"
+    },
+    {
+      "sido": "전북특별자치도",
+      "danji_myeong": "흥덕농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "간전농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "겸면농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "고군농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "군내농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "군서농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "군서농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "금성농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "금천농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "남평농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "노안농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "능주농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "대서농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "도곡농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "동강특화농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "동면농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "동면제2농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "동수농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "동화농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "동화전자종합농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "땅끝해남식품특화단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "마량농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "몽탄특화농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "무정농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "문평농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "미력농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "벌교농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "봉황농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "산정농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "삼계농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "삼향농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "석곡농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "신북농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "에코-하이테크농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "영광식품산업특화단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "영암특화농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "오량농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "옥천농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "완도농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "완도해양생물특화단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "운곡특화농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "이양농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "일로농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "입면농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "장평농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "장평제2농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "장흥농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "조성농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "주암농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "죽청농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "지도농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "청계2농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "청계농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "칠곡농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "칠량농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "풍양농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "학교농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "학교명암축산특화농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "함평농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "해룡선월지구농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "해보농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "화순식품단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "화양농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "화양한옥농공단지"
+    },
+    {
+      "sido": "전라남도",
+      "danji_myeong": "화원조선농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "가은농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "가은제2농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "감문농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "개진농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "건천농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "고경농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "고아농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "고아제2농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "공성농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "기산농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "남선농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "남영양농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "남후농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "내남농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "다인농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "단밀농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "대광농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "도남농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "마성농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "문수농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "반구전문농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "본촌농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "봉양농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "봉현농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "봉화농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "봉화제2농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "북안농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "산동농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "산양농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "산양제2농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "서면농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "선남농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "성주농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "쌍림농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "아포농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "안강농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "영덕농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "영덕로하스특화농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "영덕제2농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "영순농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "영순제2농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "예천농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "예천제2농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "외답농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "외동농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "울진농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "월항농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "유곡농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "의성농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "장수농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "적서농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "죽변해양바이오농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "지례농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "청도농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "청하농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "칠곡농기계특화농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "평해농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "풍각농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "풍산농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "함창농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "함창제2농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "해평농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "화동농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "화산농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "화서농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "화서제2농공단지"
+    },
+    {
+      "sido": "경상북도",
+      "danji_myeong": "휴천농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "가야농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "고전농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "고현농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "곤양농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "군북농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "금서농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "금서제2농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "금성조선농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "나전농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "남산농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "남지농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "내삼농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "당산농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "대곡농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "대미농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "대지농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "대합농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "동동농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "두량전문농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "마동농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "모로농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "미전농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "법수농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "병동농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "본산농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "봉림농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "봉수농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "부림농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "부북특별농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "사남농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "사봉농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "산인농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "산청농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "상남특별농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "생물산업전문농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "서리전문농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "서울우유농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "석강농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "석강제2농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "세송농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "송진전문농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "송포농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "수동농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "승강기전문농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "실크전문농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "안의전문농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "안의제2농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "안하농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "야로농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "웅상농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "원평농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "율곡농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "율대농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "이반성농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "이은농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "인산죽염항노화지역특화농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "장암농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "적량농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "적중농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "정곡농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "정장농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "제대농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "제일농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "진교농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "진북농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "진성농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "진영죽곡농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "초동특별농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "축동구호농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "춘화농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "칠원용산농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "칠원운서농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "파수농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "하계농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "하남농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "한내조선특화농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "함양중방전문농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "향촌삽재농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "화현농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "황사농공단지"
+    },
+    {
+      "sido": "경상남도",
+      "danji_myeong": "회화농공단지"
+    },
+    {
+      "sido": "제주특별자치도",
+      "danji_myeong": "구좌농공단지"
+    },
+    {
+      "sido": "제주특별자치도",
+      "danji_myeong": "금능농공단지"
+    },
+    {
+      "sido": "제주특별자치도",
+      "danji_myeong": "대정농공단지"
+    }
+  ],
+  "meta": {
+    "title": "대한민국의 농공단지 목록 - Free Download",
+    "description": "대한민국 시·도별 농공단지(농어촌 지역 산업단지) 및 특화단지 목록. Contains 461 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "대한민국의 농공단지 목록 | ListBase",
+    "seo_description": "Download 대한민국의 농공단지 목록 — 461 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 461 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/대한민국의_농공단지_목록"
+    ]
+  }
+}
