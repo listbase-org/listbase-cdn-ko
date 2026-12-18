@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-18T02:23:24.326Z",
-  "total_datasets": 646,
-  "total_records": 466686,
+  "generated": "2026-12-18T02:23:36.557Z",
+  "total_datasets": 647,
+  "total_records": 466733,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "society",
@@ -13489,6 +13489,31 @@
         "xlsx": {
           "name": "ko-gwahakja_KO.xlsx",
           "size": 7727
+        }
+      }
+    },
+    {
+      "id": "ko-hanguk-gonghaksang",
+      "name": "한국공학상 역대 수상자",
+      "category": "science",
+      "record_count": 47,
+      "columns": [
+        "year_edition",
+        "field",
+        "laureate",
+        "achievement"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 16950,
+      "files": {
+        "csv": {
+          "name": "ko-hanguk-gonghaksang_KO.csv",
+          "size": 11196
+        },
+        "xlsx": {
+          "name": "ko-hanguk-gonghaksang_KO.xlsx",
+          "size": 12463
         }
       }
     },
