@@ -1,0 +1,184 @@
+{
+  "id": "ko-gukga-jijil-gongwon",
+  "name": "대한민국 국가지질공원 목록",
+  "title": "대한민국 국가지질공원 목록",
+  "description": "환경부가 인증한 대한민국 국가지질공원 현황으로 추진 주체, 포함 지자체, 총 면적, 지질명소 수 및 지정일을 포함합니다.",
+  "category": "environment",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "managing_body",
+      "label": "Managing Body",
+      "type": "string"
+    },
+    {
+      "key": "municipalities",
+      "label": "Municipalities",
+      "type": "string"
+    },
+    {
+      "key": "area",
+      "label": "Area",
+      "type": "string"
+    },
+    {
+      "key": "geosites",
+      "label": "Geosites",
+      "type": "string"
+    },
+    {
+      "key": "designated_date",
+      "label": "Designated Date",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "울릉도·독도 국가지질공원",
+      "managing_body": "경상북도 울릉군",
+      "municipalities": "울릉군",
+      "area": "127.9㎢",
+      "geosites": "23개",
+      "designated_date": "2012년 12월 17일"
+    },
+    {
+      "name": "제주도 국가지질공원",
+      "managing_body": "제주특별자치도",
+      "municipalities": "제주",
+      "area": "1,864.4㎢",
+      "geosites": "12개",
+      "designated_date": "2012년 12월 17일"
+    },
+    {
+      "name": "부산국가지질공원",
+      "managing_body": "부산광역시",
+      "municipalities": "부산",
+      "area": "296.98㎢",
+      "geosites": "12개",
+      "designated_date": "2013년 12월 6일"
+    },
+    {
+      "name": "청송 유네스코 세계지질공원",
+      "managing_body": "경상북도 청송군",
+      "municipalities": "청송",
+      "area": "845.71㎢",
+      "geosites": "24개",
+      "designated_date": "2014년 4월 11일"
+    },
+    {
+      "name": "강원평화지역 국가지질공원",
+      "managing_body": "강원도",
+      "municipalities": "화천, 인제, 양구, 고성",
+      "area": "1,829.1㎢",
+      "geosites": "16개",
+      "designated_date": "2014년 4월 11일"
+    },
+    {
+      "name": "무등산권 국가지질공원",
+      "managing_body": "전라북도· 광주광역시",
+      "municipalities": "담양, 화순, 옛 광주",
+      "area": "246.31㎢",
+      "geosites": "23개",
+      "designated_date": "2014년 12월 10일"
+    },
+    {
+      "name": "한탄강 국가지질공원",
+      "managing_body": "경기도· 강원도",
+      "municipalities": "포천, 연천, 철원",
+      "area": "1,164.74㎢",
+      "geosites": "24개",
+      "designated_date": "2015년 12월 31일"
+    },
+    {
+      "name": "강원고생대 국가지질공원",
+      "managing_body": "강원도",
+      "municipalities": "태백, 영월, 정선, 평창",
+      "area": "1,990.01㎢",
+      "geosites": "21개",
+      "designated_date": "2017년 1월 5일"
+    },
+    {
+      "name": "경북 동해안 국가지질공원",
+      "managing_body": "경상북도",
+      "municipalities": "경주, 포항, 영덕, 울진",
+      "area": "2,261㎢",
+      "geosites": "19개",
+      "designated_date": "2017년 9월 13일"
+    },
+    {
+      "name": "전북 서해안권 국가지질공원",
+      "managing_body": "전라북도",
+      "municipalities": "고창, 부안",
+      "area": "520.3㎢",
+      "geosites": "12개",
+      "designated_date": "2017년 9월 13일"
+    },
+    {
+      "name": "백령·대청 국가지질공원",
+      "managing_body": "인천광역시",
+      "municipalities": "인천 옹진군 (백령도, 대청도)",
+      "area": "66.86㎢",
+      "geosites": "10개",
+      "designated_date": "2019년 7월 10일"
+    },
+    {
+      "name": "진안무주 국가지질공원",
+      "managing_body": "전북특별자치도",
+      "municipalities": "진안, 무주",
+      "area": "1,154.62㎢",
+      "geosites": "10개",
+      "designated_date": "2019년 7월 10일"
+    },
+    {
+      "name": "단양 유네스코 세계지질공원",
+      "managing_body": "충청북도 단양군",
+      "municipalities": "단양",
+      "area": "781.06㎢",
+      "geosites": "12개",
+      "designated_date": "2020년 7월 27일"
+    },
+    {
+      "name": "의성지질공원",
+      "managing_body": "경상북도 의성군",
+      "municipalities": "의성",
+      "area": "1,175㎢",
+      "geosites": "12개",
+      "designated_date": "2023년 6월 21일"
+    },
+    {
+      "name": "고군산군도 지질공원",
+      "managing_body": "전라북도",
+      "municipalities": "군산시",
+      "area": "113㎢",
+      "geosites": "10개",
+      "designated_date": "2023년 6월 21일"
+    },
+    {
+      "name": "화성 지질공원",
+      "managing_body": "경기도 화성시",
+      "municipalities": "화성",
+      "area": "282㎢",
+      "geosites": "8개",
+      "designated_date": "2024년 2월 29일"
+    }
+  ],
+  "meta": {
+    "title": "대한민국 국가지질공원 목록 - Free Download",
+    "description": "환경부가 인증한 대한민국 국가지질공원 현황으로 추진 주체, 포함 지자체, 총 면적, 지질명소 수 및 지정일을 포함합니다. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "대한민국 국가지질공원 목록 | ListBase",
+    "seo_description": "Download 대한민국 국가지질공원 목록 — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

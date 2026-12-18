@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-18T02:23:36.557Z",
-  "total_datasets": 647,
-  "total_records": 466733,
+  "generated": "2026-12-18T02:23:47.596Z",
+  "total_datasets": 648,
+  "total_records": 466749,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "finance",
@@ -3503,6 +3503,33 @@
         "xlsx": {
           "name": "ko-cheukjeong-danwi-temperature_KO.xlsx",
           "size": 7041
+        }
+      }
+    },
+    {
+      "id": "ko-gukga-jijil-gongwon",
+      "name": "대한민국 국가지질공원 목록",
+      "category": "environment",
+      "record_count": 16,
+      "columns": [
+        "name",
+        "managing_body",
+        "municipalities",
+        "area",
+        "geosites",
+        "designated_date"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 5737,
+      "files": {
+        "csv": {
+          "name": "ko-gukga-jijil-gongwon_KO.csv",
+          "size": 1916
+        },
+        "xlsx": {
+          "name": "ko-gukga-jijil-gongwon_KO.xlsx",
+          "size": 7970
         }
       }
     },
