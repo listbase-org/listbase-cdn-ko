@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-17T02:19:26.643Z",
-  "total_datasets": 645,
-  "total_records": 466612,
+  "generated": "2026-12-18T02:23:24.326Z",
+  "total_datasets": 646,
+  "total_records": 466686,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "society",
@@ -13489,6 +13489,32 @@
         "xlsx": {
           "name": "ko-gwahakja_KO.xlsx",
           "size": 7727
+        }
+      }
+    },
+    {
+      "id": "ko-hanguk-gwahaksang",
+      "name": "한국과학상 역대 수상자",
+      "category": "science",
+      "record_count": 74,
+      "columns": [
+        "year_edition",
+        "field",
+        "laureate",
+        "affiliation",
+        "achievement"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 21752,
+      "files": {
+        "csv": {
+          "name": "ko-hanguk-gwahaksang_KO.csv",
+          "size": 11777
+        },
+        "xlsx": {
+          "name": "ko-hanguk-gwahaksang_KO.xlsx",
+          "size": 12359
         }
       }
     },
