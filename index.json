@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-19T02:31:12.779Z",
-  "total_datasets": 650,
-  "total_records": 466798,
+  "generated": "2026-12-19T02:31:23.641Z",
+  "total_datasets": 651,
+  "total_records": 466851,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "geography",
@@ -4760,6 +4760,28 @@
         "xlsx": {
           "name": "ko-sul-alkol-dosu_KO.xlsx",
           "size": 33751
+        }
+      }
+    },
+    {
+      "id": "ko-tteok-jongnyu",
+      "name": "한국의 떡 종류 목록",
+      "category": "food",
+      "record_count": 53,
+      "columns": [
+        "name"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/떡",
+      "updated": "2026-12",
+      "size": 3093,
+      "files": {
+        "csv": {
+          "name": "ko-tteok-jongnyu_KO.csv",
+          "size": 630
+        },
+        "xlsx": {
+          "name": "ko-tteok-jongnyu_KO.xlsx",
+          "size": 7421
         }
       }
     },

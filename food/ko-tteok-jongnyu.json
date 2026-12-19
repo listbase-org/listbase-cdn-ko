@@ -1,0 +1,190 @@
+{
+  "id": "ko-tteok-jongnyu",
+  "name": "한국의 떡 종류 목록",
+  "title": "한국의 떡 종류 목록",
+  "description": "한국 전통 음식인 떡의 종류 목록.",
+  "category": "food",
+  "source": "https://ko.wikipedia.org/wiki/떡",
+  "source_url": "https://ko.wikipedia.org/wiki/떡",
+  "updated": "2026-12",
+  "record_count": 53,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "가래떡"
+    },
+    {
+      "name": "감자떡"
+    },
+    {
+      "name": "개떡"
+    },
+    {
+      "name": "개피떡"
+    },
+    {
+      "name": "경단"
+    },
+    {
+      "name": "구름떡"
+    },
+    {
+      "name": "기주떡"
+    },
+    {
+      "name": "김치떡"
+    },
+    {
+      "name": "꿀떡"
+    },
+    {
+      "name": "노티"
+    },
+    {
+      "name": "느티떡"
+    },
+    {
+      "name": "단자"
+    },
+    {
+      "name": "두텁떡"
+    },
+    {
+      "name": "떡면"
+    },
+    {
+      "name": "망개떡"
+    },
+    {
+      "name": "메밀전병"
+    },
+    {
+      "name": "무지개떡"
+    },
+    {
+      "name": "밀부꾸미"
+    },
+    {
+      "name": "밀전병"
+    },
+    {
+      "name": "백설기"
+    },
+    {
+      "name": "밴새"
+    },
+    {
+      "name": "버무리떡"
+    },
+    {
+      "name": "보리떡"
+    },
+    {
+      "name": "부꾸미"
+    },
+    {
+      "name": "부편"
+    },
+    {
+      "name": "비지떡"
+    },
+    {
+      "name": "빈대떡"
+    },
+    {
+      "name": "빙떡"
+    },
+    {
+      "name": "상화병"
+    },
+    {
+      "name": "새알심"
+    },
+    {
+      "name": "석탄병"
+    },
+    {
+      "name": "설기떡"
+    },
+    {
+      "name": "송기떡"
+    },
+    {
+      "name": "송편"
+    },
+    {
+      "name": "수수부꾸미"
+    },
+    {
+      "name": "시루떡"
+    },
+    {
+      "name": "쑥굴리"
+    },
+    {
+      "name": "쑥떡"
+    },
+    {
+      "name": "쑥설기"
+    },
+    {
+      "name": "오메기떡"
+    },
+    {
+      "name": "웃기떡"
+    },
+    {
+      "name": "원소병"
+    },
+    {
+      "name": "인절미"
+    },
+    {
+      "name": "전병"
+    },
+    {
+      "name": "절편"
+    },
+    {
+      "name": "조랭이떡"
+    },
+    {
+      "name": "주악"
+    },
+    {
+      "name": "차노치"
+    },
+    {
+      "name": "찹쌀경단"
+    },
+    {
+      "name": "찹쌀떡"
+    },
+    {
+      "name": "피자설기"
+    },
+    {
+      "name": "호박떡"
+    },
+    {
+      "name": "화전"
+    }
+  ],
+  "meta": {
+    "title": "한국의 떡 종류 목록 - Free Download",
+    "description": "한국 전통 음식인 떡의 종류 목록. Contains 53 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "한국의 떡 종류 목록 | ListBase",
+    "seo_description": "Download 한국의 떡 종류 목록 — 53 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 53 records / 1 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/떡"
+    ]
+  }
+}
