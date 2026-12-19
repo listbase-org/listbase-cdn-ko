@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-18T02:23:47.596Z",
-  "total_datasets": 648,
-  "total_records": 466749,
+  "generated": "2026-12-19T02:31:01.304Z",
+  "total_datasets": 649,
+  "total_records": 466759,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "tourism",
@@ -15540,6 +15540,31 @@
         "xlsx": {
           "name": "ko-jeongbu-beopjeong-ginyeomil_KO.xlsx",
           "size": 12355
+        }
+      }
+    },
+    {
+      "id": "ko-jibang-jachi-danchae-ginyeomil",
+      "name": "대한민국 지방자치단체의 기념일 목록",
+      "category": "time",
+      "record_count": 10,
+      "columns": [
+        "name",
+        "date",
+        "local_government",
+        "legal_basis"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/대한민국의_기념일",
+      "updated": "2026-12",
+      "size": 4190,
+      "files": {
+        "csv": {
+          "name": "ko-jibang-jachi-danchae-ginyeomil_KO.csv",
+          "size": 1557
+        },
+        "xlsx": {
+          "name": "ko-jibang-jachi-danchae-ginyeomil_KO.xlsx",
+          "size": 7439
         }
       }
     },

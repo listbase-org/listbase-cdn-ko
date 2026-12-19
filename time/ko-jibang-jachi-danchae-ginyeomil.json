@@ -1,0 +1,106 @@
+{
+  "id": "ko-jibang-jachi-danchae-ginyeomil",
+  "name": "대한민국 지방자치단체의 기념일 목록",
+  "title": "대한민국 지방자치단체의 기념일 목록",
+  "description": "대한민국 지방자치단체가 조례 등으로 지정한 기념일 목록으로, 기념일 이름, 날짜, 지방자치단체, 근거 조례/규칙을 담고 있다.",
+  "category": "time",
+  "source": "https://ko.wikipedia.org/wiki/대한민국의_기념일",
+  "source_url": "https://ko.wikipedia.org/wiki/대한민국의_기념일",
+  "updated": "2026-12",
+  "record_count": 10,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "date",
+      "label": "Date",
+      "type": "string"
+    },
+    {
+      "key": "local_government",
+      "label": "Local Government",
+      "type": "string"
+    },
+    {
+      "key": "legal_basis",
+      "label": "Legal Basis",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "자전거 무상수리의 날",
+      "date": "매분기 첫째 주 토요일",
+      "local_government": "경상남도 김해시",
+      "legal_basis": "「김해시 자전거이용 활성화에 관한 조례」 제10조제1항"
+    },
+    {
+      "name": "신안군 천일염 의 날",
+      "date": "3월 28일",
+      "local_government": "전라남도 신안군",
+      "legal_basis": "「신안군 천일염의 날 지정에 관한 조례」 제2조"
+    },
+    {
+      "name": "진도개 의 날",
+      "date": "5월 3일",
+      "local_government": "전라남도 진도군",
+      "legal_basis": "「진도군 진도개의 날에 관한 조례」 제2조"
+    },
+    {
+      "name": "전기자동차 의 날",
+      "date": "5월 6일",
+      "local_government": "제주특별자치도",
+      "legal_basis": "「제주특별자치도 전기자동차 보급 촉진 및 이용 활성화에 관한 조례」 제14조제1항"
+    },
+    {
+      "name": "횡성 축산인의 날",
+      "date": "6월 1일",
+      "local_government": "강원도 횡성군",
+      "legal_basis": "「횡성군 축산인의 날 제정 및 지원에 관한 조례」 제3조"
+    },
+    {
+      "name": "제주특별자치도 세계자연유산 의 날",
+      "date": "7월 2일",
+      "local_government": "제주특별자치도",
+      "legal_basis": "「제주특별자치도 유네스코 등록유산 관리에 관한 조례」 제22조"
+    },
+    {
+      "name": "화랑 의 날",
+      "date": "9월 1일",
+      "local_government": "경상북도 청도군",
+      "legal_basis": "「청도군 화랑의 날 지정에 관한 조례」 제2조"
+    },
+    {
+      "name": "제주특별자치도 세계지질공원 의 날",
+      "date": "10월 1일",
+      "local_government": "제주특별자치도",
+      "legal_basis": "「제주특별자치도 유네스코 등록유산 관리에 관한 조례」 제22조"
+    },
+    {
+      "name": "강원도 생물다양성 의 날",
+      "date": "10월 16일",
+      "local_government": "강원도",
+      "legal_basis": "「강원도 자연환경 보전 조례」 제25조제1항"
+    },
+    {
+      "name": "제주특별자치도 생물권보전지역 의 날",
+      "date": "12월 16일",
+      "local_government": "제주특별자치도",
+      "legal_basis": "「제주특별자치도 유네스코 등록유산 관리에 관한 조례」 제22조"
+    }
+  ],
+  "meta": {
+    "title": "대한민국 지방자치단체의 기념일 목록 - Free Download",
+    "description": "대한민국 지방자치단체가 조례 등으로 지정한 기념일 목록으로, 기념일 이름, 날짜, 지방자치단체, 근거 조례/규칙을 담고 있다. Contains 10 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "대한민국 지방자치단체의 기념일 목록 | ListBase",
+    "seo_description": "Download 대한민국 지방자치단체의 기념일 목록 — 10 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 10 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/대한민국의_기념일"
+    ]
+  }
+}
