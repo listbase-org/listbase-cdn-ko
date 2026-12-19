@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-19T02:31:01.304Z",
-  "total_datasets": 649,
-  "total_records": 466759,
+  "generated": "2026-12-19T02:31:12.779Z",
+  "total_datasets": 650,
+  "total_records": 466798,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "politics",
@@ -9979,6 +9979,29 @@
         "xlsx": {
           "name": "ko-kbs-changjak-dongyo-daesang_KO.xlsx",
           "size": 10152
+        }
+      }
+    },
+    {
+      "id": "ko-kbs-gugak-daesang-susangja",
+      "name": "KBS 국악대상 역대 대상 수상자",
+      "category": "music",
+      "record_count": 39,
+      "columns": [
+        "year",
+        "winner"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/KBS_국악대상",
+      "updated": "2026-12",
+      "size": 3883,
+      "files": {
+        "csv": {
+          "name": "ko-kbs-gugak-daesang-susangja_KO.csv",
+          "size": 924
+        },
+        "xlsx": {
+          "name": "ko-kbs-gugak-daesang-susangja_KO.xlsx",
+          "size": 7632
         }
       }
     },

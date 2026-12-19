@@ -1,0 +1,192 @@
+{
+  "id": "ko-kbs-gugak-daesang-susangja",
+  "name": "KBS 국악대상 역대 대상 수상자",
+  "title": "KBS 국악대상 역대 대상 수상자",
+  "description": "KBS 국악대상의 연도별 대상 수상자 목록.",
+  "category": "music",
+  "source": "https://ko.wikipedia.org/wiki/KBS_국악대상",
+  "source_url": "https://ko.wikipedia.org/wiki/KBS_국악대상",
+  "updated": "2026-12",
+  "record_count": 39,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "string"
+    },
+    {
+      "key": "winner",
+      "label": "Winner",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": "1987년",
+      "winner": "안숙선"
+    },
+    {
+      "year": "1988년",
+      "winner": "성우향"
+    },
+    {
+      "year": "1989년",
+      "winner": "중앙국악관현악단"
+    },
+    {
+      "year": "1990년",
+      "winner": "김혜란"
+    },
+    {
+      "year": "1991년",
+      "winner": "김일구"
+    },
+    {
+      "year": "1992년",
+      "winner": "조창훈"
+    },
+    {
+      "year": "1993년",
+      "winner": "이상규"
+    },
+    {
+      "year": "1994년",
+      "winner": "김혜란"
+    },
+    {
+      "year": "1995년",
+      "winner": "김영임"
+    },
+    {
+      "year": "1996년",
+      "winner": "김호성"
+    },
+    {
+      "year": "1997년",
+      "winner": "박인기"
+    },
+    {
+      "year": "1998년",
+      "winner": "한국창작음악연구회"
+    },
+    {
+      "year": "1999년",
+      "winner": "곽태규"
+    },
+    {
+      "year": "2000년",
+      "winner": "이재숙"
+    },
+    {
+      "year": "2001년",
+      "winner": "박용호"
+    },
+    {
+      "year": "2002년",
+      "winner": "김영재"
+    },
+    {
+      "year": "2003년",
+      "winner": "정대석"
+    },
+    {
+      "year": "2004년",
+      "winner": "윤중강"
+    },
+    {
+      "year": "2005년",
+      "winner": "백영춘"
+    },
+    {
+      "year": "2006년",
+      "winner": "김정집"
+    },
+    {
+      "year": "2007년",
+      "winner": "정회석"
+    },
+    {
+      "year": "2008년",
+      "winner": "김선옥"
+    },
+    {
+      "year": "2009년",
+      "winner": "김성경"
+    },
+    {
+      "year": "2010년",
+      "winner": "성의신"
+    },
+    {
+      "year": "2011년",
+      "winner": "변종혁"
+    },
+    {
+      "year": "2012년",
+      "winner": "진유림"
+    },
+    {
+      "year": "2013년",
+      "winner": "박애리"
+    },
+    {
+      "year": "2014년",
+      "winner": "왕기석"
+    },
+    {
+      "year": "2015년",
+      "winner": "곽수은"
+    },
+    {
+      "year": "2016년",
+      "winner": "김용우"
+    },
+    {
+      "year": "2017년",
+      "winner": "창작국악그룹 '그림'"
+    },
+    {
+      "year": "2018년",
+      "winner": "이경섭"
+    },
+    {
+      "year": "2019년",
+      "winner": "이선"
+    },
+    {
+      "year": "2020년",
+      "winner": "이봉근"
+    },
+    {
+      "year": "2021년",
+      "winner": "김준수"
+    },
+    {
+      "year": "2022년",
+      "winner": "정신혜"
+    },
+    {
+      "year": "2023년",
+      "winner": "천주미"
+    },
+    {
+      "year": "2024년",
+      "winner": "조성재"
+    },
+    {
+      "year": "2025년",
+      "winner": "정은혜"
+    }
+  ],
+  "meta": {
+    "title": "KBS 국악대상 역대 대상 수상자 - Free Download",
+    "description": "KBS 국악대상의 연도별 대상 수상자 목록. Contains 39 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "KBS 국악대상 역대 대상 수상자 | ListBase",
+    "seo_description": "Download KBS 국악대상 역대 대상 수상자 — 39 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 39 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/KBS_국악대상"
+    ]
+  }
+}
