@@ -1,12 +1,12 @@
 {
   "lang": "ko",
-  "generated": "2026-12-20T02:23:44.210Z",
-  "total_datasets": 652,
-  "total_records": 466882,
+  "generated": "2026-12-20T02:23:56.102Z",
+  "total_datasets": 653,
+  "total_records": 466906,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "culture",
@@ -319,6 +319,29 @@
         "xlsx": {
           "name": "ko-kamis-pummok-code_KO.xlsx",
           "size": 9157
+        }
+      }
+    },
+    {
+      "id": "ko-nongchon-jinheungcheong-sosok-gigwan",
+      "name": "농촌진흥청 소속기관 및 산하 공공기관 목록",
+      "category": "agriculture",
+      "record_count": 24,
+      "columns": [
+        "organization",
+        "parent"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EB%86%8D%EC%B4%8C%EC%A7%84%ED%9D%A5%EC%B2%AD",
+      "updated": "2026-12",
+      "size": 4286,
+      "files": {
+        "csv": {
+          "name": "ko-nongchon-jinheungcheong-sosok-gigwan_KO.csv",
+          "size": 1176
+        },
+        "xlsx": {
+          "name": "ko-nongchon-jinheungcheong-sosok-gigwan_KO.xlsx",
+          "size": 7289
         }
       }
     },

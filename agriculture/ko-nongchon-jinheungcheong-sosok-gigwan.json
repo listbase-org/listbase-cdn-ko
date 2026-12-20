@@ -1,0 +1,132 @@
+{
+  "id": "ko-nongchon-jinheungcheong-sosok-gigwan",
+  "name": "농촌진흥청 소속기관 및 산하 공공기관 목록",
+  "title": "농촌진흥청 소속기관 및 산하 공공기관 목록",
+  "description": "농촌진흥청의 소속기관(국립농업과학원·국립식량과학원·국립원예특작과학원·국립축산과학원 등)과 그 산하 연구소·센터·출장소, 산하 공공기관 목록.",
+  "category": "agriculture",
+  "source": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EB%86%8D%EC%B4%8C%EC%A7%84%ED%9D%A5%EC%B2%AD",
+  "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EB%86%8D%EC%B4%8C%EC%A7%84%ED%9D%A5%EC%B2%AD",
+  "updated": "2026-12",
+  "record_count": 24,
+  "columns": [
+    {
+      "key": "organization",
+      "label": "Organization",
+      "type": "string"
+    },
+    {
+      "key": "parent",
+      "label": "Parent",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "organization": "국립농업과학원",
+      "parent": "농촌진흥청"
+    },
+    {
+      "organization": "농업유전자원센터",
+      "parent": "국립농업과학원"
+    },
+    {
+      "organization": "농촌인적자원개발센터",
+      "parent": "농촌진흥청"
+    },
+    {
+      "organization": "국립식량과학원",
+      "parent": "농촌진흥청"
+    },
+    {
+      "organization": "고령지농업연구소",
+      "parent": "국립식량과학원"
+    },
+    {
+      "organization": "바이오에너지작물연구소",
+      "parent": "국립식량과학원"
+    },
+    {
+      "organization": "춘천출장소",
+      "parent": "국립식량과학원"
+    },
+    {
+      "organization": "철원출장소",
+      "parent": "국립식량과학원"
+    },
+    {
+      "organization": "영덕출장소",
+      "parent": "국립식량과학원"
+    },
+    {
+      "organization": "상주출장소",
+      "parent": "국립식량과학원"
+    },
+    {
+      "organization": "국립원예특작과학원",
+      "parent": "농촌진흥청"
+    },
+    {
+      "organization": "온난화대응농업연구소",
+      "parent": "국립원예특작과학원"
+    },
+    {
+      "organization": "시설원예연구소",
+      "parent": "국립원예특작과학원"
+    },
+    {
+      "organization": "사과연구소",
+      "parent": "국립원예특작과학원"
+    },
+    {
+      "organization": "배연구소",
+      "parent": "국립원예특작과학원"
+    },
+    {
+      "organization": "감귤연구소",
+      "parent": "국립원예특작과학원"
+    },
+    {
+      "organization": "파속채소연구소",
+      "parent": "국립원예특작과학원"
+    },
+    {
+      "organization": "남해출장소",
+      "parent": "국립원예특작과학원"
+    },
+    {
+      "organization": "국립축산과학원",
+      "parent": "농촌진흥청"
+    },
+    {
+      "organization": "가축유전자원센터",
+      "parent": "국립축산과학원"
+    },
+    {
+      "organization": "한우연구소",
+      "parent": "국립축산과학원"
+    },
+    {
+      "organization": "가금연구소",
+      "parent": "국립축산과학원"
+    },
+    {
+      "organization": "난지축산연구소",
+      "parent": "국립축산과학원"
+    },
+    {
+      "organization": "한국농업기술진흥원",
+      "parent": "산하 공공기관"
+    }
+  ],
+  "meta": {
+    "title": "농촌진흥청 소속기관 및 산하 공공기관 목록 - Free Download",
+    "description": "농촌진흥청의 소속기관(국립농업과학원·국립식량과학원·국립원예특작과학원·국립축산과학원 등)과 그 산하 연구소·센터·출장소, 산하 공공기관 목록. Contains 24 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "농촌진흥청 소속기관 및 산하 공공기관 목록 | ListBase",
+    "seo_description": "Download 농촌진흥청 소속기관 및 산하 공공기관 목록 — 24 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 24 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EB%86%8D%EC%B4%8C%EC%A7%84%ED%9D%A5%EC%B2%AD"
+    ]
+  }
+}
