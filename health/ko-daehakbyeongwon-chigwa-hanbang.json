@@ -1,0 +1,160 @@
+{
+  "id": "ko-daehakbyeongwon-chigwa-hanbang",
+  "name": "대한민국 대학 부속 치과병원·한방병원 목록",
+  "title": "대한민국 대학 부속 치과병원·한방병원 목록",
+  "description": "대한민국의 대학병원 목록 중 치과병원과 한방병원 목록.",
+  "category": "health",
+  "source": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EB%B3%91%EC%9B%90_%EB%AA%A9%EB%A1%9D",
+  "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EB%B3%91%EC%9B%90_%EB%AA%A9%EB%A1%9D",
+  "updated": "2026-12",
+  "record_count": 31,
+  "columns": [
+    {
+      "key": "hospital",
+      "label": "Hospital",
+      "type": "string"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "hospital": "강릉원주대학교치과병원",
+      "type": "치과병원"
+    },
+    {
+      "hospital": "경북대학교치과병원",
+      "type": "치과병원"
+    },
+    {
+      "hospital": "경희대학교치과병원",
+      "type": "치과병원"
+    },
+    {
+      "hospital": "단국대학교치과대학병원",
+      "type": "치과병원"
+    },
+    {
+      "hospital": "단국대학교치과대학죽전병원",
+      "type": "치과병원"
+    },
+    {
+      "hospital": "단국대학교세종치과병원",
+      "type": "치과병원"
+    },
+    {
+      "hospital": "서울대학교치과병원",
+      "type": "치과병원"
+    },
+    {
+      "hospital": "관악서울대학교치과병원",
+      "type": "치과병원"
+    },
+    {
+      "hospital": "원광대학교 치과대학병원",
+      "type": "치과병원"
+    },
+    {
+      "hospital": "원광대학교 대전치과병원",
+      "type": "치과병원"
+    },
+    {
+      "hospital": "조선대학교치과병원",
+      "type": "치과병원"
+    },
+    {
+      "hospital": "가천대학교 길한방병원",
+      "type": "한방병원"
+    },
+    {
+      "hospital": "경희대학교한방병원",
+      "type": "한방병원"
+    },
+    {
+      "hospital": "대구한의대학교부속 대구한방병원",
+      "type": "한방병원"
+    },
+    {
+      "hospital": "대구한의대학교부속 포항한방병원",
+      "type": "한방병원"
+    },
+    {
+      "hospital": "대전대학교 대전한방병원",
+      "type": "한방병원"
+    },
+    {
+      "hospital": "대전대학교 서울한방병원",
+      "type": "한방병원"
+    },
+    {
+      "hospital": "대전대학교 천안한방병원",
+      "type": "한방병원"
+    },
+    {
+      "hospital": "동국대학교 분당한방병원",
+      "type": "한방병원"
+    },
+    {
+      "hospital": "광주동신대학교한방병원",
+      "type": "한방병원"
+    },
+    {
+      "hospital": "나주동신대학교한방병원",
+      "type": "한방병원"
+    },
+    {
+      "hospital": "목포동신대학교한방병원",
+      "type": "한방병원"
+    },
+    {
+      "hospital": "동의대학교한방병원",
+      "type": "한방병원"
+    },
+    {
+      "hospital": "부산대학교한방병원",
+      "type": "한방병원"
+    },
+    {
+      "hospital": "상지대학교 한방병원",
+      "type": "한방병원"
+    },
+    {
+      "hospital": "세명대학교 부속 충주한방병원",
+      "type": "한방병원"
+    },
+    {
+      "hospital": "세명대학교 부속 한방병원",
+      "type": "한방병원"
+    },
+    {
+      "hospital": "우석대학교 부속 한방병원",
+      "type": "한방병원"
+    },
+    {
+      "hospital": "원광대학교 익산한방병원",
+      "type": "한방병원"
+    },
+    {
+      "hospital": "원광대학교 전주한방병원",
+      "type": "한방병원"
+    },
+    {
+      "hospital": "원광대학교 광주한방병원",
+      "type": "한방병원"
+    }
+  ],
+  "meta": {
+    "title": "대한민국 대학 부속 치과병원·한방병원 목록 - Free Download",
+    "description": "대한민국의 대학병원 목록 중 치과병원과 한방병원 목록. Contains 31 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "대한민국 대학 부속 치과병원·한방병원 목록 | ListBase",
+    "seo_description": "Download 대한민국 대학 부속 치과병원·한방병원 목록 — 31 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 31 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EB%B3%91%EC%9B%90_%EB%AA%A9%EB%A1%9D"
+    ]
+  }
+}

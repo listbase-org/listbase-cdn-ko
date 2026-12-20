@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-19T02:31:23.641Z",
-  "total_datasets": 651,
-  "total_records": 466851,
+  "generated": "2026-12-20T02:23:44.210Z",
+  "total_datasets": 652,
+  "total_records": 466882,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "history",
@@ -8248,6 +8248,29 @@
         "xlsx": {
           "name": "ko-chigwa-daehak_KO.xlsx",
           "size": 7572
+        }
+      }
+    },
+    {
+      "id": "ko-daehakbyeongwon-chigwa-hanbang",
+      "name": "대한민국 대학 부속 치과병원·한방병원 목록",
+      "category": "health",
+      "record_count": 31,
+      "columns": [
+        "hospital",
+        "type"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EB%B3%91%EC%9B%90_%EB%AA%A9%EB%A1%9D",
+      "updated": "2026-12",
+      "size": 4626,
+      "files": {
+        "csv": {
+          "name": "ko-daehakbyeongwon-chigwa-hanbang_KO.csv",
+          "size": 1605
+        },
+        "xlsx": {
+          "name": "ko-daehakbyeongwon-chigwa-hanbang_KO.xlsx",
+          "size": 7355
         }
       }
     },
