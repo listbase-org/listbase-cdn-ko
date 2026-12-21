@@ -1,12 +1,12 @@
 {
   "lang": "ko",
-  "generated": "2026-12-21T02:32:06.755Z",
-  "total_datasets": 655,
-  "total_records": 467127,
+  "generated": "2026-12-21T02:32:15.425Z",
+  "total_datasets": 656,
+  "total_records": 467142,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "culture",
@@ -392,6 +392,29 @@
         "xlsx": {
           "name": "ko-nongchon-jinheungcheongjang_KO.xlsx",
           "size": 8768
+        }
+      }
+    },
+    {
+      "id": "ko-nongnim-imsan-gonggonggigwan",
+      "name": "농림축산식품부·농촌진흥청·산림청 산하 공공기관 목록",
+      "category": "agriculture",
+      "record_count": 15,
+      "columns": [
+        "organization",
+        "supervising_agency"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/대한민국의_공공기관_목록_(주무부처별)",
+      "updated": "2026-12",
+      "size": 3556,
+      "files": {
+        "csv": {
+          "name": "ko-nongnim-imsan-gonggonggigwan_KO.csv",
+          "size": 794
+        },
+        "xlsx": {
+          "name": "ko-nongnim-imsan-gonggonggigwan_KO.xlsx",
+          "size": 7153
         }
       }
     },

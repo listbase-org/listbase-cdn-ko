@@ -1,0 +1,96 @@
+{
+  "id": "ko-nongnim-imsan-gonggonggigwan",
+  "name": "농림축산식품부·농촌진흥청·산림청 산하 공공기관 목록",
+  "title": "농림축산식품부·농촌진흥청·산림청 산하 공공기관 목록",
+  "description": "농림축산식품부와 농촌진흥청, 산림청 산하 공공기관(한국농어촌공사, 축산물품질평가원 등)을 주무 기관별로 정리한 목록입니다.",
+  "category": "agriculture",
+  "source": "https://ko.wikipedia.org/wiki/대한민국의_공공기관_목록_(주무부처별)",
+  "source_url": "https://ko.wikipedia.org/wiki/대한민국의_공공기관_목록_(주무부처별)",
+  "updated": "2026-12",
+  "record_count": 15,
+  "columns": [
+    {
+      "key": "organization",
+      "label": "Organization",
+      "type": "string"
+    },
+    {
+      "key": "supervising_agency",
+      "label": "Supervising Agency",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "organization": "한국마사회",
+      "supervising_agency": "농림축산식품부"
+    },
+    {
+      "organization": "농림수산식품교육문화정보원",
+      "supervising_agency": "농림축산식품부"
+    },
+    {
+      "organization": "농림식품기술기획평가원",
+      "supervising_agency": "농림축산식품부"
+    },
+    {
+      "organization": "축산물품질평가원",
+      "supervising_agency": "농림축산식품부"
+    },
+    {
+      "organization": "한국농수산식품유통공사",
+      "supervising_agency": "농림축산식품부"
+    },
+    {
+      "organization": "한국농어촌공사",
+      "supervising_agency": "농림축산식품부"
+    },
+    {
+      "organization": "국립농산물품질관리원",
+      "supervising_agency": "농림축산식품부"
+    },
+    {
+      "organization": "가축위생방역지원본부",
+      "supervising_agency": "농림축산식품부"
+    },
+    {
+      "organization": "국제식물검역인증원",
+      "supervising_agency": "농림축산식품부"
+    },
+    {
+      "organization": "농업정책보험금융원",
+      "supervising_agency": "농림축산식품부"
+    },
+    {
+      "organization": "한식진흥원",
+      "supervising_agency": "농림축산식품부"
+    },
+    {
+      "organization": "농업기술실용화재단",
+      "supervising_agency": "농촌진흥청"
+    },
+    {
+      "organization": "한국임업진흥원",
+      "supervising_agency": "산림청"
+    },
+    {
+      "organization": "한국산림복지진흥원",
+      "supervising_agency": "산림청"
+    },
+    {
+      "organization": "한국수목원관리원",
+      "supervising_agency": "산림청"
+    }
+  ],
+  "meta": {
+    "title": "농림축산식품부·농촌진흥청·산림청 산하 공공기관 목록 - Free Download",
+    "description": "농림축산식품부와 농촌진흥청, 산림청 산하 공공기관(한국농어촌공사, 축산물품질평가원 등)을 주무 기관별로 정리한 목록입니다. Contains 15 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "농림축산식품부·농촌진흥청·산림청 산하 공공기관 목록 | ListBase",
+    "seo_description": "Download 농림축산식품부·농촌진흥청·산림청 산하 공공기관 목록 — 15 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 15 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/대한민국의_공공기관_목록_(주무부처별)"
+    ]
+  }
+}
