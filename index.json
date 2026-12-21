@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-21T02:31:57.706Z",
-  "total_datasets": 654,
-  "total_records": 467077,
+  "generated": "2026-12-21T02:32:06.755Z",
+  "total_datasets": 655,
+  "total_records": 467127,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "history",
@@ -8499,6 +8499,28 @@
         "xlsx": {
           "name": "ko-uigwa-daehak_KO.xlsx",
           "size": 8354
+        }
+      }
+    },
+    {
+      "id": "ko-uiryowon",
+      "name": "대한민국의 의료원 목록",
+      "category": "health",
+      "record_count": 50,
+      "columns": [
+        "name"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/의료원",
+      "updated": "2026-12",
+      "size": 3975,
+      "files": {
+        "csv": {
+          "name": "ko-uiryowon_KO.csv",
+          "size": 1475
+        },
+        "xlsx": {
+          "name": "ko-uiryowon_KO.xlsx",
+          "size": 7550
         }
       }
     },

@@ -1,0 +1,181 @@
+{
+  "id": "ko-uiryowon",
+  "name": "대한민국의 의료원 목록",
+  "title": "대한민국의 의료원 목록",
+  "description": "대한민국의 국립·지방·대학 의료원과 보건의료원 목록입니다.",
+  "category": "health",
+  "source": "https://ko.wikipedia.org/wiki/의료원",
+  "source_url": "https://ko.wikipedia.org/wiki/의료원",
+  "updated": "2026-12",
+  "record_count": 50,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "국립중앙의료원"
+    },
+    {
+      "name": "서울특별시 서울의료원"
+    },
+    {
+      "name": "삼성의료원"
+    },
+    {
+      "name": "경기도의료원"
+    },
+    {
+      "name": "연세대학교 의료원"
+    },
+    {
+      "name": "인천광역시의료원"
+    },
+    {
+      "name": "부산광역시의료원"
+    },
+    {
+      "name": "충청남도 서산의료원"
+    },
+    {
+      "name": "전라북도 남원의료원"
+    },
+    {
+      "name": "전라북도 군산의료원"
+    },
+    {
+      "name": "충청북도 충주의료원"
+    },
+    {
+      "name": "전라남도순천의료원"
+    },
+    {
+      "name": "전라남도강진의료원"
+    },
+    {
+      "name": "경상북도안동의료원"
+    },
+    {
+      "name": "경상북도김천의료원"
+    },
+    {
+      "name": "경상북도포항의료원"
+    },
+    {
+      "name": "강원특별자치도강릉의료원"
+    },
+    {
+      "name": "강원특별자치도영월의료원"
+    },
+    {
+      "name": "강원특별자치도속초의료원"
+    },
+    {
+      "name": "강원특별자치도삼척의료원"
+    },
+    {
+      "name": "강원특별자치도원주의료원"
+    },
+    {
+      "name": "대구의료원"
+    },
+    {
+      "name": "경희대학교의료원"
+    },
+    {
+      "name": "경상남도마산의료원"
+    },
+    {
+      "name": "충청남도 홍성의료원"
+    },
+    {
+      "name": "충청남도 공주의료원"
+    },
+    {
+      "name": "충청남도 천안의료원"
+    },
+    {
+      "name": "제주특별자치도서귀포의료원"
+    },
+    {
+      "name": "충청북도 청주의료원"
+    },
+    {
+      "name": "목포시의료원"
+    },
+    {
+      "name": "제주특별자치도제주의료원"
+    },
+    {
+      "name": "울진군의료원"
+    },
+    {
+      "name": "진안군의료원"
+    },
+    {
+      "name": "아주대학교병원"
+    },
+    {
+      "name": "삼육서울병원"
+    },
+    {
+      "name": "영남대학교병원"
+    },
+    {
+      "name": "고려대학교 의료원"
+    },
+    {
+      "name": "고신대학교복음병원"
+    },
+    {
+      "name": "동국대학교 의료원"
+    },
+    {
+      "name": "한림대학교 의료원"
+    },
+    {
+      "name": "한양대학교 의료원"
+    },
+    {
+      "name": "계명대학교 동산의료원"
+    },
+    {
+      "name": "이화여자대학교 의료원"
+    },
+    {
+      "name": "가톨릭중앙의료원"
+    },
+    {
+      "name": "중앙대학교의료원"
+    },
+    {
+      "name": "순천향대학교 중앙의료원"
+    },
+    {
+      "name": "경상남도진주의료원"
+    },
+    {
+      "name": "성남시의료원"
+    },
+    {
+      "name": "연천군보건의료원"
+    },
+    {
+      "name": "화천군보건의료원"
+    }
+  ],
+  "meta": {
+    "title": "대한민국의 의료원 목록 - Free Download",
+    "description": "대한민국의 국립·지방·대학 의료원과 보건의료원 목록입니다. Contains 50 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "대한민국의 의료원 목록 | ListBase",
+    "seo_description": "Download 대한민국의 의료원 목록 — 50 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 50 records / 1 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/의료원"
+    ]
+  }
+}
