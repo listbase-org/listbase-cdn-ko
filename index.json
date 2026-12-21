@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-20T02:23:56.102Z",
-  "total_datasets": 653,
-  "total_records": 466906,
+  "generated": "2026-12-21T02:31:57.706Z",
+  "total_datasets": 654,
+  "total_records": 467077,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "law",
@@ -9358,6 +9358,29 @@
         "xlsx": {
           "name": "ko-olhaeui-sajaseongeo_KO.xlsx",
           "size": 10389
+        }
+      }
+    },
+    {
+      "id": "ko-sarajin-seongssi",
+      "name": "한국의 사라진 성씨 목록",
+      "category": "language",
+      "record_count": 171,
+      "columns": [
+        "surname",
+        "initial"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/한국의_사라진_성씨",
+      "updated": "2026-12",
+      "size": 18650,
+      "files": {
+        "csv": {
+          "name": "ko-sarajin-seongssi_KO.csv",
+          "size": 8961
+        },
+        "xlsx": {
+          "name": "ko-sarajin-seongssi_KO.xlsx",
+          "size": 12229
         }
       }
     },
