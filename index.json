@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-21T02:32:15.425Z",
-  "total_datasets": 656,
-  "total_records": 467142,
+  "generated": "2026-12-22T02:23:17.905Z",
+  "total_datasets": 657,
+  "total_records": 467195,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "reference",
@@ -10401,6 +10401,32 @@
         "xlsx": {
           "name": "ko-gamsawonjang_KO.xlsx",
           "size": 8112
+        }
+      }
+    },
+    {
+      "id": "ko-gukbangbu-janggwan",
+      "name": "대한민국 역대 국방부 장관",
+      "category": "politics",
+      "record_count": 53,
+      "columns": [
+        "term_no",
+        "name",
+        "start",
+        "end",
+        "government"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/대한민국_국방부_장관",
+      "updated": "2026-12",
+      "size": 11077,
+      "files": {
+        "csv": {
+          "name": "ko-gukbangbu-janggwan_KO.csv",
+          "size": 4396
+        },
+        "xlsx": {
+          "name": "ko-gukbangbu-janggwan_KO.xlsx",
+          "size": 9037
         }
       }
     },

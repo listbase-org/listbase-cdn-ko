@@ -1,0 +1,422 @@
+{
+  "id": "ko-gukbangbu-janggwan",
+  "name": "대한민국 역대 국방부 장관",
+  "title": "대한민국 역대 국방부 장관",
+  "description": "1948년 이후 대한민국 역대 국방부 장관의 대수, 이름, 취임일, 퇴임일과 정부 목록.",
+  "category": "politics",
+  "source": "https://ko.wikipedia.org/wiki/대한민국_국방부_장관",
+  "source_url": "https://ko.wikipedia.org/wiki/대한민국_국방부_장관",
+  "updated": "2026-12",
+  "record_count": 53,
+  "columns": [
+    {
+      "key": "term_no",
+      "label": "Term No",
+      "type": "string"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "start",
+      "label": "Start",
+      "type": "string"
+    },
+    {
+      "key": "end",
+      "label": "End",
+      "type": "string"
+    },
+    {
+      "key": "government",
+      "label": "Government",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "term_no": "제1대",
+      "name": "이범석",
+      "start": "1948년 8월 15일",
+      "end": "1949년 3월 20일",
+      "government": "제1공화국"
+    },
+    {
+      "term_no": "제2대",
+      "name": "신성모",
+      "start": "1949년 3월 21일",
+      "end": "1951년 5월 5일",
+      "government": "제1공화국"
+    },
+    {
+      "term_no": "제3대",
+      "name": "이기붕",
+      "start": "1951년 5월 7일",
+      "end": "1952년 3월 29일",
+      "government": "제1공화국"
+    },
+    {
+      "term_no": "제4대",
+      "name": "신태영",
+      "start": "1952년 3월 29일",
+      "end": "1953년 6월 30일",
+      "government": "제1공화국"
+    },
+    {
+      "term_no": "제5대",
+      "name": "손원일",
+      "start": "1953년 6월 30일",
+      "end": "1956년 5월 26일",
+      "government": "제1공화국"
+    },
+    {
+      "term_no": "제6대",
+      "name": "김용우",
+      "start": "1956년 5월 26일",
+      "end": "1957년 7월 6일",
+      "government": "제1공화국"
+    },
+    {
+      "term_no": "제7대",
+      "name": "김정렬",
+      "start": "1957년 7월 16일",
+      "end": "1960년 2월 6일",
+      "government": "제1공화국"
+    },
+    {
+      "term_no": "제8대",
+      "name": "이종찬",
+      "start": "1960년 2월 6일",
+      "end": "1960년 8월 23일",
+      "government": "제1공화국"
+    },
+    {
+      "term_no": "제9대",
+      "name": "현석호",
+      "start": "1960년 8월 23일",
+      "end": "1960년 9월 12일",
+      "government": "제2공화국"
+    },
+    {
+      "term_no": "제10대",
+      "name": "권중돈",
+      "start": "1960년 9월 12일",
+      "end": "1961년 1월 30일",
+      "government": "제2공화국"
+    },
+    {
+      "term_no": "제11대",
+      "name": "현석호",
+      "start": "1961년 1월 30일",
+      "end": "1961년 5월 18일",
+      "government": "제2공화국"
+    },
+    {
+      "term_no": "제12대",
+      "name": "장도영",
+      "start": "1961년 5월 20일",
+      "end": "1961년 6월 6일",
+      "government": "제2공화국"
+    },
+    {
+      "term_no": "제13대",
+      "name": "송요찬",
+      "start": "1961년 6월 12일",
+      "end": "1961년 7월 10일",
+      "government": "제2공화국"
+    },
+    {
+      "term_no": "제14대",
+      "name": "박병권",
+      "start": "1961년 7월 10일",
+      "end": "1963년 3월 16일",
+      "government": "제2공화국"
+    },
+    {
+      "term_no": "제15대",
+      "name": "김성은",
+      "start": "1963년 3월 16일",
+      "end": "1968년 2월 27일",
+      "government": "제3공화국"
+    },
+    {
+      "term_no": "제16대",
+      "name": "최영희",
+      "start": "1968년 2월 28일",
+      "end": "1968년 8월 5일",
+      "government": "제3공화국"
+    },
+    {
+      "term_no": "제17대",
+      "name": "임충식",
+      "start": "1968년 8월 5일",
+      "end": "1970년 3월 10일",
+      "government": "제3공화국"
+    },
+    {
+      "term_no": "제18대",
+      "name": "정래혁",
+      "start": "1970년 3월 10일",
+      "end": "1971년 8월 25일",
+      "government": "제3공화국"
+    },
+    {
+      "term_no": "제19대",
+      "name": "유재흥",
+      "start": "1971년 8월 25일",
+      "end": "1973년 12월 3일",
+      "government": "제4공화국"
+    },
+    {
+      "term_no": "제20대",
+      "name": "서종철",
+      "start": "1973년 12월 3일",
+      "end": "1977년 12월 20일",
+      "government": "제4공화국"
+    },
+    {
+      "term_no": "제21대",
+      "name": "노재현",
+      "start": "1977년 12월 20일",
+      "end": "1979년 12월 14일",
+      "government": "제4공화국"
+    },
+    {
+      "term_no": "제22대",
+      "name": "주영복",
+      "start": "1979년 12월 14일",
+      "end": "1982년 5월 21일",
+      "government": "제4공화국"
+    },
+    {
+      "term_no": "제23대",
+      "name": "윤성민",
+      "start": "1982년 5월 21일",
+      "end": "1986년 1월 8일",
+      "government": "제5공화국"
+    },
+    {
+      "term_no": "제24대",
+      "name": "이기백",
+      "start": "1986년 1월 8일",
+      "end": "1987년 7월 14일",
+      "government": "제5공화국"
+    },
+    {
+      "term_no": "제25대",
+      "name": "정호용",
+      "start": "1987년 7월 14일",
+      "end": "1988년 2월 25일",
+      "government": "제5공화국"
+    },
+    {
+      "term_no": "제26대",
+      "name": "오자복",
+      "start": "1988년 2월 25일",
+      "end": "1988년 12월 4일",
+      "government": "노태우 정부"
+    },
+    {
+      "term_no": "제27대",
+      "name": "이상훈",
+      "start": "1988년 12월 4일",
+      "end": "1990년 10월 8일",
+      "government": "노태우 정부"
+    },
+    {
+      "term_no": "제28대",
+      "name": "이종구",
+      "start": "1990년 10월 8일",
+      "end": "1991년 12월 20일",
+      "government": "노태우 정부"
+    },
+    {
+      "term_no": "제29대",
+      "name": "최세창",
+      "start": "1991년 12월 20일",
+      "end": "1993년 2월 26일",
+      "government": "노태우 정부"
+    },
+    {
+      "term_no": "제30대",
+      "name": "권영해",
+      "start": "1993년 2월 26일",
+      "end": "1993년 12월 22일",
+      "government": "김영삼 정부"
+    },
+    {
+      "term_no": "제31대",
+      "name": "이병태",
+      "start": "1993년 12월 22일",
+      "end": "1994년 12월 24일",
+      "government": "김영삼 정부"
+    },
+    {
+      "term_no": "제32대",
+      "name": "이양호",
+      "start": "1994년 12월 24일",
+      "end": "1996년 10월 18일",
+      "government": "김영삼 정부"
+    },
+    {
+      "term_no": "제33대",
+      "name": "김동진",
+      "start": "1996년 10월 18일",
+      "end": "1998년 3월 3일",
+      "government": "김영삼 정부"
+    },
+    {
+      "term_no": "제34대",
+      "name": "천용택",
+      "start": "1998년 3월 3일",
+      "end": "1999년 5월 24일",
+      "government": "김대중 정부"
+    },
+    {
+      "term_no": "제35대",
+      "name": "조성태",
+      "start": "1999년 5월 24일",
+      "end": "2001년 3월 26일",
+      "government": "김대중 정부"
+    },
+    {
+      "term_no": "제36대",
+      "name": "김동신",
+      "start": "2001년 3월 26일",
+      "end": "2002년 7월 12일",
+      "government": "김대중 정부"
+    },
+    {
+      "term_no": "제37대",
+      "name": "이준",
+      "start": "2002년 7월 12일",
+      "end": "2003년 2월 27일",
+      "government": "김대중 정부"
+    },
+    {
+      "term_no": "제38대",
+      "name": "조영길",
+      "start": "2003년 2월 27일",
+      "end": "2004년 7월 29일",
+      "government": "노무현 정부"
+    },
+    {
+      "term_no": "제39대",
+      "name": "윤광웅",
+      "start": "2004년 7월 29일",
+      "end": "2006년 11월 24일",
+      "government": "노무현 정부"
+    },
+    {
+      "term_no": "제40대",
+      "name": "김장수",
+      "start": "2006년 11월 24일",
+      "end": "2008년 2월 29일",
+      "government": "노무현 정부"
+    },
+    {
+      "term_no": "제41대",
+      "name": "이상희",
+      "start": "2008년 2월 29일",
+      "end": "2009년 9월 22일",
+      "government": "이명박 정부"
+    },
+    {
+      "term_no": "제42대",
+      "name": "김태영",
+      "start": "2009년 9월 23일",
+      "end": "2010년 12월 4일",
+      "government": "이명박 정부"
+    },
+    {
+      "term_no": "제43대",
+      "name": "김관진",
+      "start": "2010년 12월 4일",
+      "end": "2014년 6월 29일",
+      "government": "이명박 정부"
+    },
+    {
+      "term_no": "(유임)",
+      "name": "김관진",
+      "start": "2010년 12월 4일",
+      "end": "2014년 6월 29일",
+      "government": "박근혜 정부"
+    },
+    {
+      "term_no": "제44대",
+      "name": "한민구",
+      "start": "2014년 6월 30일",
+      "end": "2017년 7월 13일",
+      "government": "박근혜 정부"
+    },
+    {
+      "term_no": "제45대",
+      "name": "송영무",
+      "start": "2017년 7월 13일",
+      "end": "2018년 9월 21일",
+      "government": "문재인 정부"
+    },
+    {
+      "term_no": "제46대",
+      "name": "정경두",
+      "start": "2018년 9월 21일",
+      "end": "2020년 9월 18일",
+      "government": "문재인 정부"
+    },
+    {
+      "term_no": "제47대",
+      "name": "서욱",
+      "start": "2020년 9월 18일",
+      "end": "2022년 5월 11일",
+      "government": "문재인 정부"
+    },
+    {
+      "term_no": "제48대",
+      "name": "이종섭",
+      "start": "2022년 5월 11일",
+      "end": "2023년 10월 7일",
+      "government": "윤석열 정부"
+    },
+    {
+      "term_no": "제49대",
+      "name": "신원식",
+      "start": "2023년 10월 7일",
+      "end": "2024년 9월 6일",
+      "government": "윤석열 정부"
+    },
+    {
+      "term_no": "제50대",
+      "name": "김용현",
+      "start": "2024년 9월 6일",
+      "end": "2024년 12월 5일",
+      "government": "윤석열 정부"
+    },
+    {
+      "term_no": "제51대",
+      "name": "안규백",
+      "start": "2025년 7월 25일",
+      "end": "2026년 9월 22일",
+      "government": "이재명 정부"
+    },
+    {
+      "term_no": "제52대",
+      "name": "강신철",
+      "start": "2026년 9월 22일",
+      "end": "현직",
+      "government": "이재명 정부"
+    }
+  ],
+  "meta": {
+    "title": "대한민국 역대 국방부 장관 - Free Download",
+    "description": "1948년 이후 대한민국 역대 국방부 장관의 대수, 이름, 취임일, 퇴임일과 정부 목록. Contains 53 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "대한민국 역대 국방부 장관 | ListBase",
+    "seo_description": "Download 대한민국 역대 국방부 장관 — 53 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 53 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/대한민국_국방부_장관"
+    ]
+  }
+}
