@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-22T02:23:23.414Z",
-  "total_datasets": 658,
-  "total_records": 467200,
+  "generated": "2026-12-22T02:23:26.911Z",
+  "total_datasets": 659,
+  "total_records": 467244,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 16
+      "dataset_count": 17
     },
     {
       "id": "reference",
@@ -10677,6 +10677,32 @@
         "xlsx": {
           "name": "ko-jungang-haengjeong-gigwan-yeonhyeok_KO.xlsx",
           "size": 14566
+        }
+      }
+    },
+    {
+      "id": "ko-oegyobu-janggwan",
+      "name": "대한민국 역대 외교부 장관 (외무부·외교통상부 포함)",
+      "category": "politics",
+      "record_count": 44,
+      "columns": [
+        "term_no",
+        "name",
+        "start",
+        "end",
+        "government"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/대한민국_외교부_장관",
+      "updated": "2026-12",
+      "size": 9703,
+      "files": {
+        "csv": {
+          "name": "ko-oegyobu-janggwan_KO.csv",
+          "size": 3652
+        },
+        "xlsx": {
+          "name": "ko-oegyobu-janggwan_KO.xlsx",
+          "size": 8767
         }
       }
     },
