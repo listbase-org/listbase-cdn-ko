@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-22T02:23:17.905Z",
-  "total_datasets": 657,
-  "total_records": 467195,
+  "generated": "2026-12-22T02:23:23.414Z",
+  "total_datasets": 658,
+  "total_records": 467200,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "tourism",
@@ -15649,6 +15649,30 @@
         "xlsx": {
           "name": "ko-gongyuil-completos_KO.xlsx",
           "size": 90848
+        }
+      }
+    },
+    {
+      "id": "ko-gukgyeongil",
+      "name": "대한민국의 국경일",
+      "category": "time",
+      "record_count": 5,
+      "columns": [
+        "name",
+        "date",
+        "note"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/국경일",
+      "updated": "2026-12",
+      "size": 2143,
+      "files": {
+        "csv": {
+          "name": "ko-gukgyeongil_KO.csv",
+          "size": 512
+        },
+        "xlsx": {
+          "name": "ko-gukgyeongil_KO.xlsx",
+          "size": 7002
         }
       }
     },

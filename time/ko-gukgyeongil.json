@@ -1,0 +1,66 @@
+{
+  "id": "ko-gukgyeongil",
+  "name": "대한민국의 국경일",
+  "title": "대한민국의 국경일",
+  "description": "대한민국의 5대 국경일(삼일절, 제헌절, 광복절, 개천절, 한글날)과 날짜, 공휴일 지정 관련 설명.",
+  "category": "time",
+  "source": "https://ko.wikipedia.org/wiki/국경일",
+  "source_url": "https://ko.wikipedia.org/wiki/국경일",
+  "updated": "2026-12",
+  "record_count": 5,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "date",
+      "label": "Date",
+      "type": "string"
+    },
+    {
+      "key": "note",
+      "label": "Note",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "삼일절",
+      "date": "3월 1일",
+      "note": ""
+    },
+    {
+      "name": "제헌절",
+      "date": "7월 17일",
+      "note": "2026년 부터 공휴일 로 다시 지정되었다. 2008년 부터 2025년 까지 공휴일에서 제외되어 유일하게 공휴일이 아니었다."
+    },
+    {
+      "name": "광복절",
+      "date": "8월 15일",
+      "note": ""
+    },
+    {
+      "name": "개천절",
+      "date": "10월 3일",
+      "note": ""
+    },
+    {
+      "name": "한글날",
+      "date": "10월 9일",
+      "note": "2013년 부터 공휴일 로 다시 지정되었다. 국경일이 되기 전에는 1949년 부터 1990년 까지 공휴일이었다. 또 1991년 부터 2012년 까지 공휴일에서 제외되었다."
+    }
+  ],
+  "meta": {
+    "title": "대한민국의 국경일 - Free Download",
+    "description": "대한민국의 5대 국경일(삼일절, 제헌절, 광복절, 개천절, 한글날)과 날짜, 공휴일 지정 관련 설명. Contains 5 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "대한민국의 국경일 | ListBase",
+    "seo_description": "Download 대한민국의 국경일 — 5 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 5 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/국경일"
+    ]
+  }
+}
