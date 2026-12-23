@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-23T02:29:29.923Z",
-  "total_datasets": 660,
-  "total_records": 467261,
+  "generated": "2026-12-23T02:29:39.996Z",
+  "total_datasets": 661,
+  "total_records": 467282,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 17
+      "dataset_count": 18
     },
     {
       "id": "reference",
@@ -10372,6 +10372,30 @@
         "xlsx": {
           "name": "ko-daetongnyeong_KO.xlsx",
           "size": 8665
+        }
+      }
+    },
+    {
+      "id": "ko-daetongnyeong-baeuja",
+      "name": "대한민국의 대통령 배우자(영부인) 목록",
+      "category": "politics",
+      "record_count": 21,
+      "columns": [
+        "ireum",
+        "hwaldong_gigan",
+        "daetongnyeong"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/대한민국의_영부인_목록",
+      "updated": "2026-12",
+      "size": 5550,
+      "files": {
+        "csv": {
+          "name": "ko-daetongnyeong-baeuja_KO.csv",
+          "size": 2375
+        },
+        "xlsx": {
+          "name": "ko-daetongnyeong-baeuja_KO.xlsx",
+          "size": 7876
         }
       }
     },

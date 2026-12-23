@@ -1,0 +1,146 @@
+{
+  "id": "ko-daetongnyeong-baeuja",
+  "name": "대한민국의 대통령 배우자(영부인) 목록",
+  "title": "대한민국의 대통령 배우자(영부인) 목록",
+  "description": "대한민국의 역대 대통령 및 대통령 권한대행 배우자와 활동 기간, 배우자인 대통령.",
+  "category": "politics",
+  "source": "https://ko.wikipedia.org/wiki/대한민국의_영부인_목록",
+  "source_url": "https://ko.wikipedia.org/wiki/대한민국의_영부인_목록",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "ireum",
+      "label": "Ireum",
+      "type": "string"
+    },
+    {
+      "key": "hwaldong_gigan",
+      "label": "Hwaldong Gigan",
+      "type": "string"
+    },
+    {
+      "key": "daetongnyeong",
+      "label": "Daetongnyeong",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "ireum": "프란체스카 도너 (1900~1992)",
+      "hwaldong_gigan": "제1·2·3대 대통령 배우자 (1949년 6월 4일~1960년 4월 26일)",
+      "daetongnyeong": "이승만"
+    },
+    {
+      "ireum": "백귀란 (1908~1983)",
+      "hwaldong_gigan": "대통령권한대행 배우자 (1960년 4월 27일~1960년 6월 15일) (1960년 6월 23일~1960년 8월 12일)",
+      "daetongnyeong": "허정"
+    },
+    {
+      "ireum": "공덕귀 (1911~1997)",
+      "hwaldong_gigan": "제4대 대통령 배우자 (1960년 8월 13일~1962년 3월 23일)",
+      "daetongnyeong": "윤보선"
+    },
+    {
+      "ireum": "육영수 (1925~1974)",
+      "hwaldong_gigan": "대통령권한대행 배우자 (1962년 3월 23일~1963년 12월 17일)",
+      "daetongnyeong": "박정희"
+    },
+    {
+      "ireum": "육영수 (1925~1974)",
+      "hwaldong_gigan": "제5·6·7·8대 대통령 배우자 (1963년 12월 17일~1974년 8월 15일)",
+      "daetongnyeong": "박정희"
+    },
+    {
+      "ireum": "홍기 (1916~2004)",
+      "hwaldong_gigan": "대통령 권한대행 배우자 제10대 대통령 배우자 (1979년 10월 27일~1979년 12월 6일) (1979년 12월 6일~1980년 8월 16일)",
+      "daetongnyeong": "최규하"
+    },
+    {
+      "ireum": "이순자 (1939~)",
+      "hwaldong_gigan": "제11·12대 대통령 배우자 1980년 9월 1일~1988년 2월 24일",
+      "daetongnyeong": "전두환"
+    },
+    {
+      "ireum": "김옥숙 (1935~)",
+      "hwaldong_gigan": "제13대 대통령 배우자 (1988년 2월 25일~1993년 2월 24일)",
+      "daetongnyeong": "노태우"
+    },
+    {
+      "ireum": "손명순 (1929~2024)",
+      "hwaldong_gigan": "제14대 대통령 배우자 (1993년 2월 25일~1998년 2월 24일)",
+      "daetongnyeong": "김영삼"
+    },
+    {
+      "ireum": "이희호 (1922~2019)",
+      "hwaldong_gigan": "제15대 대통령 배우자 (1998년 2월 25일~2003년 2월 24일)",
+      "daetongnyeong": "김대중"
+    },
+    {
+      "ireum": "권양숙 (1948~)",
+      "hwaldong_gigan": "제16대 대통령 배우자 (2003년 2월 25일~2008년 2월 24일)",
+      "daetongnyeong": "노무현"
+    },
+    {
+      "ireum": "조현숙 (1938~2021)",
+      "hwaldong_gigan": "대통령 권한대행 배우자 (2004년 3월 12일~2004년 5월 14일)",
+      "daetongnyeong": "고건"
+    },
+    {
+      "ireum": "김윤옥 (1947~)",
+      "hwaldong_gigan": "제17대 대통령 배우자 (2008년 2월 25일~2013년 2월 24일)",
+      "daetongnyeong": "이명박"
+    },
+    {
+      "ireum": "최지영 (1961~)",
+      "hwaldong_gigan": "대통령 권한대행 배우자 (2016년 12월 9일~2017년 5월 9일)",
+      "daetongnyeong": "황교안"
+    },
+    {
+      "ireum": "김정숙 (1954~)",
+      "hwaldong_gigan": "제19대 대통령 배우자 (2017년 5월 10일~2022년 5월 9일)",
+      "daetongnyeong": "문재인"
+    },
+    {
+      "ireum": "김건희 (1972~)",
+      "hwaldong_gigan": "제20대 대통령 배우자 (2022년 5월 10일~ 2025년 4월 4일)",
+      "daetongnyeong": "윤석열"
+    },
+    {
+      "ireum": "최아영 (1948~)",
+      "hwaldong_gigan": "대통령 권한대행 배우자 (2024년 12월 14일~2024년 12월 27일)",
+      "daetongnyeong": "한덕수"
+    },
+    {
+      "ireum": "최정선",
+      "hwaldong_gigan": "대통령 권한대행 배우자 (2024년 12월 27일~2025년 3월 24일)",
+      "daetongnyeong": "최상목"
+    },
+    {
+      "ireum": "최아영 (1948~)",
+      "hwaldong_gigan": "대통령 권한대행 배우자 (2025년 3월 24일~2025년 5월 1일)",
+      "daetongnyeong": "한덕수"
+    },
+    {
+      "ireum": "박은진",
+      "hwaldong_gigan": "대통령 권한대행 배우자 (2025년 5월 2일~ 2025년 6월 4일)",
+      "daetongnyeong": "이주호"
+    },
+    {
+      "ireum": "김혜경 (1966~)",
+      "hwaldong_gigan": "제21대 대통령 배우자 (2025년 6월 4일~ 현재)",
+      "daetongnyeong": "이재명"
+    }
+  ],
+  "meta": {
+    "title": "대한민국의 대통령 배우자(영부인) 목록 - Free Download",
+    "description": "대한민국의 역대 대통령 및 대통령 권한대행 배우자와 활동 기간, 배우자인 대통령. Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "대한민국의 대통령 배우자(영부인) 목록 | ListBase",
+    "seo_description": "Download 대한민국의 대통령 배우자(영부인) 목록 — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/대한민국의_영부인_목록"
+    ]
+  }
+}
