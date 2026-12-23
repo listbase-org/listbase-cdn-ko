@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-22T02:23:26.911Z",
-  "total_datasets": 659,
-  "total_records": 467244,
+  "generated": "2026-12-23T02:29:29.923Z",
+  "total_datasets": 660,
+  "total_records": 467261,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 16
+      "dataset_count": 17
     },
     {
       "id": "language",
@@ -8812,6 +8812,33 @@
         "xlsx": {
           "name": "ko-goryeo-gugwang_KO.xlsx",
           "size": 9991
+        }
+      }
+    },
+    {
+      "id": "ko-gyeeomnyeong",
+      "name": "대한민국의 계엄령 목록",
+      "category": "history",
+      "record_count": 17,
+      "columns": [
+        "jongnyu",
+        "seonpoil",
+        "haejeil",
+        "seonpo_jiyeok",
+        "myeongbun",
+        "myeongching"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/대한민국의_계엄령_목록",
+      "updated": "2026-12",
+      "size": 6323,
+      "files": {
+        "csv": {
+          "name": "ko-gyeeomnyeong_KO.csv",
+          "size": 2372
+        },
+        "xlsx": {
+          "name": "ko-gyeeomnyeong_KO.xlsx",
+          "size": 7912
         }
       }
     },

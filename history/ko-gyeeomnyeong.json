@@ -1,0 +1,192 @@
+{
+  "id": "ko-gyeeomnyeong",
+  "name": "대한민국의 계엄령 목록",
+  "title": "대한민국의 계엄령 목록",
+  "description": "1948년 이후 대한민국에서 선포된 계엄령의 종류, 선포일, 해제일, 선포 지역, 명분과 명칭.",
+  "category": "history",
+  "source": "https://ko.wikipedia.org/wiki/대한민국의_계엄령_목록",
+  "source_url": "https://ko.wikipedia.org/wiki/대한민국의_계엄령_목록",
+  "updated": "2026-12",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "jongnyu",
+      "label": "Jongnyu",
+      "type": "string"
+    },
+    {
+      "key": "seonpoil",
+      "label": "Seonpoil",
+      "type": "string"
+    },
+    {
+      "key": "haejeil",
+      "label": "Haejeil",
+      "type": "string"
+    },
+    {
+      "key": "seonpo_jiyeok",
+      "label": "Seonpo Jiyeok",
+      "type": "string"
+    },
+    {
+      "key": "myeongbun",
+      "label": "Myeongbun",
+      "type": "string"
+    },
+    {
+      "key": "myeongching",
+      "label": "Myeongching",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "jongnyu": "합위지경",
+      "seonpoil": "1948년 10월 21일",
+      "haejeil": "1949년 2월 5일",
+      "seonpo_jiyeok": "여수, 순천",
+      "myeongbun": "여수·순천 사건",
+      "myeongching": ""
+    },
+    {
+      "jongnyu": "합위지경",
+      "seonpoil": "1948년 11월 17일",
+      "haejeil": "1948년 12월 31일",
+      "seonpo_jiyeok": "제주",
+      "myeongbun": "제주 4·3 사건",
+      "myeongching": ""
+    },
+    {
+      "jongnyu": "비상계엄",
+      "seonpoil": "1950년 7월 8일",
+      "haejeil": "1950년 12월 6일",
+      "seonpo_jiyeok": "전라남도, 전라북도를 제외한 전국→전국→제주를 제외하고 38도선 이북 지역을 포함하는 전국",
+      "myeongbun": "6.25 전쟁",
+      "myeongching": ""
+    },
+    {
+      "jongnyu": "경비계엄",
+      "seonpoil": "1950년 11월 10일",
+      "haejeil": "1950년 12월 6일",
+      "seonpo_jiyeok": "38도선 이북 지역",
+      "myeongbun": "6.25 전쟁",
+      "myeongching": ""
+    },
+    {
+      "jongnyu": "비상계엄",
+      "seonpoil": "1950년 12월 7일",
+      "haejeil": "1951년 4월 7일",
+      "seonpo_jiyeok": "25개 지구를 제외한 전국",
+      "myeongbun": "6.25 전쟁",
+      "myeongching": ""
+    },
+    {
+      "jongnyu": "경비계엄",
+      "seonpoil": "1951년 3월 23일",
+      "haejeil": "1952년 4월 7일",
+      "seonpo_jiyeok": "전국→제주를 제외한 전국→38개 지구를 제외한 전국→6개 지구→서울, 경기, 강원→15개 지구→15개 지구→24개 지구→24개 지구→15개 지구→20개 지구→4개 지구→27개 지구→28개 지구→4개 지구→28개 지구",
+      "myeongbun": "6.25 전쟁",
+      "myeongching": ""
+    },
+    {
+      "jongnyu": "비상계엄",
+      "seonpoil": "1951년 12월 1일",
+      "haejeil": "1952년 4월 7일",
+      "seonpo_jiyeok": "62개 지구→65개 지구→29개 지구→39개 지구→36개 지구→1개 지구",
+      "myeongbun": "6.25 전쟁",
+      "myeongching": ""
+    },
+    {
+      "jongnyu": "비상계엄",
+      "seonpoil": "1952년 5월 25일",
+      "haejeil": "1952년 7월 28일",
+      "seonpo_jiyeok": "부산, 경상남도, 전라남도 일부, 전라북도 일부",
+      "myeongbun": "남도부 부대 등의 공비소탕",
+      "myeongching": "부산 정치 파동"
+    },
+    {
+      "jongnyu": "경비계엄",
+      "seonpoil": "1960년 4월 19일",
+      "haejeil": "1960년 4월 19일",
+      "seonpo_jiyeok": "서울, 부산, 대구, 광주, 대전",
+      "myeongbun": "4·19 혁명",
+      "myeongching": ""
+    },
+    {
+      "jongnyu": "비상계엄",
+      "seonpoil": "1960년 4월 19일",
+      "haejeil": "1960년 6월 7일",
+      "seonpo_jiyeok": "서울, 부산, 대구, 광주, 대전→서울→서울, 부산, 대구, 광주, 대전→서울, 부산, 대구, 광주, 대전, 마산",
+      "myeongbun": "4·19 혁명",
+      "myeongching": ""
+    },
+    {
+      "jongnyu": "비상계엄",
+      "seonpoil": "1961년 5월 16일",
+      "haejeil": "1962년 5월 27일",
+      "seonpo_jiyeok": "전국",
+      "myeongbun": "",
+      "myeongching": "5·16 군사 정변"
+    },
+    {
+      "jongnyu": "경비계엄",
+      "seonpoil": "1961년 5월 27일",
+      "haejeil": "1962년 12월 5일",
+      "seonpo_jiyeok": "전국",
+      "myeongbun": "",
+      "myeongching": "5·16 군사 정변"
+    },
+    {
+      "jongnyu": "비상계엄",
+      "seonpoil": "1964년 6월 3일",
+      "haejeil": "1964년 7월 29일",
+      "seonpo_jiyeok": "서울",
+      "myeongbun": "6·3 항쟁",
+      "myeongching": ""
+    },
+    {
+      "jongnyu": "비상계엄",
+      "seonpoil": "1972년 10월 17일",
+      "haejeil": "1972년 12월 13일",
+      "seonpo_jiyeok": "전국",
+      "myeongbun": "10월 유신",
+      "myeongching": ""
+    },
+    {
+      "jongnyu": "비상계엄",
+      "seonpoil": "1979년 10월 18일",
+      "haejeil": "1979년 10월 27일",
+      "seonpo_jiyeok": "부산",
+      "myeongbun": "부마민주항쟁",
+      "myeongching": ""
+    },
+    {
+      "jongnyu": "비상계엄",
+      "seonpoil": "1979년 10월 27일",
+      "haejeil": "1981년 1월 24일",
+      "seonpo_jiyeok": "제주를 제외한 전국→전국",
+      "myeongbun": "10·26 사건",
+      "myeongching": "5·17 쿠데타"
+    },
+    {
+      "jongnyu": "비상계엄",
+      "seonpoil": "2024년 12월 3일",
+      "haejeil": "2024년 12월 4일",
+      "seonpo_jiyeok": "전국",
+      "myeongbun": "알 수 없음",
+      "myeongching": "12·3 내란"
+    }
+  ],
+  "meta": {
+    "title": "대한민국의 계엄령 목록 - Free Download",
+    "description": "1948년 이후 대한민국에서 선포된 계엄령의 종류, 선포일, 해제일, 선포 지역, 명분과 명칭. Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "대한민국의 계엄령 목록 | ListBase",
+    "seo_description": "Download 대한민국의 계엄령 목록 — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/대한민국의_계엄령_목록"
+    ]
+  }
+}
