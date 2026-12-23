@@ -1,0 +1,81 @@
+{
+  "id": "ko-sinyongkadeusa",
+  "name": "대한민국의 신용카드사 목록",
+  "title": "대한민국의 신용카드사 목록",
+  "description": "대한민국의 신용카드 발급사와 취급 브랜드, 비고.",
+  "category": "finance",
+  "source": "https://ko.wikipedia.org/wiki/대한민국의_신용카드사_목록",
+  "source_url": "https://ko.wikipedia.org/wiki/대한민국의_신용카드사_목록",
+  "updated": "2026-12",
+  "record_count": 8,
+  "columns": [
+    {
+      "key": "balgeupsa",
+      "label": "Balgeupsa",
+      "type": "string"
+    },
+    {
+      "key": "beuraendeu",
+      "label": "Beuraendeu",
+      "type": "string"
+    },
+    {
+      "key": "bigo",
+      "label": "Bigo",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "balgeupsa": "KB국민카드 (381)",
+      "beuraendeu": "VISA, 마스터카드, JCB, 아멕스, Unionpay",
+      "bigo": "카카오뱅크 체크카드의 경우 KB국민카드의 전산 시스템을 이용한다."
+    },
+    {
+      "balgeupsa": "신한카드 (366)",
+      "beuraendeu": "VISA, 마스터카드, JCB, 아멕스, Unionpay",
+      "bigo": "기존 LG카드의 전산 시스템을 그대로 활용하고 있다."
+    },
+    {
+      "balgeupsa": "하나카드 (044)",
+      "beuraendeu": "VISA, 마스터카드, JCB, 아멕스, Unionpay",
+      "bigo": "기존 외환카드의 전산 시스템을 그대로 활용하고 있다. 토스뱅크 체크카드의 경우 하나카드의 전산 시스템을 이용한다."
+    },
+    {
+      "balgeupsa": "롯데카드 (368)",
+      "beuraendeu": "VISA, 마스터카드, JCB, 아멕스, Unionpay",
+      "bigo": ""
+    },
+    {
+      "balgeupsa": "BC카드 (361)",
+      "beuraendeu": "VISA, 마스터카드, JCB, 아멕스, Unionpay, 다이너스 클럽",
+      "bigo": "한국씨티은행 및 우리카드, NH농협카드의 경우, BC카드의 전산 시스템을 공유하고 있다."
+    },
+    {
+      "balgeupsa": "NH농협카드 (371)",
+      "beuraendeu": "VISA, 마스터카드, JCB, Unionpay",
+      "bigo": "자사 브랜드인 '채움'의 경우, KB국민카드의 전산 시스템을 공유하고 있다."
+    },
+    {
+      "balgeupsa": "삼성카드 (365)",
+      "beuraendeu": "VISA, 마스터카드, 아멕스, Unionpay",
+      "bigo": ""
+    },
+    {
+      "balgeupsa": "현대카드 (367)",
+      "beuraendeu": "VISA, 마스터카드, 아멕스, Unionpay",
+      "bigo": "체크카드의 경우 전상품 연회비가 부과된다."
+    }
+  ],
+  "meta": {
+    "title": "대한민국의 신용카드사 목록 - Free Download",
+    "description": "대한민국의 신용카드 발급사와 취급 브랜드, 비고. Contains 8 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "대한민국의 신용카드사 목록 | ListBase",
+    "seo_description": "Download 대한민국의 신용카드사 목록 — 8 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 8 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/대한민국의_신용카드사_목록"
+    ]
+  }
+}

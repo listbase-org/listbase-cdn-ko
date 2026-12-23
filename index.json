@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-23T02:29:39.996Z",
-  "total_datasets": 661,
-  "total_records": 467282,
+  "generated": "2026-12-23T02:29:49.265Z",
+  "total_datasets": 662,
+  "total_records": 467290,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 17
+      "dataset_count": 18
     },
     {
       "id": "food",
@@ -4417,6 +4417,30 @@
         "xlsx": {
           "name": "ko-seoul-eunhaeng_KO.xlsx",
           "size": 16680
+        }
+      }
+    },
+    {
+      "id": "ko-sinyongkadeusa",
+      "name": "대한민국의 신용카드사 목록",
+      "category": "finance",
+      "record_count": 8,
+      "columns": [
+        "balgeupsa",
+        "beuraendeu",
+        "bigo"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/대한민국의_신용카드사_목록",
+      "updated": "2026-12",
+      "size": 3153,
+      "files": {
+        "csv": {
+          "name": "ko-sinyongkadeusa_KO.csv",
+          "size": 1216
+        },
+        "xlsx": {
+          "name": "ko-sinyongkadeusa_KO.xlsx",
+          "size": 7241
         }
       }
     },
