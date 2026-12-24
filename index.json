@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-23T02:29:49.265Z",
-  "total_datasets": 662,
-  "total_records": 467290,
+  "generated": "2026-12-24T02:42:28.383Z",
+  "total_datasets": 663,
+  "total_records": 467313,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 16
+      "dataset_count": 17
     },
     {
       "id": "sports",
@@ -14341,6 +14341,31 @@
         "xlsx": {
           "name": "ko-ingu-donghyang_KO.xlsx",
           "size": 10856
+        }
+      }
+    },
+    {
+      "id": "ko-jiyeokbyeol-chukje",
+      "name": "대한민국의 지역별 축제 목록",
+      "category": "society",
+      "record_count": 23,
+      "columns": [
+        "name",
+        "region",
+        "place",
+        "date"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/대한민국의_축제_목록",
+      "updated": "2026-12",
+      "size": 6876,
+      "files": {
+        "csv": {
+          "name": "ko-jiyeokbyeol-chukje_KO.csv",
+          "size": 3447
+        },
+        "xlsx": {
+          "name": "ko-jiyeokbyeol-chukje_KO.xlsx",
+          "size": 8788
         }
       }
     },
