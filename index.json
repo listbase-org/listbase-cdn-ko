@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-24T02:42:37.538Z",
-  "total_datasets": 664,
-  "total_records": 467334,
+  "generated": "2026-12-24T02:42:45.902Z",
+  "total_datasets": 665,
+  "total_records": 467419,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 16
+      "dataset_count": 17
     },
     {
       "id": "music",
@@ -9656,6 +9656,34 @@
         "xlsx": {
           "name": "ko-godeung-beobwon_KO.xlsx",
           "size": 6877
+        }
+      }
+    },
+    {
+      "id": "ko-gukga-boanbeop-sageon",
+      "name": "국가보안법 사건 목록",
+      "category": "law",
+      "record_count": 85,
+      "columns": [
+        "year",
+        "case",
+        "summary",
+        "verdict",
+        "later_developments",
+        "acquittal_status",
+        "government"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/국가보안법_사건_목록",
+      "updated": "2026-12",
+      "size": 77777,
+      "files": {
+        "csv": {
+          "name": "ko-gukga-boanbeop-sageon_KO.csv",
+          "size": 62749
+        },
+        "xlsx": {
+          "name": "ko-gukga-boanbeop-sageon_KO.xlsx",
+          "size": 26388
         }
       }
     },
