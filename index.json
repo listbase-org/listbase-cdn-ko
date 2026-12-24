@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-24T02:42:28.383Z",
-  "total_datasets": 663,
-  "total_records": 467313,
+  "generated": "2026-12-24T02:42:37.538Z",
+  "total_datasets": 664,
+  "total_records": 467334,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 16
+      "dataset_count": 17
     },
     {
       "id": "law",
@@ -9333,6 +9333,30 @@
         "xlsx": {
           "name": "ko-inteonet-sinjoeo_KO.xlsx",
           "size": 20995
+        }
+      }
+    },
+    {
+      "id": "ko-jejueo-eohwi",
+      "name": "제주어 어휘와 표준어 대응",
+      "category": "language",
+      "record_count": 21,
+      "columns": [
+        "jeju_word",
+        "ipa",
+        "standard_korean"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/제주어",
+      "updated": "2026-12",
+      "size": 3626,
+      "files": {
+        "csv": {
+          "name": "ko-jejueo-eohwi_KO.csv",
+          "size": 717
+        },
+        "xlsx": {
+          "name": "ko-jejueo-eohwi_KO.xlsx",
+          "size": 7561
         }
       }
     },

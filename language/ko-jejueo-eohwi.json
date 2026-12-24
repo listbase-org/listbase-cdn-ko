@@ -1,0 +1,146 @@
+{
+  "id": "ko-jejueo-eohwi",
+  "name": "제주어 어휘와 표준어 대응",
+  "title": "제주어 어휘와 표준어 대응",
+  "description": "제주어의 대표 어휘를 국제음성기호(IPA) 표기와 표준어 뜻과 함께 정리한 목록입니다.",
+  "category": "language",
+  "source": "https://ko.wikipedia.org/wiki/제주어",
+  "source_url": "https://ko.wikipedia.org/wiki/제주어",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "jeju_word",
+      "label": "Jeju Word",
+      "type": "string"
+    },
+    {
+      "key": "ipa",
+      "label": "Ipa",
+      "type": "string"
+    },
+    {
+      "key": "standard_korean",
+      "label": "Standard Korean",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "jeju_word": "ᄒᆞᆫ저옵서예",
+      "ipa": "hɒnʥʌop̚sʌje",
+      "standard_korean": "어서오세요・환영합니다"
+    },
+    {
+      "jeju_word": "하르방",
+      "ipa": "harɯbaŋ",
+      "standard_korean": "할아버지"
+    },
+    {
+      "jeju_word": "할망",
+      "ipa": "halmaŋ",
+      "standard_korean": "할머니"
+    },
+    {
+      "jeju_word": "지지빠이",
+      "ipa": "ʨiʥip'ai",
+      "standard_korean": "여자, 계집"
+    },
+    {
+      "jeju_word": "가물어",
+      "ipa": "kamuɾʌ",
+      "standard_korean": "설마"
+    },
+    {
+      "jeju_word": "야개기",
+      "ipa": "jaɡɛɡi",
+      "standard_korean": "목"
+    },
+    {
+      "jeju_word": "태역",
+      "ipa": "tʰɛjʌk̚",
+      "standard_korean": "잔디"
+    },
+    {
+      "jeju_word": "지실",
+      "ipa": "ʨɯsɯl",
+      "standard_korean": "감자"
+    },
+    {
+      "jeju_word": "비바리",
+      "ipa": "pibaɾi",
+      "standard_korean": "처녀"
+    },
+    {
+      "jeju_word": "낭",
+      "ipa": "naŋ",
+      "standard_korean": "나무"
+    },
+    {
+      "jeju_word": "송키",
+      "ipa": "soŋkʰi",
+      "standard_korean": "채소"
+    },
+    {
+      "jeju_word": "강생이",
+      "ipa": "kaŋsɛŋi",
+      "standard_korean": "강아지"
+    },
+    {
+      "jeju_word": "궤",
+      "ipa": "kwe",
+      "standard_korean": "고양이"
+    },
+    {
+      "jeju_word": "도치",
+      "ipa": "toʨʰi",
+      "standard_korean": "도끼"
+    },
+    {
+      "jeju_word": "깅이",
+      "ipa": "kiŋi",
+      "standard_korean": "게"
+    },
+    {
+      "jeju_word": "도새기",
+      "ipa": "tosɛɡi",
+      "standard_korean": "돼지"
+    },
+    {
+      "jeju_word": "감자",
+      "ipa": "kamʣʌ",
+      "standard_korean": "고구마"
+    },
+    {
+      "jeju_word": "통시",
+      "ipa": "toŋɕi",
+      "standard_korean": "화장실"
+    },
+    {
+      "jeju_word": "오름",
+      "ipa": "orɯm",
+      "standard_korean": "산"
+    },
+    {
+      "jeju_word": "쥉이",
+      "ipa": "ʨweŋi",
+      "standard_korean": "쥐"
+    },
+    {
+      "jeju_word": "가사",
+      "ipa": "kasa",
+      "standard_korean": "우산"
+    }
+  ],
+  "meta": {
+    "title": "제주어 어휘와 표준어 대응 - Free Download",
+    "description": "제주어의 대표 어휘를 국제음성기호(IPA) 표기와 표준어 뜻과 함께 정리한 목록입니다. Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "제주어 어휘와 표준어 대응 | ListBase",
+    "seo_description": "Download 제주어 어휘와 표준어 대응 — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/제주어"
+    ]
+  }
+}
