@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-25T02:24:45.386Z",
-  "total_datasets": 666,
-  "total_records": 467645,
+  "generated": "2026-12-25T02:24:53.472Z",
+  "total_datasets": 667,
+  "total_records": 467656,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 16
+      "dataset_count": 17
     },
     {
       "id": "geography",
@@ -4555,6 +4555,29 @@
         "xlsx": {
           "name": "ko-hanguk-eumryo_KO.xlsx",
           "size": 7677
+        }
+      }
+    },
+    {
+      "id": "ko-hanguk-gilgeori-eumsik",
+      "name": "한국의 길거리 음식",
+      "category": "food",
+      "record_count": 11,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EC%9D%98_%EA%B8%B8%EA%B1%B0%EB%A6%AC_%EC%9D%8C%EC%8B%9D",
+      "updated": "2026-12",
+      "size": 5347,
+      "files": {
+        "csv": {
+          "name": "ko-hanguk-gilgeori-eumsik_KO.csv",
+          "size": 3413
+        },
+        "xlsx": {
+          "name": "ko-hanguk-gilgeori-eumsik_KO.xlsx",
+          "size": 8490
         }
       }
     },
