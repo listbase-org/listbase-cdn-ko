@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-25T02:24:53.472Z",
-  "total_datasets": 667,
-  "total_records": 467656,
+  "generated": "2026-12-25T02:25:01.800Z",
+  "total_datasets": 668,
+  "total_records": 467952,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 16
+      "dataset_count": 17
     },
     {
       "id": "politics",
@@ -10391,6 +10391,32 @@
         "xlsx": {
           "name": "ko-seoul-gayo-daesang_KO.xlsx",
           "size": 7813
+        }
+      }
+    },
+    {
+      "id": "ko-yujaeha-eumak-gyeongyeon-susangja",
+      "name": "유재하 음악경연대회 역대 수상자",
+      "category": "music",
+      "record_count": 296,
+      "columns": [
+        "edition",
+        "year",
+        "award",
+        "song",
+        "winner"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/%EC%9C%A0%EC%9E%AC%ED%95%98_%EC%9D%8C%EC%95%85%EA%B2%BD%EC%97%B0%EB%8C%80%ED%9A%8C",
+      "updated": "2026-12",
+      "size": 47470,
+      "files": {
+        "csv": {
+          "name": "ko-yujaeha-eumak-gyeongyeon-susangja_KO.csv",
+          "size": 18094
+        },
+        "xlsx": {
+          "name": "ko-yujaeha-eumak-gyeongyeon-susangja_KO.xlsx",
+          "size": 18313
         }
       }
     },

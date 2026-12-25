@@ -1,0 +1,2123 @@
+{
+  "id": "ko-yujaeha-eumak-gyeongyeon-susangja",
+  "name": "유재하 음악경연대회 역대 수상자",
+  "title": "유재하 음악경연대회 역대 수상자",
+  "description": "유재하 음악경연대회의 회차별 수상자 목록으로, 회차, 연도, 수상명, 곡명, 수상자를 담고 있다.",
+  "category": "music",
+  "source": "https://ko.wikipedia.org/wiki/%EC%9C%A0%EC%9E%AC%ED%95%98_%EC%9D%8C%EC%95%85%EA%B2%BD%EC%97%B0%EB%8C%80%ED%9A%8C",
+  "source_url": "https://ko.wikipedia.org/wiki/%EC%9C%A0%EC%9E%AC%ED%95%98_%EC%9D%8C%EC%95%85%EA%B2%BD%EC%97%B0%EB%8C%80%ED%9A%8C",
+  "updated": "2026-12",
+  "record_count": 296,
+  "columns": [
+    {
+      "key": "edition",
+      "label": "Edition",
+      "type": "string"
+    },
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "award",
+      "label": "Award",
+      "type": "string"
+    },
+    {
+      "key": "song",
+      "label": "Song",
+      "type": "string"
+    },
+    {
+      "key": "winner",
+      "label": "Winner",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "edition": "제1회",
+      "year": "1989",
+      "award": "금상",
+      "song": "무지개",
+      "winner": "조규찬"
+    },
+    {
+      "edition": "제1회",
+      "year": "1989",
+      "award": "은상",
+      "song": "나의 하늘",
+      "winner": "정혜선"
+    },
+    {
+      "edition": "제1회",
+      "year": "1989",
+      "award": "동상",
+      "song": "낙엽이 있는 골목(연주곡)",
+      "winner": "유원준"
+    },
+    {
+      "edition": "제1회",
+      "year": "1989",
+      "award": "장려상",
+      "song": "그대를 위한 비밀",
+      "winner": "손진숙"
+    },
+    {
+      "edition": "제1회",
+      "year": "1989",
+      "award": "장려상",
+      "song": "오늘이 지나가면",
+      "winner": "김승민"
+    },
+    {
+      "edition": "제1회",
+      "year": "1989",
+      "award": "장려상",
+      "song": "밤하늘의 별처럼",
+      "winner": "김진형"
+    },
+    {
+      "edition": "제1회",
+      "year": "1989",
+      "award": "장려상",
+      "song": "멀리 있는 그대에게",
+      "winner": "배명식"
+    },
+    {
+      "edition": "제1회",
+      "year": "1989",
+      "award": "장려상",
+      "song": "비",
+      "winner": "심경훈"
+    },
+    {
+      "edition": "제1회",
+      "year": "1989",
+      "award": "장려상",
+      "song": "비 이야기",
+      "winner": "안승욱"
+    },
+    {
+      "edition": "제1회",
+      "year": "1989",
+      "award": "장려상",
+      "song": "허무",
+      "winner": "이승준"
+    },
+    {
+      "edition": "제2회",
+      "year": "1990",
+      "award": "대상",
+      "song": "거리풍경",
+      "winner": "고찬용"
+    },
+    {
+      "edition": "제2회",
+      "year": "1990",
+      "award": "금상",
+      "song": "새로운 세상이",
+      "winner": "박인영"
+    },
+    {
+      "edition": "제2회",
+      "year": "1990",
+      "award": "은상",
+      "song": "가을의 기도",
+      "winner": "이필수"
+    },
+    {
+      "edition": "제2회",
+      "year": "1990",
+      "award": "은상",
+      "song": "그대는 바람처럼",
+      "winner": "박은혜"
+    },
+    {
+      "edition": "제2회",
+      "year": "1990",
+      "award": "동상",
+      "song": "하늘을 보면",
+      "winner": "이유화"
+    },
+    {
+      "edition": "제2회",
+      "year": "1990",
+      "award": "동상",
+      "song": "고백",
+      "winner": "김수용"
+    },
+    {
+      "edition": "제2회",
+      "year": "1990",
+      "award": "동상",
+      "song": "소녀 이야기",
+      "winner": "박영렬"
+    },
+    {
+      "edition": "제2회",
+      "year": "1990",
+      "award": "장려상",
+      "song": "아이들의 마음, 천사의 마음",
+      "winner": "유태임"
+    },
+    {
+      "edition": "제2회",
+      "year": "1990",
+      "award": "장려상",
+      "song": "너의 모습",
+      "winner": "안태영"
+    },
+    {
+      "edition": "제2회",
+      "year": "1990",
+      "award": "장려상",
+      "song": "행복한 오후",
+      "winner": "김지나"
+    },
+    {
+      "edition": "제3회",
+      "year": "1991",
+      "award": "대상",
+      "song": "가을이 있는 그림",
+      "winner": "안성수"
+    },
+    {
+      "edition": "제3회",
+      "year": "1991",
+      "award": "금상",
+      "song": "하룻만의 여행",
+      "winner": "강석범"
+    },
+    {
+      "edition": "제3회",
+      "year": "1991",
+      "award": "은상",
+      "song": "작은 꿈",
+      "winner": "강현민"
+    },
+    {
+      "edition": "제3회",
+      "year": "1991",
+      "award": "은상",
+      "song": "오직 그대 뿐",
+      "winner": "김윤식"
+    },
+    {
+      "edition": "제3회",
+      "year": "1991",
+      "award": "동상",
+      "song": "아름다운 세상",
+      "winner": "한윤호"
+    },
+    {
+      "edition": "제3회",
+      "year": "1991",
+      "award": "동상",
+      "song": "바람 부는날(연주곡)",
+      "winner": "곽호일"
+    },
+    {
+      "edition": "제3회",
+      "year": "1991",
+      "award": "동상",
+      "song": "친구들(연주곡)",
+      "winner": "김동현"
+    },
+    {
+      "edition": "제3회",
+      "year": "1991",
+      "award": "동상",
+      "song": "어느날의 느낌",
+      "winner": "정장철"
+    },
+    {
+      "edition": "제4회",
+      "year": "1992",
+      "award": "대상",
+      "song": "달빛의 노래",
+      "winner": "유희열"
+    },
+    {
+      "edition": "제4회",
+      "year": "1992",
+      "award": "금상",
+      "song": "새벽 나의 창문가엔",
+      "winner": "정승현"
+    },
+    {
+      "edition": "제4회",
+      "year": "1992",
+      "award": "은상",
+      "song": "키작은 나무",
+      "winner": "심현보"
+    },
+    {
+      "edition": "제4회",
+      "year": "1992",
+      "award": "은상",
+      "song": "오가을여행",
+      "winner": "이베안"
+    },
+    {
+      "edition": "제4회",
+      "year": "1992",
+      "award": "동상",
+      "song": "눈이 올땐 그대여",
+      "winner": "차경찬"
+    },
+    {
+      "edition": "제4회",
+      "year": "1992",
+      "award": "동상",
+      "song": "서로를 알기 전부터",
+      "winner": "박성민"
+    },
+    {
+      "edition": "제4회",
+      "year": "1992",
+      "award": "동상",
+      "song": "가을 이야기",
+      "winner": "박영민"
+    },
+    {
+      "edition": "제4회",
+      "year": "1992",
+      "award": "동상",
+      "song": "비가 멈춘 후에",
+      "winner": "이상재"
+    },
+    {
+      "edition": "제5회",
+      "year": "1993",
+      "award": "대상",
+      "song": "계절 그 쓸쓸함",
+      "winner": "허성안, 지영수"
+    },
+    {
+      "edition": "제5회",
+      "year": "1993",
+      "award": "금상",
+      "song": "사진 태우기",
+      "winner": "김석준"
+    },
+    {
+      "edition": "제5회",
+      "year": "1993",
+      "award": "은상",
+      "song": "우산과 아이",
+      "winner": "이승환, 이건호"
+    },
+    {
+      "edition": "제5회",
+      "year": "1993",
+      "award": "은상",
+      "song": "그루터기",
+      "winner": "정수월"
+    },
+    {
+      "edition": "제5회",
+      "year": "1993",
+      "award": "동상",
+      "song": "당신 눈 빛의 의미",
+      "winner": "이규호"
+    },
+    {
+      "edition": "제5회",
+      "year": "1993",
+      "award": "동상",
+      "song": "꿈꾸는 새",
+      "winner": "임두혁"
+    },
+    {
+      "edition": "제5회",
+      "year": "1993",
+      "award": "동상",
+      "song": "겨울이 오면(연주곡)",
+      "winner": "이한철 , 윤영배"
+    },
+    {
+      "edition": "제5회",
+      "year": "1993",
+      "award": "동상",
+      "song": "거울의 노래",
+      "winner": "조윤석"
+    },
+    {
+      "edition": "제6회",
+      "year": "1994",
+      "award": "대상",
+      "song": "운동장",
+      "winner": "곽상엽"
+    },
+    {
+      "edition": "제6회",
+      "year": "1994",
+      "award": "금상",
+      "song": "내맘엔",
+      "winner": "이주영"
+    },
+    {
+      "edition": "제6회",
+      "year": "1994",
+      "award": "은상",
+      "song": "대전으로 가는 고속버스 안에서",
+      "winner": "황종률 (블루앤블루)"
+    },
+    {
+      "edition": "제6회",
+      "year": "1994",
+      "award": "은상",
+      "song": "비 오는 날",
+      "winner": "길은경"
+    },
+    {
+      "edition": "제6회",
+      "year": "1994",
+      "award": "동상",
+      "song": "연가",
+      "winner": "방시혁"
+    },
+    {
+      "edition": "제6회",
+      "year": "1994",
+      "award": "동상",
+      "song": "바보같은 내 모습",
+      "winner": "이유희"
+    },
+    {
+      "edition": "제6회",
+      "year": "1994",
+      "award": "동상",
+      "song": "무소의 뿔",
+      "winner": "김재선"
+    },
+    {
+      "edition": "제6회",
+      "year": "1994",
+      "award": "동상",
+      "song": "가을에는",
+      "winner": "오소영"
+    },
+    {
+      "edition": "제7회",
+      "year": "1995",
+      "award": "대상",
+      "song": "나의 고백",
+      "winner": "나원주"
+    },
+    {
+      "edition": "제7회",
+      "year": "1995",
+      "award": "금상",
+      "song": "다가오는 이별",
+      "winner": "김학철"
+    },
+    {
+      "edition": "제7회",
+      "year": "1995",
+      "award": "은상",
+      "song": "독백",
+      "winner": "이재진"
+    },
+    {
+      "edition": "제7회",
+      "year": "1995",
+      "award": "은상",
+      "song": "광화문에서",
+      "winner": "강민국"
+    },
+    {
+      "edition": "제7회",
+      "year": "1995",
+      "award": "동상",
+      "song": "어둠 속에서",
+      "winner": "황준익"
+    },
+    {
+      "edition": "제7회",
+      "year": "1995",
+      "award": "동상",
+      "song": "첫눈 오던 기억",
+      "winner": "이종일"
+    },
+    {
+      "edition": "제7회",
+      "year": "1995",
+      "award": "동상",
+      "song": "가을, 꿈, 그리고",
+      "winner": "김혁"
+    },
+    {
+      "edition": "제7회",
+      "year": "1995",
+      "award": "동상",
+      "song": "기억을 보내며",
+      "winner": "김혁기"
+    },
+    {
+      "edition": "제8회",
+      "year": "1996",
+      "award": "대상",
+      "song": "네가 날 볼 수 있게",
+      "winner": "정지찬"
+    },
+    {
+      "edition": "제8회",
+      "year": "1996",
+      "award": "금상",
+      "song": "그림 지우개",
+      "winner": "김경식"
+    },
+    {
+      "edition": "제8회",
+      "year": "1996",
+      "award": "은상",
+      "song": "내게 다시",
+      "winner": "신경호"
+    },
+    {
+      "edition": "제8회",
+      "year": "1996",
+      "award": "은상",
+      "song": "작은 별",
+      "winner": "신현주"
+    },
+    {
+      "edition": "제8회",
+      "year": "1996",
+      "award": "동상",
+      "song": "늦은 아침",
+      "winner": "이원일"
+    },
+    {
+      "edition": "제8회",
+      "year": "1996",
+      "award": "동상",
+      "song": "꿈처럼",
+      "winner": "김수지"
+    },
+    {
+      "edition": "제8회",
+      "year": "1996",
+      "award": "동상",
+      "song": "초록색 정원",
+      "winner": "임용순"
+    },
+    {
+      "edition": "제8회",
+      "year": "1996",
+      "award": "동상",
+      "song": "잊기 위하여",
+      "winner": "지은영"
+    },
+    {
+      "edition": "제9회",
+      "year": "1997",
+      "award": "대상",
+      "song": "아이처럼",
+      "winner": "김혜능"
+    },
+    {
+      "edition": "제9회",
+      "year": "1997",
+      "award": "금상",
+      "song": "1996. 2. 29 일기 중에서",
+      "winner": "김세진"
+    },
+    {
+      "edition": "제9회",
+      "year": "1997",
+      "award": "은상",
+      "song": "그리움색으로 뿌옇게..",
+      "winner": "조성빈"
+    },
+    {
+      "edition": "제9회",
+      "year": "1997",
+      "award": "은상",
+      "song": "감사해",
+      "winner": "전영호"
+    },
+    {
+      "edition": "제9회",
+      "year": "1997",
+      "award": "동상",
+      "song": "혼자 영화를 보던 날",
+      "winner": "김성하"
+    },
+    {
+      "edition": "제9회",
+      "year": "1997",
+      "award": "동상",
+      "song": "먼곳에 띄우는 노래",
+      "winner": "신병준"
+    },
+    {
+      "edition": "제9회",
+      "year": "1997",
+      "award": "동상",
+      "song": "푸른 새",
+      "winner": "이상협"
+    },
+    {
+      "edition": "제9회",
+      "year": "1997",
+      "award": "동상",
+      "song": "풍경(연주곡)",
+      "winner": "김세운"
+    },
+    {
+      "edition": "제9회",
+      "year": "1997",
+      "award": "장려상",
+      "song": "우리동네,아침",
+      "winner": "이승한"
+    },
+    {
+      "edition": "제9회",
+      "year": "1997",
+      "award": "장려상",
+      "song": "먼곳에서",
+      "winner": "강민형"
+    },
+    {
+      "edition": "제10회",
+      "year": "1998",
+      "award": "대상",
+      "song": "겨울을 기다리며",
+      "winner": "노경보 (옥수사진관)"
+    },
+    {
+      "edition": "제10회",
+      "year": "1998",
+      "award": "금상",
+      "song": "아버지에게",
+      "winner": "권태용"
+    },
+    {
+      "edition": "제10회",
+      "year": "1998",
+      "award": "은상",
+      "song": "텅빈 냉장고와 구멍난 양말",
+      "winner": "류휘만"
+    },
+    {
+      "edition": "제10회",
+      "year": "1998",
+      "award": "은상",
+      "song": "길 위에서",
+      "winner": "이율구"
+    },
+    {
+      "edition": "제10회",
+      "year": "1998",
+      "award": "동상",
+      "song": "어른이 된 아이",
+      "winner": "김기현"
+    },
+    {
+      "edition": "제10회",
+      "year": "1998",
+      "award": "동상",
+      "song": "무진기행",
+      "winner": "류승원"
+    },
+    {
+      "edition": "제10회",
+      "year": "1998",
+      "award": "동상",
+      "song": "아직 사랑이 남았어도...",
+      "winner": "이수진"
+    },
+    {
+      "edition": "제10회",
+      "year": "1998",
+      "award": "동상",
+      "song": "쵸코렛 엘러지",
+      "winner": "윤효상"
+    },
+    {
+      "edition": "제10회",
+      "year": "1998",
+      "award": "장려상",
+      "song": "나를 찾아",
+      "winner": "박정원"
+    },
+    {
+      "edition": "제10회",
+      "year": "1998",
+      "award": "장려상",
+      "song": "이젠",
+      "winner": "정경석"
+    },
+    {
+      "edition": "제11회",
+      "year": "1999",
+      "award": "대상",
+      "song": "아리랑",
+      "winner": "박정아(Pearly B/박소원)"
+    },
+    {
+      "edition": "제11회",
+      "year": "1999",
+      "award": "금상",
+      "song": "TELL ME MAMA",
+      "winner": "전지한"
+    },
+    {
+      "edition": "제11회",
+      "year": "1999",
+      "award": "은상",
+      "song": "시실리",
+      "winner": "박형준"
+    },
+    {
+      "edition": "제11회",
+      "year": "1999",
+      "award": "은상",
+      "song": "바다",
+      "winner": "김달우"
+    },
+    {
+      "edition": "제11회",
+      "year": "1999",
+      "award": "동상",
+      "song": "동상언덕 위에서",
+      "winner": "김승재"
+    },
+    {
+      "edition": "제11회",
+      "year": "1999",
+      "award": "동상",
+      "song": "날개",
+      "winner": "양해중"
+    },
+    {
+      "edition": "제11회",
+      "year": "1999",
+      "award": "동상",
+      "song": "섬으로 가는 길",
+      "winner": "정만석"
+    },
+    {
+      "edition": "제11회",
+      "year": "1999",
+      "award": "동상",
+      "song": "모를거야",
+      "winner": "서정진"
+    },
+    {
+      "edition": "제11회",
+      "year": "1999",
+      "award": "장려상",
+      "song": "IMPROVISATION #2",
+      "winner": "김정범 (푸딩)"
+    },
+    {
+      "edition": "제11회",
+      "year": "1999",
+      "award": "장려상",
+      "song": "혼자",
+      "winner": "하상형"
+    },
+    {
+      "edition": "제12회",
+      "year": "2000",
+      "award": "대상",
+      "song": "그댈 남겨 둘께요",
+      "winner": "임재웅"
+    },
+    {
+      "edition": "제12회",
+      "year": "2000",
+      "award": "금상",
+      "song": "Polymorphism",
+      "winner": "이심온"
+    },
+    {
+      "edition": "제12회",
+      "year": "2000",
+      "award": "은상",
+      "song": "그대를 사랑 할래요",
+      "winner": "정윤선"
+    },
+    {
+      "edition": "제12회",
+      "year": "2000",
+      "award": "은상",
+      "song": "그런 사람",
+      "winner": "김정환"
+    },
+    {
+      "edition": "제12회",
+      "year": "2000",
+      "award": "동상",
+      "song": "동심",
+      "winner": "장명선"
+    },
+    {
+      "edition": "제12회",
+      "year": "2000",
+      "award": "동상",
+      "song": "그리운 날",
+      "winner": "원재규"
+    },
+    {
+      "edition": "제12회",
+      "year": "2000",
+      "award": "동상",
+      "song": "세상속의 나",
+      "winner": "신기남"
+    },
+    {
+      "edition": "제12회",
+      "year": "2000",
+      "award": "동상",
+      "song": "배운대로",
+      "winner": "한형민"
+    },
+    {
+      "edition": "제12회",
+      "year": "2000",
+      "award": "장려상",
+      "song": "버스를 타고",
+      "winner": "전선구"
+    },
+    {
+      "edition": "제12회",
+      "year": "2000",
+      "award": "장려상",
+      "song": "마음으로만",
+      "winner": "이종림"
+    },
+    {
+      "edition": "제13회",
+      "year": "2001",
+      "award": "금상",
+      "song": "너에게 보낸 내마음",
+      "winner": "서정은"
+    },
+    {
+      "edition": "제13회",
+      "year": "2001",
+      "award": "금상",
+      "song": "I WAIT FOR YOU",
+      "winner": "곽유니"
+    },
+    {
+      "edition": "제13회",
+      "year": "2001",
+      "award": "은상",
+      "song": "스물셋",
+      "winner": "채호영, 이나라"
+    },
+    {
+      "edition": "제13회",
+      "year": "2001",
+      "award": "은상",
+      "song": "친구에게",
+      "winner": "김종천"
+    },
+    {
+      "edition": "제13회",
+      "year": "2001",
+      "award": "은상",
+      "song": "꿈으로 멀어진 그대",
+      "winner": "유승혜"
+    },
+    {
+      "edition": "제13회",
+      "year": "2001",
+      "award": "동상",
+      "song": "이를테면",
+      "winner": "황경석"
+    },
+    {
+      "edition": "제13회",
+      "year": "2001",
+      "award": "동상",
+      "song": "바다이고 싶다",
+      "winner": "정보용"
+    },
+    {
+      "edition": "제13회",
+      "year": "2001",
+      "award": "동상",
+      "song": "stay w/ me",
+      "winner": "조윤희"
+    },
+    {
+      "edition": "제13회",
+      "year": "2001",
+      "award": "장려상",
+      "song": "착각",
+      "winner": "김태연"
+    },
+    {
+      "edition": "제13회",
+      "year": "2001",
+      "award": "장려상",
+      "song": "내 마음속 풍경",
+      "winner": "장세용"
+    },
+    {
+      "edition": "제14회",
+      "year": "2002",
+      "award": "대상",
+      "song": "혼자 걷는 길",
+      "winner": "유경옥"
+    },
+    {
+      "edition": "제14회",
+      "year": "2002",
+      "award": "금상",
+      "song": "황당",
+      "winner": "이화 외 6명"
+    },
+    {
+      "edition": "제14회",
+      "year": "2002",
+      "award": "은상",
+      "song": "가려진 마음",
+      "winner": "임주연"
+    },
+    {
+      "edition": "제14회",
+      "year": "2002",
+      "award": "은상",
+      "song": "happy birthday",
+      "winner": "이차형 외 2명"
+    },
+    {
+      "edition": "제14회",
+      "year": "2002",
+      "award": "동상",
+      "song": "기다림",
+      "winner": "김정아 ( 달콤한 소금 )"
+    },
+    {
+      "edition": "제14회",
+      "year": "2002",
+      "award": "동상",
+      "song": "rainy morning",
+      "winner": "박경환 ( 재주소년 )"
+    },
+    {
+      "edition": "제14회",
+      "year": "2002",
+      "award": "동상",
+      "song": "무소유",
+      "winner": "박혜리 (정원영 밴드, 바드)"
+    },
+    {
+      "edition": "제14회",
+      "year": "2002",
+      "award": "동상",
+      "song": "매미와 기타리스트",
+      "winner": "이상규"
+    },
+    {
+      "edition": "제14회",
+      "year": "2002",
+      "award": "장려상",
+      "song": "그냥 좋은 사람으로 남을게요",
+      "winner": "박형규"
+    },
+    {
+      "edition": "제14회",
+      "year": "2002",
+      "award": "장려상",
+      "song": "소유와 감각",
+      "winner": "이미지(외 4명)"
+    },
+    {
+      "edition": "제15회",
+      "year": "2003",
+      "award": "대상",
+      "song": "사랑은 했는지",
+      "winner": "허민"
+    },
+    {
+      "edition": "제15회",
+      "year": "2003",
+      "award": "금상",
+      "song": "나 네게로 간다",
+      "winner": "곽은기 ( 은휼 )"
+    },
+    {
+      "edition": "제15회",
+      "year": "2003",
+      "award": "은상",
+      "song": "너에게로",
+      "winner": "정예경"
+    },
+    {
+      "edition": "제15회",
+      "year": "2003",
+      "award": "은상",
+      "song": "연기",
+      "winner": "윤형렬"
+    },
+    {
+      "edition": "제15회",
+      "year": "2003",
+      "award": "동상",
+      "song": "Secret",
+      "winner": "정다운"
+    },
+    {
+      "edition": "제15회",
+      "year": "2003",
+      "award": "동상",
+      "song": "너의 기억",
+      "winner": "임헌일 ( 메이트 )"
+    },
+    {
+      "edition": "제15회",
+      "year": "2003",
+      "award": "동상",
+      "song": "가라",
+      "winner": "이정은"
+    },
+    {
+      "edition": "제15회",
+      "year": "2003",
+      "award": "동상",
+      "song": "우리 집 정원에 바다가 자란다",
+      "winner": "최유미"
+    },
+    {
+      "edition": "제15회",
+      "year": "2003",
+      "award": "장려상",
+      "song": "미안해요",
+      "winner": "김영훈"
+    },
+    {
+      "edition": "제15회",
+      "year": "2003",
+      "award": "장려상",
+      "song": "님 맞이",
+      "winner": "윤창서"
+    },
+    {
+      "edition": "제16회",
+      "year": "2004",
+      "award": "대상",
+      "song": "sweet sorrow",
+      "winner": "스윗 소로우"
+    },
+    {
+      "edition": "제16회",
+      "year": "2004",
+      "award": "금상",
+      "song": "세월은 걸음보다 빠르다",
+      "winner": "파란난장 (장제헌, 빌리어코스티, 이관, 박은주, 유영길, 심정)"
+    },
+    {
+      "edition": "제16회",
+      "year": "2004",
+      "award": "은상",
+      "song": "내게",
+      "winner": "정준일 ( 메이트 )"
+    },
+    {
+      "edition": "제16회",
+      "year": "2004",
+      "award": "은상",
+      "song": "가을, 내안의 너를 보낸다",
+      "winner": "김지원"
+    },
+    {
+      "edition": "제16회",
+      "year": "2004",
+      "award": "동상",
+      "song": "민트 하늘의 꿈",
+      "winner": "파니 핑크"
+    },
+    {
+      "edition": "제16회",
+      "year": "2004",
+      "award": "동상",
+      "song": "이제는 잊지 않기를",
+      "winner": "정연"
+    },
+    {
+      "edition": "제16회",
+      "year": "2004",
+      "award": "동상",
+      "song": "그리움",
+      "winner": "최다은"
+    },
+    {
+      "edition": "제16회",
+      "year": "2004",
+      "award": "동상",
+      "song": "기다리는 나",
+      "winner": "박꽃별"
+    },
+    {
+      "edition": "제16회",
+      "year": "2004",
+      "award": "장려상",
+      "song": "기차가 지나던 육교",
+      "winner": "해오"
+    },
+    {
+      "edition": "제16회",
+      "year": "2004",
+      "award": "장려상",
+      "song": "독백",
+      "winner": "최인영"
+    },
+    {
+      "edition": "제17회",
+      "year": "2006",
+      "award": "대상",
+      "song": "마음을 다해 부르면",
+      "winner": "오윤아"
+    },
+    {
+      "edition": "제17회",
+      "year": "2006",
+      "award": "금상",
+      "song": "시간 속의 흐름",
+      "winner": "최유진"
+    },
+    {
+      "edition": "제17회",
+      "year": "2006",
+      "award": "은상",
+      "song": "뒤돌아보다",
+      "winner": "노리플라이"
+    },
+    {
+      "edition": "제17회",
+      "year": "2006",
+      "award": "은상",
+      "song": "자전거",
+      "winner": "박수석 프로젝트"
+    },
+    {
+      "edition": "제17회",
+      "year": "2006",
+      "award": "동상",
+      "song": "Love Song",
+      "winner": "Heavenly"
+    },
+    {
+      "edition": "제17회",
+      "year": "2006",
+      "award": "동상",
+      "song": "피아노 앞에서 혼자 울다",
+      "winner": "장아름"
+    },
+    {
+      "edition": "제17회",
+      "year": "2006",
+      "award": "동상",
+      "song": "Winter Story",
+      "winner": "Winter Garden"
+    },
+    {
+      "edition": "제17회",
+      "year": "2006",
+      "award": "동상",
+      "song": "Her Dream Of Freedom",
+      "winner": "한수민밴드"
+    },
+    {
+      "edition": "제17회",
+      "year": "2006",
+      "award": "장려상",
+      "song": "잃어버린 이야기",
+      "winner": "OP. Violet"
+    },
+    {
+      "edition": "제17회",
+      "year": "2006",
+      "award": "장려상",
+      "song": "세월은 침묵을 지킨다",
+      "winner": "최한별"
+    },
+    {
+      "edition": "제17회",
+      "year": "2006",
+      "award": "싸이월드 음악상",
+      "song": "Winter Story",
+      "winner": "Winter Garden"
+    },
+    {
+      "edition": "제18회",
+      "year": "2007",
+      "award": "대상",
+      "song": "그대가 불러준 노래",
+      "winner": "울음큰새"
+    },
+    {
+      "edition": "제18회",
+      "year": "2007",
+      "award": "금상",
+      "song": "왜일까",
+      "winner": "정도현"
+    },
+    {
+      "edition": "제18회",
+      "year": "2007",
+      "award": "은상",
+      "song": "다시",
+      "winner": "권영찬"
+    },
+    {
+      "edition": "제18회",
+      "year": "2007",
+      "award": "은상",
+      "song": "오늘 같은 밤",
+      "winner": "BlueZ"
+    },
+    {
+      "edition": "제18회",
+      "year": "2007",
+      "award": "동상",
+      "song": "언젠가",
+      "winner": "김은주"
+    },
+    {
+      "edition": "제18회",
+      "year": "2007",
+      "award": "동상",
+      "song": "벚꽃놀이",
+      "winner": "나현진, 최민규"
+    },
+    {
+      "edition": "제18회",
+      "year": "2007",
+      "award": "장려상",
+      "song": "Sugar",
+      "winner": "김대현"
+    },
+    {
+      "edition": "제18회",
+      "year": "2007",
+      "award": "장려상",
+      "song": "빛",
+      "winner": "박소영"
+    },
+    {
+      "edition": "제18회",
+      "year": "2007",
+      "award": "장려상",
+      "song": "버스메이트",
+      "winner": "추남조합장"
+    },
+    {
+      "edition": "제18회",
+      "year": "2007",
+      "award": "장려상",
+      "song": "난 아직도",
+      "winner": "하유진"
+    },
+    {
+      "edition": "제18회",
+      "year": "2007",
+      "award": "싸이월드 음악상",
+      "song": "언젠가",
+      "winner": "김은주"
+    },
+    {
+      "edition": "제19회",
+      "year": "2008",
+      "award": "대상",
+      "song": "Like A Wonder",
+      "winner": "아르페지오"
+    },
+    {
+      "edition": "제19회",
+      "year": "2008",
+      "award": "금상",
+      "song": "나는",
+      "winner": "홍혜림"
+    },
+    {
+      "edition": "제19회",
+      "year": "2008",
+      "award": "은상",
+      "song": "봄이오네",
+      "winner": "김영호"
+    },
+    {
+      "edition": "제19회",
+      "year": "2008",
+      "award": "은상",
+      "song": "기억해 이노래",
+      "winner": "Amy"
+    },
+    {
+      "edition": "제19회",
+      "year": "2008",
+      "award": "동상",
+      "song": "날개",
+      "winner": "안효식, 윤혜경"
+    },
+    {
+      "edition": "제19회",
+      "year": "2008",
+      "award": "동상",
+      "song": "달빛",
+      "winner": "이월"
+    },
+    {
+      "edition": "제19회",
+      "year": "2008",
+      "award": "장려상",
+      "song": "Valentine",
+      "winner": "김현범, 성낙원"
+    },
+    {
+      "edition": "제19회",
+      "year": "2008",
+      "award": "장려상",
+      "song": "가누나",
+      "winner": "박세진 ( 옥상달빛 )"
+    },
+    {
+      "edition": "제19회",
+      "year": "2008",
+      "award": "장려상",
+      "song": "Greenland",
+      "winner": "Beyond the secret"
+    },
+    {
+      "edition": "제19회",
+      "year": "2008",
+      "award": "장려상",
+      "song": "보물섬",
+      "winner": "MOOD"
+    },
+    {
+      "edition": "제20회",
+      "year": "2009",
+      "award": "대상",
+      "song": "空(공)",
+      "winner": "둘이서 만드는 노래"
+    },
+    {
+      "edition": "제20회",
+      "year": "2009",
+      "award": "작곡상",
+      "song": "지난 얘기",
+      "winner": "김태균, 염정업"
+    },
+    {
+      "edition": "제20회",
+      "year": "2009",
+      "award": "작사상",
+      "song": "오늘은 어떤가요",
+      "winner": "김민지"
+    },
+    {
+      "edition": "제20회",
+      "year": "2009",
+      "award": "연주상",
+      "song": "믿음",
+      "winner": "김재훈"
+    },
+    {
+      "edition": "제20회",
+      "year": "2009",
+      "award": "가창상",
+      "song": "너의 기억",
+      "winner": "홍수정, 반광옥"
+    },
+    {
+      "edition": "제20회",
+      "year": "2009",
+      "award": "입상",
+      "song": "SuperHero",
+      "winner": "Buffalo package"
+    },
+    {
+      "edition": "제20회",
+      "year": "2009",
+      "award": "입상",
+      "song": "소년과 소녀",
+      "winner": "이나래"
+    },
+    {
+      "edition": "제20회",
+      "year": "2009",
+      "award": "입상",
+      "song": "친구에게",
+      "winner": "한성욱"
+    },
+    {
+      "edition": "제20회",
+      "year": "2009",
+      "award": "입상",
+      "song": "그 시간의 우리",
+      "winner": "주하은"
+    },
+    {
+      "edition": "제20회",
+      "year": "2009",
+      "award": "싸이월드 음악상",
+      "song": "위태로운 이야기",
+      "winner": "황서윤, 이선영"
+    },
+    {
+      "edition": "제21회",
+      "year": "2010",
+      "award": "대상",
+      "song": "하늘",
+      "winner": "하늘"
+    },
+    {
+      "edition": "제21회",
+      "year": "2010",
+      "award": "작곡상",
+      "song": "길",
+      "winner": "김선욱"
+    },
+    {
+      "edition": "제21회",
+      "year": "2010",
+      "award": "작사상",
+      "song": "인생길",
+      "winner": "이경원"
+    },
+    {
+      "edition": "제21회",
+      "year": "2010",
+      "award": "연주상",
+      "song": "흙에 묻고 웃자",
+      "winner": "새의 전부"
+    },
+    {
+      "edition": "제21회",
+      "year": "2010",
+      "award": "가창상",
+      "song": "나의 일상",
+      "winner": "F#m7"
+    },
+    {
+      "edition": "제21회",
+      "year": "2010",
+      "award": "입상",
+      "song": "달팽이집",
+      "winner": "정수경"
+    },
+    {
+      "edition": "제21회",
+      "year": "2010",
+      "award": "입상",
+      "song": "모욕",
+      "winner": "예술의 잔당"
+    },
+    {
+      "edition": "제21회",
+      "year": "2010",
+      "award": "입상",
+      "song": "마음 속의 노래",
+      "winner": "클라시코 사운즈"
+    },
+    {
+      "edition": "제21회",
+      "year": "2010",
+      "award": "입상",
+      "song": "니가 좋아",
+      "winner": "조은경"
+    },
+    {
+      "edition": "제21회",
+      "year": "2010",
+      "award": "입상",
+      "song": "I Wish",
+      "winner": "이효원"
+    },
+    {
+      "edition": "제21회",
+      "year": "2010",
+      "award": "싸이월드 음악상",
+      "song": "하늘",
+      "winner": "하늘"
+    },
+    {
+      "edition": "제22회",
+      "year": "2011",
+      "award": "대상",
+      "song": "독백",
+      "winner": "김거지"
+    },
+    {
+      "edition": "제22회",
+      "year": "2011",
+      "award": "백남음악상(작곡상)",
+      "song": "추웠던 어느 날을 기억하며",
+      "winner": "Recodame"
+    },
+    {
+      "edition": "제22회",
+      "year": "2011",
+      "award": "작사상",
+      "song": "그랬거든",
+      "winner": "Zamzam"
+    },
+    {
+      "edition": "제22회",
+      "year": "2011",
+      "award": "가창상",
+      "song": "새 날",
+      "winner": "이지향"
+    },
+    {
+      "edition": "제22회",
+      "year": "2011",
+      "award": "가창상",
+      "song": "순리와 마주치다",
+      "winner": "채수현"
+    },
+    {
+      "edition": "제22회",
+      "year": "2011",
+      "award": "입상",
+      "song": "Run",
+      "winner": "유근호"
+    },
+    {
+      "edition": "제22회",
+      "year": "2011",
+      "award": "입상",
+      "song": "추락",
+      "winner": "김성윤, 원훈영, 이준, 최지웅, 추명호"
+    },
+    {
+      "edition": "제22회",
+      "year": "2011",
+      "award": "입상",
+      "song": "너 비우는 날",
+      "winner": "Sunny Day Escape"
+    },
+    {
+      "edition": "제22회",
+      "year": "2011",
+      "award": "입상",
+      "song": "고래",
+      "winner": "흔적"
+    },
+    {
+      "edition": "제22회",
+      "year": "2011",
+      "award": "입상",
+      "song": "Ever Wonder",
+      "winner": "배영경"
+    },
+    {
+      "edition": "제22회",
+      "year": "2011",
+      "award": "싸이월드 음악상",
+      "song": "독백",
+      "winner": "김거지"
+    },
+    {
+      "edition": "제23회",
+      "year": "2012",
+      "award": "대상",
+      "song": "얼룩",
+      "winner": "조강지처"
+    },
+    {
+      "edition": "제23회",
+      "year": "2012",
+      "award": "금상(백남음악상)",
+      "song": "낙엽",
+      "winner": "안다영"
+    },
+    {
+      "edition": "제23회",
+      "year": "2012",
+      "award": "은상",
+      "song": "그건 사랑이 아니었음을",
+      "winner": "쥬쥬밴드"
+    },
+    {
+      "edition": "제23회",
+      "year": "2012",
+      "award": "은상",
+      "song": "잔상",
+      "winner": "김예나"
+    },
+    {
+      "edition": "제23회",
+      "year": "2012",
+      "award": "동상",
+      "song": "Blue Bird",
+      "winner": "자매"
+    },
+    {
+      "edition": "제23회",
+      "year": "2012",
+      "award": "동상",
+      "song": "자전거 바퀴를 따라 달리던",
+      "winner": "봄날의 곰"
+    },
+    {
+      "edition": "제23회",
+      "year": "2012",
+      "award": "장려상",
+      "song": "오늘도 어김 없이",
+      "winner": "이혁준"
+    },
+    {
+      "edition": "제23회",
+      "year": "2012",
+      "award": "장려상",
+      "song": "나는 좋아",
+      "winner": "천서혜밴드"
+    },
+    {
+      "edition": "제23회",
+      "year": "2012",
+      "award": "장려상",
+      "song": "항상 바쁜 너에게",
+      "winner": "오은비"
+    },
+    {
+      "edition": "제23회",
+      "year": "2012",
+      "award": "장려상",
+      "song": "소월길",
+      "winner": "김은태"
+    },
+    {
+      "edition": "제23회",
+      "year": "2012",
+      "award": "싸이월드 음악상",
+      "song": "Blue Bird",
+      "winner": "자매"
+    },
+    {
+      "edition": "제24회",
+      "year": "2013",
+      "award": "대상",
+      "song": "서울 여자",
+      "winner": "민주"
+    },
+    {
+      "edition": "제24회",
+      "year": "2013",
+      "award": "금상",
+      "song": "운다",
+      "winner": "이설아"
+    },
+    {
+      "edition": "제24회",
+      "year": "2013",
+      "award": "은상",
+      "song": "지나가기에 더 아름다운",
+      "winner": "일상다반사"
+    },
+    {
+      "edition": "제24회",
+      "year": "2013",
+      "award": "동상",
+      "song": "봄아",
+      "winner": "홍이삭"
+    },
+    {
+      "edition": "제24회",
+      "year": "2013",
+      "award": "동상",
+      "song": "깊은 밤",
+      "winner": "다방(D'AVANT)"
+    },
+    {
+      "edition": "제24회",
+      "year": "2013",
+      "award": "동상",
+      "song": "부엌",
+      "winner": "김다수"
+    },
+    {
+      "edition": "제24회",
+      "year": "2013",
+      "award": "장려상",
+      "song": "그런 건 없었어",
+      "winner": "유보영 ( 유하 )"
+    },
+    {
+      "edition": "제24회",
+      "year": "2013",
+      "award": "장려상",
+      "song": "향수",
+      "winner": "영원"
+    },
+    {
+      "edition": "제24회",
+      "year": "2013",
+      "award": "장려상",
+      "song": "내가 야식먹는 이유",
+      "winner": "아몬드"
+    },
+    {
+      "edition": "제24회",
+      "year": "2013",
+      "award": "장려상",
+      "song": "그대의 우주",
+      "winner": "이예린"
+    },
+    {
+      "edition": "제24회",
+      "year": "2013",
+      "award": "특별상(유재하 동문회상)",
+      "song": "봄아",
+      "winner": "홍이삭"
+    },
+    {
+      "edition": "제25회",
+      "year": "2014",
+      "award": "대상",
+      "song": "그때 그 마음으로",
+      "winner": "이신영"
+    },
+    {
+      "edition": "제25회",
+      "year": "2014",
+      "award": "금상",
+      "song": "꼬까신",
+      "winner": "조소정"
+    },
+    {
+      "edition": "제25회",
+      "year": "2014",
+      "award": "은상",
+      "song": "그 모습까지 사랑했었고",
+      "winner": "안시온"
+    },
+    {
+      "edition": "제25회",
+      "year": "2014",
+      "award": "동상",
+      "song": "한강",
+      "winner": "백승환"
+    },
+    {
+      "edition": "제25회",
+      "year": "2014",
+      "award": "동상",
+      "song": "새",
+      "winner": "정신혜"
+    },
+    {
+      "edition": "제25회",
+      "year": "2014",
+      "award": "동상",
+      "song": "한 여름밤의 꿈",
+      "winner": "익명의 시인들"
+    },
+    {
+      "edition": "제25회",
+      "year": "2014",
+      "award": "장려상",
+      "song": "소망",
+      "winner": "유후"
+    },
+    {
+      "edition": "제25회",
+      "year": "2014",
+      "award": "장려상",
+      "song": "그 남자",
+      "winner": "Sweet & light"
+    },
+    {
+      "edition": "제25회",
+      "year": "2014",
+      "award": "장려상",
+      "song": "오늘 하루",
+      "winner": "조여진, 이나래"
+    },
+    {
+      "edition": "제25회",
+      "year": "2014",
+      "award": "장려상",
+      "song": "홀로 걷는 길",
+      "winner": "퍼플커튼"
+    },
+    {
+      "edition": "제25회",
+      "year": "2014",
+      "award": "특별상(유재하 동문회상)",
+      "song": "한강",
+      "winner": "백승환"
+    },
+    {
+      "edition": "제25회",
+      "year": "2014",
+      "award": "CJ특별상(작곡상)",
+      "song": "그때 그 마음으로",
+      "winner": "이신영"
+    },
+    {
+      "edition": "제25회",
+      "year": "2014",
+      "award": "CJ특별상(작곡상)",
+      "song": "꼬까신",
+      "winner": "조소정"
+    },
+    {
+      "edition": "제26회",
+      "year": "2015",
+      "award": "대상",
+      "song": "오아시스",
+      "winner": "공세영"
+    },
+    {
+      "edition": "제26회",
+      "year": "2015",
+      "award": "금상",
+      "song": "여기요 여기요 여기요",
+      "winner": "최윤희"
+    },
+    {
+      "edition": "제26회",
+      "year": "2015",
+      "award": "은상",
+      "song": "너와, 우리",
+      "winner": "일진 좋은 날"
+    },
+    {
+      "edition": "제26회",
+      "year": "2015",
+      "award": "동상",
+      "song": "뚜벅뚜벅",
+      "winner": "임주은"
+    },
+    {
+      "edition": "제26회",
+      "year": "2015",
+      "award": "동상",
+      "song": "하루가 이래",
+      "winner": "황민재, 박채현"
+    },
+    {
+      "edition": "제26회",
+      "year": "2015",
+      "award": "동상",
+      "song": "첫 눈도 내렸고",
+      "winner": "뱃사공( 수림 보관됨 2025-01-04 - 웨이백 머신 , 백찬영)"
+    },
+    {
+      "edition": "제26회",
+      "year": "2015",
+      "award": "장려상",
+      "song": "빨래",
+      "winner": "김정은"
+    },
+    {
+      "edition": "제26회",
+      "year": "2015",
+      "award": "장려상",
+      "song": "어느 오후",
+      "winner": "한정훈"
+    },
+    {
+      "edition": "제26회",
+      "year": "2015",
+      "award": "장려상",
+      "song": "마음의 초원",
+      "winner": "박지원, 강철"
+    },
+    {
+      "edition": "제26회",
+      "year": "2015",
+      "award": "장려상",
+      "song": "그래도 괜찮아",
+      "winner": "구정현"
+    },
+    {
+      "edition": "제26회",
+      "year": "2015",
+      "award": "동문회상",
+      "song": "오아시스",
+      "winner": "공세영"
+    },
+    {
+      "edition": "제26회",
+      "year": "2015",
+      "award": "작곡상",
+      "song": "오아시스",
+      "winner": "공세영"
+    },
+    {
+      "edition": "제26회",
+      "year": "2015",
+      "award": "작사상",
+      "song": "여기요 여기요 여기요",
+      "winner": "최윤희"
+    },
+    {
+      "edition": "제27회",
+      "year": "2016",
+      "award": "대상",
+      "song": "나무에 걸린 물고기",
+      "winner": "장희원, 윤덕호"
+    },
+    {
+      "edition": "제27회",
+      "year": "2016",
+      "award": "금상",
+      "song": "목화",
+      "winner": "백두인"
+    },
+    {
+      "edition": "제27회",
+      "year": "2016",
+      "award": "은상",
+      "song": "작은 순간들",
+      "winner": "박희수"
+    },
+    {
+      "edition": "제27회",
+      "year": "2016",
+      "award": "동상",
+      "song": "말할 수 있는 비밀",
+      "winner": "조애란"
+    },
+    {
+      "edition": "제27회",
+      "year": "2016",
+      "award": "동상",
+      "song": "파동",
+      "winner": "박한 세상"
+    },
+    {
+      "edition": "제27회",
+      "year": "2016",
+      "award": "동상",
+      "song": "위로",
+      "winner": "김민수"
+    },
+    {
+      "edition": "제27회",
+      "year": "2016",
+      "award": "장려상",
+      "song": "새벽 위로",
+      "winner": "주예빈"
+    },
+    {
+      "edition": "제27회",
+      "year": "2016",
+      "award": "장려상",
+      "song": "등대",
+      "winner": "장유경"
+    },
+    {
+      "edition": "제27회",
+      "year": "2016",
+      "award": "장려상",
+      "song": "취해서 그래",
+      "winner": "박소은"
+    },
+    {
+      "edition": "제27회",
+      "year": "2016",
+      "award": "장려상",
+      "song": "행복확률 100%",
+      "winner": "영진이네"
+    },
+    {
+      "edition": "제27회",
+      "year": "2016",
+      "award": "CJ문화재단상",
+      "song": "나무에 걸린 물고기",
+      "winner": "장희원, 윤덕호"
+    },
+    {
+      "edition": "제27회",
+      "year": "2016",
+      "award": "동문회상",
+      "song": "작은 순간들",
+      "winner": "박희수"
+    },
+    {
+      "edition": "제28회",
+      "year": "2017",
+      "award": "금상",
+      "song": "모하",
+      "winner": "이호재 팀"
+    },
+    {
+      "edition": "제28회",
+      "year": "2017",
+      "award": "금상",
+      "song": "Beautiful Night",
+      "winner": "김지범"
+    },
+    {
+      "edition": "제28회",
+      "year": "2017",
+      "award": "은상",
+      "song": "별",
+      "winner": "박수정, 김민지"
+    },
+    {
+      "edition": "제28회",
+      "year": "2017",
+      "award": "동상",
+      "song": "포옹",
+      "winner": "김수현, 임상현"
+    },
+    {
+      "edition": "제28회",
+      "year": "2017",
+      "award": "동상",
+      "song": "Demo",
+      "winner": "손휘준"
+    },
+    {
+      "edition": "제28회",
+      "year": "2017",
+      "award": "동상",
+      "song": "알지 못한 채",
+      "winner": "허정혁 (시옷과 바람)"
+    },
+    {
+      "edition": "제28회",
+      "year": "2017",
+      "award": "장려상",
+      "song": "별및 아래에서",
+      "winner": "강단비"
+    },
+    {
+      "edition": "제28회",
+      "year": "2017",
+      "award": "장려상",
+      "song": "하늘정원",
+      "winner": "권지윤"
+    },
+    {
+      "edition": "제28회",
+      "year": "2017",
+      "award": "장려상",
+      "song": "기다림",
+      "winner": "김제호"
+    },
+    {
+      "edition": "제28회",
+      "year": "2017",
+      "award": "장려상",
+      "song": "Good Night",
+      "winner": "한나비"
+    },
+    {
+      "edition": "제28회",
+      "year": "2017",
+      "award": "장려상",
+      "song": "삼청동",
+      "winner": "홍예진"
+    },
+    {
+      "edition": "제28회",
+      "year": "2017",
+      "award": "CJ문화재단상",
+      "song": "모화",
+      "winner": "이호재 팀"
+    },
+    {
+      "edition": "제28회",
+      "year": "2017",
+      "award": "동문회상",
+      "song": "모화",
+      "winner": "이호재 팀"
+    },
+    {
+      "edition": "제29회",
+      "year": "2018",
+      "award": "대상",
+      "song": "푸념",
+      "winner": "최유리"
+    },
+    {
+      "edition": "제29회",
+      "year": "2018",
+      "award": "금상",
+      "song": "연",
+      "winner": "더치트랩"
+    },
+    {
+      "edition": "제29회",
+      "year": "2018",
+      "award": "은상",
+      "song": "은",
+      "winner": "김민주 (김훨)"
+    },
+    {
+      "edition": "제29회",
+      "year": "2018",
+      "award": "동상",
+      "song": "늦여름",
+      "winner": "공예빈"
+    },
+    {
+      "edition": "제29회",
+      "year": "2018",
+      "award": "동상",
+      "song": "혼잣말",
+      "winner": "문근영 (해파, 시옷과 바람)"
+    },
+    {
+      "edition": "제29회",
+      "year": "2018",
+      "award": "동상",
+      "song": "기다랗고 둥근 담배",
+      "winner": "신한태"
+    },
+    {
+      "edition": "제29회",
+      "year": "2018",
+      "award": "장려상",
+      "song": "소나기",
+      "winner": "김종진"
+    },
+    {
+      "edition": "제29회",
+      "year": "2018",
+      "award": "장려상",
+      "song": "밤이 길어서",
+      "winner": "송예림"
+    },
+    {
+      "edition": "제29회",
+      "year": "2018",
+      "award": "장려상",
+      "song": "페페",
+      "winner": "쟁반땅콩"
+    },
+    {
+      "edition": "제29회",
+      "year": "2018",
+      "award": "장려상",
+      "song": "오늘의 나",
+      "winner": "킨츠크로이"
+    },
+    {
+      "edition": "제29회",
+      "year": "2018",
+      "award": "장려상",
+      "song": "너를 바래다 주는 길",
+      "winner": "메룬즈"
+    }
+  ],
+  "meta": {
+    "title": "유재하 음악경연대회 역대 수상자 - Free Download",
+    "description": "유재하 음악경연대회의 회차별 수상자 목록으로, 회차, 연도, 수상명, 곡명, 수상자를 담고 있다. Contains 296 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "유재하 음악경연대회 역대 수상자 | ListBase",
+    "seo_description": "Download 유재하 음악경연대회 역대 수상자 — 296 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 296 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/%EC%9C%A0%EC%9E%AC%ED%95%98_%EC%9D%8C%EC%95%85%EA%B2%BD%EC%97%B0%EB%8C%80%ED%9A%8C"
+    ]
+  }
+}
