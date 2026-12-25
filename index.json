@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-24T02:42:45.902Z",
-  "total_datasets": 665,
-  "total_records": 467419,
+  "generated": "2026-12-25T02:24:45.386Z",
+  "total_datasets": 666,
+  "total_records": 467645,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 16
+      "dataset_count": 17
     },
     {
       "id": "society",
@@ -13905,6 +13905,30 @@
         "xlsx": {
           "name": "ko-hanguk-gwahaksang_KO.xlsx",
           "size": 12359
+        }
+      }
+    },
+    {
+      "id": "ko-hanguk-nabi",
+      "name": "한국의 나비 목록",
+      "category": "science",
+      "record_count": 226,
+      "columns": [
+        "family",
+        "korean_name",
+        "scientific_name"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EC%9D%98_%EB%82%98%EB%B9%84",
+      "updated": "2026-12",
+      "size": 32373,
+      "files": {
+        "csv": {
+          "name": "ko-hanguk-nabi_KO.csv",
+          "size": 13561
+        },
+        "xlsx": {
+          "name": "ko-hanguk-nabi_KO.xlsx",
+          "size": 13489
         }
       }
     },

@@ -1,0 +1,1171 @@
+{
+  "id": "ko-hanguk-nabi",
+  "name": "한국의 나비 목록",
+  "title": "한국의 나비 목록",
+  "description": "한국에 서식하는 나비의 목록으로, 과, 한국어 이름, 학명을 담고 있다.",
+  "category": "science",
+  "source": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EC%9D%98_%EB%82%98%EB%B9%84",
+  "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EC%9D%98_%EB%82%98%EB%B9%84",
+  "updated": "2026-12",
+  "record_count": 226,
+  "columns": [
+    {
+      "key": "family",
+      "label": "Family",
+      "type": "string"
+    },
+    {
+      "key": "korean_name",
+      "label": "Korean Name",
+      "type": "string"
+    },
+    {
+      "key": "scientific_name",
+      "label": "Scientific Name",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "family": "호랑나비과",
+      "korean_name": "애호랑나비",
+      "scientific_name": "Luehdorfia puziloi"
+    },
+    {
+      "family": "호랑나비과",
+      "korean_name": "꼬리명주나비",
+      "scientific_name": "Sericinus montela"
+    },
+    {
+      "family": "호랑나비과",
+      "korean_name": "모시나비",
+      "scientific_name": "Parnassius stubbendorfii"
+    },
+    {
+      "family": "호랑나비과",
+      "korean_name": "붉은점모시나비",
+      "scientific_name": "Parnassius bremeri"
+    },
+    {
+      "family": "호랑나비과",
+      "korean_name": "사향제비나비",
+      "scientific_name": "Bayasa alcinous"
+    },
+    {
+      "family": "호랑나비과",
+      "korean_name": "호랑나비",
+      "scientific_name": "Papilio xuthus"
+    },
+    {
+      "family": "호랑나비과",
+      "korean_name": "산호랑나비",
+      "scientific_name": "Papilio machaon"
+    },
+    {
+      "family": "호랑나비과",
+      "korean_name": "무늬박이제비나비",
+      "scientific_name": "Papilio helenus"
+    },
+    {
+      "family": "호랑나비과",
+      "korean_name": "멤논제비나비",
+      "scientific_name": "Papilio memnon"
+    },
+    {
+      "family": "호랑나비과",
+      "korean_name": "남방제비나비",
+      "scientific_name": "Papilio protenor"
+    },
+    {
+      "family": "호랑나비과",
+      "korean_name": "긴꼬리제비나비",
+      "scientific_name": "Papilio macilentus"
+    },
+    {
+      "family": "호랑나비과",
+      "korean_name": "제비나비",
+      "scientific_name": "Papilio bianor"
+    },
+    {
+      "family": "호랑나비과",
+      "korean_name": "산제비나비",
+      "scientific_name": "Papilio maackii"
+    },
+    {
+      "family": "호랑나비과",
+      "korean_name": "청띠제비나비",
+      "scientific_name": "Graphium sarpedon"
+    },
+    {
+      "family": "흰나비과",
+      "korean_name": "기생나비",
+      "scientific_name": "Leptidea amurensis"
+    },
+    {
+      "family": "흰나비과",
+      "korean_name": "북방기생나비",
+      "scientific_name": "Leptidea morsei"
+    },
+    {
+      "family": "흰나비과",
+      "korean_name": "상제나비",
+      "scientific_name": "Aporia crataegi"
+    },
+    {
+      "family": "흰나비과",
+      "korean_name": "줄흰나비",
+      "scientific_name": "Pieris napi"
+    },
+    {
+      "family": "흰나비과",
+      "korean_name": "큰줄흰나비",
+      "scientific_name": "Pieris melete"
+    },
+    {
+      "family": "흰나비과",
+      "korean_name": "대만흰나비",
+      "scientific_name": "Pieris canidia"
+    },
+    {
+      "family": "흰나비과",
+      "korean_name": "배추흰나비",
+      "scientific_name": "Pieris rapae"
+    },
+    {
+      "family": "흰나비과",
+      "korean_name": "풀흰나비",
+      "scientific_name": "Pontia daplidice"
+    },
+    {
+      "family": "흰나비과",
+      "korean_name": "갈고리흰나비",
+      "scientific_name": "Anthocharis scolymus"
+    },
+    {
+      "family": "흰나비과",
+      "korean_name": "남방노랑나비",
+      "scientific_name": "Eurema hecabe"
+    },
+    {
+      "family": "흰나비과",
+      "korean_name": "극남노랑나비",
+      "scientific_name": "Eurema laeta"
+    },
+    {
+      "family": "흰나비과",
+      "korean_name": "검은테노랑나비",
+      "scientific_name": "Eurema brigitta"
+    },
+    {
+      "family": "흰나비과",
+      "korean_name": "멧노랑나비",
+      "scientific_name": "Gonepteryx rhamni"
+    },
+    {
+      "family": "흰나비과",
+      "korean_name": "각시멧노랑나비",
+      "scientific_name": "Gonepteryx mahaguru"
+    },
+    {
+      "family": "흰나비과",
+      "korean_name": "새연주노랑나비",
+      "scientific_name": "Colias fieldii"
+    },
+    {
+      "family": "흰나비과",
+      "korean_name": "노랑나비",
+      "scientific_name": "Colias erate"
+    },
+    {
+      "family": "흰나비과",
+      "korean_name": "연주노랑나비",
+      "scientific_name": "Colias heos"
+    },
+    {
+      "family": "흰나비과",
+      "korean_name": "연노랑나비",
+      "scientific_name": "Catopsilia pomona"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "뾰족부전나비",
+      "scientific_name": "Curetis acuta"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "바둑돌부전나비",
+      "scientific_name": "Taraka hamada"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "쌍꼬리부전나비",
+      "scientific_name": "Cigaritis takanonis"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "담흑부전나비",
+      "scientific_name": "Niphanda fusca"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "물결부전나비",
+      "scientific_name": "Lampides boeticus"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "남색물결부전나비",
+      "scientific_name": "Jamides bochus"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "남방부전나비",
+      "scientific_name": "Pseudozizeeria maha"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "극남부전나비",
+      "scientific_name": "Zizina emelina"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "암먹부전나비",
+      "scientific_name": "Cupido argiades"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "먹부전나비",
+      "scientific_name": "Tongeia fischeri"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "푸른부전나비",
+      "scientific_name": "Celastrina argiolus"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "산푸른부전나비",
+      "scientific_name": "Celastrina sugitanii"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "회령푸른부전나비",
+      "scientific_name": "Celastrina oreas"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "한라푸른부전나비",
+      "scientific_name": "Udara dilecta"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "남방푸른부전나비",
+      "scientific_name": "Udara albocaerulea"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "큰홍띠점박이푸른부전나비",
+      "scientific_name": "Shijimiaeoides divina"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "작은홍띠점박이푸른부전나비",
+      "scientific_name": "Scolitantides orion"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "큰점박이푸른부전나비",
+      "scientific_name": "Phengaris arionides"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "고운점박이푸른부전나비",
+      "scientific_name": "Maculinea teleius"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "북방점박이푸른부전나비",
+      "scientific_name": "Phengaris kurentzovi"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "산꼬마부전나비",
+      "scientific_name": "Plebejus argus"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "부전나비",
+      "scientific_name": "Plebejus argyrognomon"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "산부전나비",
+      "scientific_name": "Plebejus subsolanus"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "소철꼬리부전나비",
+      "scientific_name": "Chilades pandava"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "큰주홍부전나비",
+      "scientific_name": "Lycaena dispar"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "작은주홍부전나비",
+      "scientific_name": "Lycaena phlaeas"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "남방남색부전나비",
+      "scientific_name": "Arhopala japonica"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "남방남색꼬리부전나비",
+      "scientific_name": "Arhopala bazalus"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "선녀부전나비",
+      "scientific_name": "Artopoetes pryeri"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "금강산귤빛부전나비",
+      "scientific_name": "Ussuriana michaelis"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "붉은띠귤빛부전나비",
+      "scientific_name": "Coreana raphaelis"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "암고운부전나비",
+      "scientific_name": "Thecla betulae"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "깊은산부전나비",
+      "scientific_name": "Protantigius superans"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "민무늬귤빛부전나비",
+      "scientific_name": "Shirozua jonasi"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "시가도귤빛부전나비",
+      "scientific_name": "Japonica saepestriata"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "귤빛부전나비",
+      "scientific_name": "Japonica lutea"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "긴꼬리부전나비",
+      "scientific_name": "Araragi enthea"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "물빛긴꼬리부전나비",
+      "scientific_name": "Antigius attilia"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "담색긴꼬리부전나비",
+      "scientific_name": "Antigius butleri"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "참나무부전나비",
+      "scientific_name": "Wagimo signata"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "작은녹색부전나비",
+      "scientific_name": "Neozephyrus japonicus"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "암붉은점녹색부전나비",
+      "scientific_name": "Chrysozephyrus smaragdinus"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "북방녹색부전나비",
+      "scientific_name": "Chrysozephyrus brillantinus"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "남방녹색부전나비",
+      "scientific_name": "Chrysozephyrus ataxus"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "큰녹색부전나비",
+      "scientific_name": "Favonius orientalis"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "깊은산녹색부전나비",
+      "scientific_name": "Favonius korshunovi"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "우리녹색부전나비",
+      "scientific_name": "Favonius koreanus"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "금강석녹색부전나비",
+      "scientific_name": "Favonius ultramarinus"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "넓은띠녹색부전나비",
+      "scientific_name": "Favonius cognatus"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "산녹색부전나비",
+      "scientific_name": "Favonius taxila"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "검정녹색부전나비",
+      "scientific_name": "Favonius yuasai"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "은날개녹색부전나비",
+      "scientific_name": "Favonius saphirinus"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "민꼬리까마귀부전나비",
+      "scientific_name": "Satyrium phyllodendri"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "벚나무까마귀부전나비",
+      "scientific_name": "Satyrium pruni"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "꼬마까마귀부전나비",
+      "scientific_name": "Satyrium prunoides"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "참까마귀부전나비",
+      "scientific_name": "Satyrium eximia"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "북방까마귀부전나비",
+      "scientific_name": "Satyrium spini"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "까마귀부전나비",
+      "scientific_name": "Satyrium w-album"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "범부전나비",
+      "scientific_name": "Rapala caerulea"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "쇳빛부전나비",
+      "scientific_name": "Ahlbergia ferrea"
+    },
+    {
+      "family": "부전나비과",
+      "korean_name": "북방쇳빛부전나비",
+      "scientific_name": "Ahlbergia leei"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "뿔나비",
+      "scientific_name": "Libythea celtis"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "별선두리왕나비",
+      "scientific_name": "Danaus genutia"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "끝검은왕나비",
+      "scientific_name": "Danaus chrysippus"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "왕나비",
+      "scientific_name": "Parantica sita"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "대만왕나비",
+      "scientific_name": "Parantica swinhoei"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "푸른줄까마귀왕나비",
+      "scientific_name": "Euploea eunice"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "큰은점선표범나비",
+      "scientific_name": "Clossiana oscarus"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "산꼬마표범나비",
+      "scientific_name": "Boloria thore"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "작은은점선표범나비",
+      "scientific_name": "Clossiana perryi"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "큰표범나비",
+      "scientific_name": "Brenthis daphne"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "작은표범나비",
+      "scientific_name": "Brenthis ino"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "암끝검은표범나비",
+      "scientific_name": "Argyreus hyperbius"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "은줄표범나비",
+      "scientific_name": "Argynnis paphia"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "구름표범나비",
+      "scientific_name": "Argynnis anadyomene"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "암검은표범나비",
+      "scientific_name": "Argynnis sagana"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "흰줄표범나비",
+      "scientific_name": "Argynnis laodice"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "큰흰줄표범나비",
+      "scientific_name": "Argynnis ruslana"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "중국은줄표범나비",
+      "scientific_name": "Argynnis childreni"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "산은줄표범나비",
+      "scientific_name": "Argynnis zenobia"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "은점표범나비",
+      "scientific_name": "Fabriciana niobe"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "긴은점표범나비",
+      "scientific_name": "Fabriciana vorax"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "왕은점표범나비",
+      "scientific_name": "Fabriciana nerippe"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "풀표범나비",
+      "scientific_name": "Speyeria aglaja"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "줄나비",
+      "scientific_name": "Limenitis camilla"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "제이줄나비",
+      "scientific_name": "Limenitis doerriesi"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "제일줄나비",
+      "scientific_name": "Limenitis helmanni"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "제삼줄나비",
+      "scientific_name": "Limenitis homeyeri"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "굵은줄나비",
+      "scientific_name": "Limenitis sydyi"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "참줄나비사촌",
+      "scientific_name": "Limenitis amphyssa"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "참줄나비",
+      "scientific_name": "Limenitis moltrechti"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "왕줄나비",
+      "scientific_name": "Limenitis populi"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "홍줄나비",
+      "scientific_name": "Chalinga pratti"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "애기세줄나비",
+      "scientific_name": "Neptis sappho"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "세줄나비",
+      "scientific_name": "Neptis philyra"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "높은산세줄나비",
+      "scientific_name": "Neptis speyeri"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "참세줄나비",
+      "scientific_name": "Neptis philyroides"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "두줄나비",
+      "scientific_name": "Neptis rivularis"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "별박이세줄나비",
+      "scientific_name": "Neptis pryeri"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "개마별박이세줄나비",
+      "scientific_name": "Neptis andetria"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "왕세줄나비",
+      "scientific_name": "Neptis alwina"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "황세줄나비",
+      "scientific_name": "Neptis thisbe"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "북방황세줄나비",
+      "scientific_name": "Neptis tshetverikovi"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "산황세줄나비",
+      "scientific_name": "Neptis ilos"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "어리세줄나비",
+      "scientific_name": "Neptis raddei"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "오색나비",
+      "scientific_name": "Apatura ilia"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "황오색나비",
+      "scientific_name": "Apatura metis"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "번개오색나비",
+      "scientific_name": "Apatura iris"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "수노랑나비",
+      "scientific_name": "Chitoria ulupi"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "밤오색나비",
+      "scientific_name": "Mimathyma nycteis"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "은판나비",
+      "scientific_name": "Mimathyma schrenckii"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "유리창나비",
+      "scientific_name": "Dilipa fenestra"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "홍점알락나비",
+      "scientific_name": "Hestina assimilis"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "흑백알락나비",
+      "scientific_name": "Hestina persimilis"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "왕오색나비",
+      "scientific_name": "Sasakia charonda"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "대왕나비",
+      "scientific_name": "Sephisa princeps"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "돌담무늬나비",
+      "scientific_name": "Cyrestis thyodamas"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "먹그림나비",
+      "scientific_name": "Dichorragia nesimachus"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "금빛어리표범나비",
+      "scientific_name": "Euphydryas sibirica"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "암어리표범나비",
+      "scientific_name": "Melitaea scotosia"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "담색어리표범나비",
+      "scientific_name": "Melitaea protomedia"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "봄어리표범나비",
+      "scientific_name": "Melitaea britomartis"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "여름어리표범나비",
+      "scientific_name": "Mellicta ambigua"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "북방거꾸로여덟팔나비",
+      "scientific_name": "Araschnia levana"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "거꾸로여덟팔나비",
+      "scientific_name": "Araschnia burejana"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "네발나비",
+      "scientific_name": "Polygonia c-aureum"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "산네발나비",
+      "scientific_name": "Polygonia c-album"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "갈구리신선나비",
+      "scientific_name": "Nymphalis vaualbum"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "청띠신선나비",
+      "scientific_name": "Kaniska canace"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "공작나비",
+      "scientific_name": "Inachis io"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "쐐기풀나비",
+      "scientific_name": "Aglais urticae"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "작은멋쟁이나비",
+      "scientific_name": "Vanessa cardui"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "큰멋쟁이나비",
+      "scientific_name": "Vanessa indica"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "남방공작나비",
+      "scientific_name": "Junonia almana"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "암붉은오색나비",
+      "scientific_name": "Hypolimnas misippus"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "남방남색공작나비",
+      "scientific_name": "Junonia orithya"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "남방오색나비",
+      "scientific_name": "Hypolimnas bolina"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "애물결나비",
+      "scientific_name": "Ypthima argus"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "물결나비",
+      "scientific_name": "Ypthima multistriata"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "석물결나비",
+      "scientific_name": "Ypthima motschulskyi"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "외눈이지옥나비",
+      "scientific_name": "Erebia cyclopius"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "외눈이지옥사촌나비",
+      "scientific_name": "Erebia wanga"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "굴뚝나비",
+      "scientific_name": "Minois dryas"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "산굴뚝나비",
+      "scientific_name": "Hipparchia autonoe"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "참산뱀눈나비",
+      "scientific_name": "Oeneis mongolica"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "함경산뱀눈나비",
+      "scientific_name": "Oeneis urda"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "시골처녀나비",
+      "scientific_name": "Coenonympha amaryllis"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "도시처녀나비",
+      "scientific_name": "Coenonympha hero"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "봄처녀나비",
+      "scientific_name": "Coenonympha oedippus"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "가락지나비",
+      "scientific_name": "Aphantopus hyperantus"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "흰뱀눈나비",
+      "scientific_name": "Melanargia halimede"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "조흰뱀눈나비",
+      "scientific_name": "Melanargia epimede"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "눈많은그늘나비",
+      "scientific_name": "Lopinga achine"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "뱀눈그늘나비",
+      "scientific_name": "Lasiommata deidamia"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "알락그늘나비",
+      "scientific_name": "Kirinia epimenides"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "황알락그늘나비",
+      "scientific_name": "Kirinia fentoni"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "왕그늘나비",
+      "scientific_name": "Ninguta schrenckii"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "먹그늘나비붙이",
+      "scientific_name": "Lethe marginalis"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "먹그늘나비",
+      "scientific_name": "Lethe diana"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "부처사촌나비",
+      "scientific_name": "Mycalesis francisca"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "부처나비",
+      "scientific_name": "Mycalesis gotama"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "검은눈그물나비",
+      "scientific_name": "Neope muirheadii"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "먹나비",
+      "scientific_name": "Melanitis leda"
+    },
+    {
+      "family": "네발나비과",
+      "korean_name": "큰먹나비",
+      "scientific_name": "Melanitis phedima"
+    },
+    {
+      "family": "팔랑나비과",
+      "korean_name": "독수리팔랑나비",
+      "scientific_name": "Bibasis aquilina"
+    },
+    {
+      "family": "팔랑나비과",
+      "korean_name": "큰수리팔랑나비",
+      "scientific_name": "Bibasis striata"
+    },
+    {
+      "family": "팔랑나비과",
+      "korean_name": "푸른큰수리팔랑나비",
+      "scientific_name": "Choaspes benjaminii"
+    },
+    {
+      "family": "팔랑나비과",
+      "korean_name": "왕팔랑나비",
+      "scientific_name": "Lobocla bifasciata"
+    },
+    {
+      "family": "팔랑나비과",
+      "korean_name": "대왕팔랑나비",
+      "scientific_name": "Satarupa nymphalis"
+    },
+    {
+      "family": "팔랑나비과",
+      "korean_name": "왕자팔랑나비",
+      "scientific_name": "Daimio tethys"
+    },
+    {
+      "family": "팔랑나비과",
+      "korean_name": "멧팔랑나비",
+      "scientific_name": "Erynnis montanus"
+    },
+    {
+      "family": "팔랑나비과",
+      "korean_name": "꼬마멧팔랑나비",
+      "scientific_name": "Erynnis popoviana"
+    },
+    {
+      "family": "팔랑나비과",
+      "korean_name": "흰점팔랑나비",
+      "scientific_name": "Pyrgus maculatus"
+    },
+    {
+      "family": "팔랑나비과",
+      "korean_name": "꼬마흰점팔랑나비",
+      "scientific_name": "Pyrgus malvae"
+    },
+    {
+      "family": "팔랑나비과",
+      "korean_name": "왕흰점팔랑나비",
+      "scientific_name": "Syrichtus gigas"
+    },
+    {
+      "family": "팔랑나비과",
+      "korean_name": "은줄팔랑나비",
+      "scientific_name": "Leptalina unicolor"
+    },
+    {
+      "family": "팔랑나비과",
+      "korean_name": "참알락팔랑나비",
+      "scientific_name": "Carterocephalus dieckmanni"
+    },
+    {
+      "family": "팔랑나비과",
+      "korean_name": "수풀알락팔랑나비",
+      "scientific_name": "Carterocephalus silvicola"
+    },
+    {
+      "family": "팔랑나비과",
+      "korean_name": "돈무늬팔랑나비",
+      "scientific_name": "Heteropterus morpheus"
+    },
+    {
+      "family": "팔랑나비과",
+      "korean_name": "지리산팔랑나비",
+      "scientific_name": "Isoteinon lamprospilus"
+    },
+    {
+      "family": "팔랑나비과",
+      "korean_name": "파리팔랑나비",
+      "scientific_name": "Aeromachus inachus"
+    },
+    {
+      "family": "팔랑나비과",
+      "korean_name": "줄꼬마팔랑나비",
+      "scientific_name": "Thymelicus leonina"
+    },
+    {
+      "family": "팔랑나비과",
+      "korean_name": "수풀꼬마팔랑나비",
+      "scientific_name": "Thymelicus sylvatica"
+    },
+    {
+      "family": "팔랑나비과",
+      "korean_name": "산수풀떠들썩팔랑나비",
+      "scientific_name": "Ochlodes similis"
+    },
+    {
+      "family": "팔랑나비과",
+      "korean_name": "수풀떠들썩팔랑나비",
+      "scientific_name": "Ochlodes venatus"
+    },
+    {
+      "family": "팔랑나비과",
+      "korean_name": "검은테떠들썩팔랑나비",
+      "scientific_name": "Ochlodes ochraceus"
+    },
+    {
+      "family": "팔랑나비과",
+      "korean_name": "유리창떠들썩팔랑나비",
+      "scientific_name": "Ochlodes subhyalinus"
+    },
+    {
+      "family": "팔랑나비과",
+      "korean_name": "꽃팔랑나비",
+      "scientific_name": "Hesperia florinda"
+    },
+    {
+      "family": "팔랑나비과",
+      "korean_name": "황알락팔랑나비",
+      "scientific_name": "Potanthus flava"
+    },
+    {
+      "family": "팔랑나비과",
+      "korean_name": "큰줄점팔랑나비",
+      "scientific_name": "Zinaida zina"
+    },
+    {
+      "family": "팔랑나비과",
+      "korean_name": "산줄점팔랑나비",
+      "scientific_name": "Pelopidas jansonis"
+    },
+    {
+      "family": "팔랑나비과",
+      "korean_name": "제주꼬마팔랑나비",
+      "scientific_name": "Pelopidas mathias"
+    },
+    {
+      "family": "팔랑나비과",
+      "korean_name": "흰줄점팔랑나비",
+      "scientific_name": "Pelopidas sinensis"
+    },
+    {
+      "family": "팔랑나비과",
+      "korean_name": "줄점팔랑나비",
+      "scientific_name": "Parnara guttata"
+    }
+  ],
+  "meta": {
+    "title": "한국의 나비 목록 - Free Download",
+    "description": "한국에 서식하는 나비의 목록으로, 과, 한국어 이름, 학명을 담고 있다. Contains 226 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "한국의 나비 목록 | ListBase",
+    "seo_description": "Download 한국의 나비 목록 — 226 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 226 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EC%9D%98_%EB%82%98%EB%B9%84"
+    ]
+  }
+}
