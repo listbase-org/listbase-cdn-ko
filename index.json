@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-25T02:25:01.800Z",
-  "total_datasets": 668,
-  "total_records": 467952,
+  "generated": "2026-12-28T02:33:15.552Z",
+  "total_datasets": 669,
+  "total_records": 467980,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 18
+      "dataset_count": 19
     },
     {
       "id": "food",
@@ -4118,6 +4118,33 @@
         "xlsx": {
           "name": "ko-daehanminguk-won-juhwa_KO.xlsx",
           "size": 7886
+        }
+      }
+    },
+    {
+      "id": "ko-ganpyeongyeolje-seobiseu",
+      "name": "대한민국의 모바일 간편결제 서비스 목록",
+      "category": "finance",
+      "record_count": 28,
+      "columns": [
+        "gubun",
+        "service",
+        "hoesa",
+        "chaeneol",
+        "chulsi",
+        "bigo"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 6871,
+      "files": {
+        "csv": {
+          "name": "ko-ganpyeongyeolje-seobiseu_KO.csv",
+          "size": 2057
+        },
+        "xlsx": {
+          "name": "ko-ganpyeongyeolje-seobiseu_KO.xlsx",
+          "size": 7980
         }
       }
     },

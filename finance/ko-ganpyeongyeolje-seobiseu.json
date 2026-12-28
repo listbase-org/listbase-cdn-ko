@@ -1,0 +1,280 @@
+{
+  "id": "ko-ganpyeongyeolje-seobiseu",
+  "name": "대한민국의 모바일 간편결제 서비스 목록",
+  "title": "대한민국의 모바일 간편결제 서비스 목록",
+  "description": "대한민국의 모바일 간편결제 서비스를 구분, 서비스명, 회사, 채널, 출시 시기와 비고로 정리한 목록.",
+  "category": "finance",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 28,
+  "columns": [
+    {
+      "key": "gubun",
+      "label": "Gubun",
+      "type": "string"
+    },
+    {
+      "key": "service",
+      "label": "Service",
+      "type": "string"
+    },
+    {
+      "key": "hoesa",
+      "label": "Hoesa",
+      "type": "string"
+    },
+    {
+      "key": "chaeneol",
+      "label": "Chaeneol",
+      "type": "string"
+    },
+    {
+      "key": "chulsi",
+      "label": "Chulsi",
+      "type": "string"
+    },
+    {
+      "key": "bigo",
+      "label": "Bigo",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "gubun": "플랫폼사",
+      "service": "토스페이",
+      "hoesa": "토스(비바리퍼블리카)",
+      "chaeneol": "온라인",
+      "chulsi": "",
+      "bigo": ""
+    },
+    {
+      "gubun": "유통사",
+      "service": "SSG Pay",
+      "hoesa": "신세계",
+      "chaeneol": "온라인/오프라인",
+      "chulsi": "",
+      "bigo": ""
+    },
+    {
+      "gubun": "유통사",
+      "service": "L페이",
+      "hoesa": "롯데",
+      "chaeneol": "온라인/오프라인",
+      "chulsi": "",
+      "bigo": ""
+    },
+    {
+      "gubun": "유통사",
+      "service": "H월렛",
+      "hoesa": "현대백화점",
+      "chaeneol": "온라인/오프라인",
+      "chulsi": "",
+      "bigo": ""
+    },
+    {
+      "gubun": "유통사",
+      "service": "11페이",
+      "hoesa": "SK플래닛",
+      "chaeneol": "온라인/오프라인",
+      "chulsi": "2015년 4월",
+      "bigo": ""
+    },
+    {
+      "gubun": "유통사",
+      "service": "티몬페이",
+      "hoesa": "티켓몬스터",
+      "chaeneol": "온라인",
+      "chulsi": "",
+      "bigo": ""
+    },
+    {
+      "gubun": "유통사",
+      "service": "스마일페이",
+      "hoesa": "옥션 / G마켓",
+      "chaeneol": "온라인",
+      "chulsi": "",
+      "bigo": ""
+    },
+    {
+      "gubun": "유통사",
+      "service": "로켓페이",
+      "hoesa": "쿠팡",
+      "chaeneol": "온라인",
+      "chulsi": "",
+      "bigo": ""
+    },
+    {
+      "gubun": "제조사",
+      "service": "삼성페이",
+      "hoesa": "삼성전자",
+      "chaeneol": "온라인/오프라인",
+      "chulsi": "2015년 9월",
+      "bigo": ""
+    },
+    {
+      "gubun": "제조사",
+      "service": "삼성페이 미니",
+      "hoesa": "삼성전자",
+      "chaeneol": "온라인",
+      "chulsi": "",
+      "bigo": ""
+    },
+    {
+      "gubun": "제조사",
+      "service": "LG페이",
+      "hoesa": "LG전자",
+      "chaeneol": "온라인/오프라인",
+      "chulsi": "",
+      "bigo": ""
+    },
+    {
+      "gubun": "통신사",
+      "service": "T페이",
+      "hoesa": "SK텔레콤",
+      "chaeneol": "온라인/오프라인",
+      "chulsi": "",
+      "bigo": ""
+    },
+    {
+      "gubun": "통신사",
+      "service": "클립카드",
+      "hoesa": "KT",
+      "chaeneol": "오프라인",
+      "chulsi": "2017년 6월",
+      "bigo": "카드형태 기기"
+    },
+    {
+      "gubun": "PG사",
+      "service": "PAYCO",
+      "hoesa": "NHN페이코",
+      "chaeneol": "온라인/오프라인",
+      "chulsi": "",
+      "bigo": ""
+    },
+    {
+      "gubun": "PG사",
+      "service": "케이페이",
+      "hoesa": "KG이니시스",
+      "chaeneol": "온라인/오프라인",
+      "chulsi": "",
+      "bigo": ""
+    },
+    {
+      "gubun": "PG사",
+      "service": "페이나우",
+      "hoesa": "LG유플러스",
+      "chaeneol": "온라인/오프라인",
+      "chulsi": "",
+      "bigo": ""
+    },
+    {
+      "gubun": "PG사",
+      "service": "페이나우터치",
+      "hoesa": "LG유플러스",
+      "chaeneol": "오프라인",
+      "chulsi": "",
+      "bigo": ""
+    },
+    {
+      "gubun": "PG사",
+      "service": "페이앱",
+      "hoesa": "유디아이디",
+      "chaeneol": "온라인/오프라인",
+      "chulsi": "2012년 2월",
+      "bigo": ""
+    },
+    {
+      "gubun": "플랫폼사",
+      "service": "카카오페이",
+      "hoesa": "카카오",
+      "chaeneol": "온라인",
+      "chulsi": "2014년 9월",
+      "bigo": ""
+    },
+    {
+      "gubun": "플랫폼사",
+      "service": "라인페이",
+      "hoesa": "라인",
+      "chaeneol": "온라인",
+      "chulsi": "",
+      "bigo": ""
+    },
+    {
+      "gubun": "플랫폼사",
+      "service": "네이버 페이",
+      "hoesa": "네이버",
+      "chaeneol": "온라인",
+      "chulsi": "2015년 6월",
+      "bigo": ""
+    },
+    {
+      "gubun": "금융권",
+      "service": "국민앱카드",
+      "hoesa": "국민카드",
+      "chaeneol": "온라인/오프라인",
+      "chulsi": "",
+      "bigo": ""
+    },
+    {
+      "gubun": "금융권",
+      "service": "농협앱카드",
+      "hoesa": "농협은행",
+      "chaeneol": "온라인/오프라인",
+      "chulsi": "",
+      "bigo": ""
+    },
+    {
+      "gubun": "금융권",
+      "service": "롯데앱카드",
+      "hoesa": "롯데카드",
+      "chaeneol": "온라인/오프라인",
+      "chulsi": "",
+      "bigo": ""
+    },
+    {
+      "gubun": "금융권",
+      "service": "삼성앱카드",
+      "hoesa": "삼성카드",
+      "chaeneol": "온라인/오프라인",
+      "chulsi": "",
+      "bigo": ""
+    },
+    {
+      "gubun": "금융권",
+      "service": "신한앱카드",
+      "hoesa": "신한카드",
+      "chaeneol": "온라인/오프라인",
+      "chulsi": "",
+      "bigo": ""
+    },
+    {
+      "gubun": "금융권",
+      "service": "하나앱카드",
+      "hoesa": "하나카드",
+      "chaeneol": "온라인/오프라인",
+      "chulsi": "",
+      "bigo": ""
+    },
+    {
+      "gubun": "금융권",
+      "service": "현대앱카드",
+      "hoesa": "현대카드",
+      "chaeneol": "온라인/오프라인",
+      "chulsi": "",
+      "bigo": ""
+    }
+  ],
+  "meta": {
+    "title": "대한민국의 모바일 간편결제 서비스 목록 - Free Download",
+    "description": "대한민국의 모바일 간편결제 서비스를 구분, 서비스명, 회사, 채널, 출시 시기와 비고로 정리한 목록. Contains 28 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "대한민국의 모바일 간편결제 서비스 목록 | ListBase",
+    "seo_description": "Download 대한민국의 모바일 간편결제 서비스 목록 — 28 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 28 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
