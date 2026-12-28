@@ -1,0 +1,1114 @@
+{
+  "id": "ko-japji-mongnok",
+  "name": "대한민국의 잡지 목록",
+  "title": "대한민국의 잡지 목록",
+  "description": "대한민국에서 발간되는 잡지와 폐간·휴간된 잡지를 분야별로 정리한 목록: 창간년도, 발행사, 발행 형태와 비고.",
+  "category": "entertainment",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 117,
+  "columns": [
+    {
+      "key": "bunryu",
+      "label": "Bunryu",
+      "type": "string"
+    },
+    {
+      "key": "japji_ireum",
+      "label": "Japji Ireum",
+      "type": "string"
+    },
+    {
+      "key": "changgannyeondo",
+      "label": "Changgannyeondo",
+      "type": "string"
+    },
+    {
+      "key": "pyegan_nyeondo",
+      "label": "Pyegan Nyeondo",
+      "type": "string"
+    },
+    {
+      "key": "balhaengsa",
+      "label": "Balhaengsa",
+      "type": "string"
+    },
+    {
+      "key": "balhaeng_hyeongtae",
+      "label": "Balhaeng Hyeongtae",
+      "type": "string"
+    },
+    {
+      "key": "bigo",
+      "label": "Bigo",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "bunryu": "현재 발간되는 잡지 > 여성·생활",
+      "japji_ireum": "여성조선",
+      "changgannyeondo": "2000년 5월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "조선뉴스프레스",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": "가정조선, FEEL의 후신"
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 여성·생활",
+      "japji_ireum": "여성동아",
+      "changgannyeondo": "1967년 11월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "동아일보",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 여성·생활",
+      "japji_ireum": "퀸",
+      "changgannyeondo": "1990년 7월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "매거진 플러스",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 여성·생활",
+      "japji_ireum": "우먼센스",
+      "changgannyeondo": "1988년 8월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "서울문화사",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 여성·생활",
+      "japji_ireum": "리빙센스",
+      "changgannyeondo": "1990년 8월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "서울문화사",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 여성·생활",
+      "japji_ireum": "주부생활",
+      "changgannyeondo": "1965년 4월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "더북컴퍼니",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 여성·생활",
+      "japji_ireum": "행복이 가득한 집",
+      "changgannyeondo": "1987년 9월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "디자인하우스",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 여성·생활",
+      "japji_ireum": "메종",
+      "changgannyeondo": "1994년 11월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "MCK",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 여성·생활",
+      "japji_ireum": "까사리빙",
+      "changgannyeondo": "2000년 4월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "시공사",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 여성·생활",
+      "japji_ireum": "피앤피에이전시 매거진",
+      "changgannyeondo": "2024년 4월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "피앤피에이전시",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 남성·패션",
+      "japji_ireum": "쎄씨",
+      "changgannyeondo": "1994년 10월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "J contentree M&B",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 남성·패션",
+      "japji_ireum": "인스타일",
+      "changgannyeondo": "2003년 3월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "J contentree M&B",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 남성·패션",
+      "japji_ireum": "엘르",
+      "changgannyeondo": "1992년 11월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "J contentree M&B",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 남성·패션",
+      "japji_ireum": "코스모폴리탄",
+      "changgannyeondo": "2000년 9월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "J contentree M&B",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 남성·패션",
+      "japji_ireum": "보그 (잡지)",
+      "changgannyeondo": "1996년 8월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "두산매거진",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 남성·패션",
+      "japji_ireum": "GQ (잡지)",
+      "changgannyeondo": "2001년 3월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "두산매거진",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 남성·패션",
+      "japji_ireum": "얼루어 코리아",
+      "changgannyeondo": "2003년 8월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "두산매거진",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 남성·패션",
+      "japji_ireum": "W (잡지)",
+      "changgannyeondo": "2005년 3월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "두산매거진",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 남성·패션",
+      "japji_ireum": "GQ 스타일",
+      "changgannyeondo": "2012년 9월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "두산매거진",
+      "balhaeng_hyeongtae": "계간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 남성·패션",
+      "japji_ireum": "싱글즈 (잡지)",
+      "changgannyeondo": "2004년 9월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "더북컴패니",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 남성·패션",
+      "japji_ireum": "마리끌레르",
+      "changgannyeondo": "1993년 3월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "MCK",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 남성·패션",
+      "japji_ireum": "뷰티쁠",
+      "changgannyeondo": "2011년 3월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "더북컴패니",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 남성·패션",
+      "japji_ireum": "Geek",
+      "changgannyeondo": "2012년 9월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "더북컴패니",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 남성·패션",
+      "japji_ireum": "마리 끌레르 2 액세서리",
+      "changgannyeondo": "2012년 4월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "더북컴패니",
+      "balhaeng_hyeongtae": "계간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 남성·패션",
+      "japji_ireum": "에스콰이어 (잡지)",
+      "changgannyeondo": "1996년 7월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "가야미디어",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 남성·패션",
+      "japji_ireum": "하퍼스 바자",
+      "changgannyeondo": "1996년 7월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "가야미디어",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 남성·패션",
+      "japji_ireum": "아레나 옴므 플러스",
+      "changgannyeondo": "2006년 3월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "서울문화사",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 남성·패션",
+      "japji_ireum": "나일론 (잡지)",
+      "changgannyeondo": "2008년 9월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "서울문화사",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 남성·패션",
+      "japji_ireum": "그라치아 코리아",
+      "changgannyeondo": "2013년 2월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "서울문화사",
+      "balhaeng_hyeongtae": "격주간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 남성·패션",
+      "japji_ireum": "맨즈 헬스",
+      "changgannyeondo": "2006년 3월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "디자인하우스",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 남성·패션",
+      "japji_ireum": "더 셀러브리티",
+      "changgannyeondo": "2013년 11월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "디자인하우스, SM 엔터테인먼트",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 남성·패션",
+      "japji_ireum": "퍼스트룩",
+      "changgannyeondo": "2011년 7월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "CJ E&M",
+      "balhaeng_hyeongtae": "격주간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 남성·패션",
+      "japji_ireum": "맥심 (잡지)",
+      "changgannyeondo": "2002년 11월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "와이 미디어",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 남성·패션",
+      "japji_ireum": "로피시엘 옴므",
+      "changgannyeondo": "2011년 8월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "머니투데이",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 남성·패션",
+      "japji_ireum": "레옹 (잡지)",
+      "changgannyeondo": "2012년 3월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "머니투데이",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 남성·패션",
+      "japji_ireum": "뷰티클럽",
+      "changgannyeondo": "2004년 3월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "뷰티클럽",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 남성·패션",
+      "japji_ireum": "패션비즈",
+      "changgannyeondo": "2000년 4월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "섬유저널",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 남성·패션",
+      "japji_ireum": "패션지오",
+      "changgannyeondo": "2000년 6월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "패션지오",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 쇼핑",
+      "japji_ireum": "HEREN",
+      "changgannyeondo": "2006년 10월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "J contentree M&B",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 쇼핑",
+      "japji_ireum": "럭셔리",
+      "changgannyeondo": "2001년 3월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "디자인하우스",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 쇼핑",
+      "japji_ireum": "신세계 스타일",
+      "changgannyeondo": "2006년 3월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "신세계백화점",
+      "balhaeng_hyeongtae": "격월간",
+      "bigo": "신세계백화점 VIP 고객을 위한 잡지로 신세계 브랜드 계열사가 속해있는 전 지점에서만 볼 수 있다."
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 쇼핑",
+      "japji_ireum": "에비뉴엘",
+      "changgannyeondo": "2005년 2월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "더북컴패니",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": "롯데백화점 VIP 고객을 위한 잡지로 롯데 브랜드 계열사가 속해있는 전 지점과 전국 서점에서 볼 수 있다."
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 쇼핑",
+      "japji_ireum": "스타일 H",
+      "changgannyeondo": "2005년 2월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "디자인하우스",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": "현대백화점 VIP 고객을 위한 잡지로 현대 백화점 전 지점에서만 볼 수 있다."
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 쇼핑",
+      "japji_ireum": "더 갤러리아",
+      "changgannyeondo": "2005년 2월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "두산매거진",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": "갤러리아백화점 VIP 고객을 위한 잡지로 갤러리아 백화점 전 지점에서만 볼 수 있다."
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 쇼핑",
+      "japji_ireum": "네이버 (잡지)",
+      "changgannyeondo": "1996년 3월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "가야미디어",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 쇼핑",
+      "japji_ireum": "노블레스 (잡지)",
+      "changgannyeondo": "1990년 9월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "노블레스 미디어 인터내셔날",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 쇼핑",
+      "japji_ireum": "뮤인",
+      "changgannyeondo": "2007년 10월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "WE 미디어",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 쇼핑",
+      "japji_ireum": "크로노스 (잡지)",
+      "changgannyeondo": "2009년 3월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "시공사",
+      "balhaeng_hyeongtae": "격월간",
+      "bigo": "시계 전문 잡지"
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 쇼핑",
+      "japji_ireum": "레뷰 데 몽트르",
+      "changgannyeondo": "2014년 2월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "머니투데이",
+      "balhaeng_hyeongtae": "격월간",
+      "bigo": "시계 전문 잡지"
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 웨딩",
+      "japji_ireum": "마이웨딩",
+      "changgannyeondo": "1993년 8월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "디자인하우스",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 웨딩",
+      "japji_ireum": "인스타일 웨딩",
+      "changgannyeondo": "2014년 1월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "J contentree M&B",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 웨딩",
+      "japji_ireum": "엘르 브라이드",
+      "changgannyeondo": "2014년 11월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "허스트중앙",
+      "balhaeng_hyeongtae": "계간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 웨딩",
+      "japji_ireum": "싱글즈 웨딩",
+      "changgannyeondo": "2013년 3월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "더북컴패니",
+      "balhaeng_hyeongtae": "계간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 웨딩",
+      "japji_ireum": "마리끌레르 웨딩",
+      "changgannyeondo": "2013년 9월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "MCK",
+      "balhaeng_hyeongtae": "계간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 시사·경제",
+      "japji_ireum": "주간조선",
+      "changgannyeondo": "1968년 10월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "조선뉴스프레스",
+      "balhaeng_hyeongtae": "주간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 시사·경제",
+      "japji_ireum": "월간조선",
+      "changgannyeondo": "1980년 4월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "조선뉴스프레스",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 시사·경제",
+      "japji_ireum": "주간동아",
+      "changgannyeondo": "1995년 9월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "동아일보",
+      "balhaeng_hyeongtae": "주간",
+      "bigo": "1995년 9월: NEWS+ 전신"
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 시사·경제",
+      "japji_ireum": "신동아",
+      "changgannyeondo": "1931년 11월 창간, ( 1964년 9월 복간)",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "동아일보",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 시사·경제",
+      "japji_ireum": "뉴스위크 한국판",
+      "changgannyeondo": "1991년 10월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "중앙일보 시사미디어",
+      "balhaeng_hyeongtae": "주간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 시사·경제",
+      "japji_ireum": "월간중앙",
+      "changgannyeondo": "1968년 4월 창간, ( 1999년 2월 복간)",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "중앙일보 시사미디어",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": "1995년 4월: WIN으로 변경"
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 시사·경제",
+      "japji_ireum": "주간경향",
+      "changgannyeondo": "1968년 11월 창간, ( 2008년 9월 복간)",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "경향신문",
+      "balhaeng_hyeongtae": "주간",
+      "bigo": "1992년 6월: 뉴스메이커로 변경"
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 시사·경제",
+      "japji_ireum": "한겨레21",
+      "changgannyeondo": "1994년 3월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "한겨레신문",
+      "balhaeng_hyeongtae": "주간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 시사·경제",
+      "japji_ireum": "시사저널",
+      "changgannyeondo": "1989년 10월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "시사저널",
+      "balhaeng_hyeongtae": "주간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 시사·경제",
+      "japji_ireum": "시사IN",
+      "changgannyeondo": "2007년 9월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "참언론",
+      "balhaeng_hyeongtae": "주간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 시사·경제",
+      "japji_ireum": "인물과 사상",
+      "changgannyeondo": "1998년 5월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "인물과 사상사",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 시사·경제",
+      "japji_ireum": "녹색평론",
+      "changgannyeondo": "1991년 5월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "녹색평론사",
+      "balhaeng_hyeongtae": "격월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 시사·경제",
+      "japji_ireum": "르몽드 디플로마티크 한국판",
+      "changgannyeondo": "2008년 10월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "르몽드코리아",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 시사·경제",
+      "japji_ireum": "이코노미 조선",
+      "changgannyeondo": "2004년 11월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "조선뉴스프레스",
+      "balhaeng_hyeongtae": "주간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 시사·경제",
+      "japji_ireum": "동아 비즈니스 리뷰",
+      "changgannyeondo": "2008년 1월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "동아일보사",
+      "balhaeng_hyeongtae": "격주간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 시사·경제",
+      "japji_ireum": "하버드 비즈니스 리뷰",
+      "changgannyeondo": "2014년 3월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "동아일보",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 시사·경제",
+      "japji_ireum": "이코노미스트",
+      "changgannyeondo": "1976년 1월 창간, ( 1984년 1월 복간)",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "중앙일보 시사미디어",
+      "balhaeng_hyeongtae": "주간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 시사·경제",
+      "japji_ireum": "포브스 코리아",
+      "changgannyeondo": "2003년 3월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "중앙일보 시사미디어",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 시사·경제",
+      "japji_ireum": "포춘 코리아",
+      "changgannyeondo": "2009년 4월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "HMG 퍼블리싱",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 시사·경제",
+      "japji_ireum": "이코노미 인사이트",
+      "changgannyeondo": "2010년 5월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "한겨레신문",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 시사·경제",
+      "japji_ireum": "매경이코노미",
+      "changgannyeondo": "1984년 1월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "매일경제신문",
+      "balhaeng_hyeongtae": "주간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 시사·경제",
+      "japji_ireum": "LUXMEN",
+      "changgannyeondo": "2010년 10월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "매일경제신문",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 시사·경제",
+      "japji_ireum": "한경비즈니스",
+      "changgannyeondo": "1995년 12월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "한국경제매거진",
+      "balhaeng_hyeongtae": "주간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 시사·경제",
+      "japji_ireum": "더스쿠프",
+      "changgannyeondo": "2012년 7월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "더스쿠프",
+      "balhaeng_hyeongtae": "주간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 시사·경제",
+      "japji_ireum": "머니 (잡지)",
+      "changgannyeondo": "2005년 6월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "한국경제매거진",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 시사·경제",
+      "japji_ireum": "캠퍼스 잡 & 조이",
+      "changgannyeondo": "2010년 5월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "한국경제매거진",
+      "balhaeng_hyeongtae": "주간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 시사·경제",
+      "japji_ireum": "1318 잡 & 조이",
+      "changgannyeondo": "2013년 5월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "한국경제매거진",
+      "balhaeng_hyeongtae": "주간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 시사·경제",
+      "japji_ireum": "리크루트 (잡지)",
+      "changgannyeondo": "2002년 9월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "한경리크루트",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 시사·경제",
+      "japji_ireum": "머니위크",
+      "changgannyeondo": "2007년 10월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "머니투데이",
+      "balhaeng_hyeongtae": "주간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 시사·경제",
+      "japji_ireum": "마이더스",
+      "changgannyeondo": "2004년 3월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "연합뉴스",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 시사·경제",
+      "japji_ireum": "이코노믹리뷰",
+      "changgannyeondo": "2000년 4월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "이코노믹 리뷰",
+      "balhaeng_hyeongtae": "주간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 문화",
+      "japji_ireum": "객석",
+      "changgannyeondo": "1984년 3월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "객석컴패니",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 문화",
+      "japji_ireum": "City life",
+      "changgannyeondo": "1990년 6월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "매일경제신문",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 문화",
+      "japji_ireum": "연합 이매진",
+      "changgannyeondo": "2010년 3월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "연합뉴스",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 문화",
+      "japji_ireum": "월간 토마토",
+      "changgannyeondo": "2007년 5월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "월간토마토",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 문화",
+      "japji_ireum": "씨네21",
+      "changgannyeondo": "1995년 4월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "씨네21",
+      "balhaeng_hyeongtae": "주간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 문화",
+      "japji_ireum": "매거진 M",
+      "changgannyeondo": "2013년 1월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "중앙일보",
+      "balhaeng_hyeongtae": "주간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 문화",
+      "japji_ireum": "캠퍼스 씨네21",
+      "changgannyeondo": "2014년 4월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "씨네21",
+      "balhaeng_hyeongtae": "주간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 문화",
+      "japji_ireum": "맥스무비 매거진",
+      "changgannyeondo": "2013년 10월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "케이앤그룹",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 스포츠·레저",
+      "japji_ireum": "골프 다이제스트",
+      "changgannyeondo": "1998년 9월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "골프 다이제스트",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 스포츠·레저",
+      "japji_ireum": "서울경제 골프매거진",
+      "changgannyeondo": "1999년 10월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "HMG 퍼블리싱",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 스포츠·레저",
+      "japji_ireum": "GOLF FOR WOMEN",
+      "changgannyeondo": "2002년 3월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "매일경제신문",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 자동차",
+      "japji_ireum": "자동차생활",
+      "changgannyeondo": "1984년 1월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "자동차 생활",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 자동차",
+      "japji_ireum": "탑 기어 (잡지)",
+      "changgannyeondo": "2005년 5월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "프린피아",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 자동차",
+      "japji_ireum": "모터트렌드",
+      "changgannyeondo": "2005년 10월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "가야미디어",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 자연.과학",
+      "japji_ireum": "뉴턴 (잡지)",
+      "changgannyeondo": "1985년 5월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "뉴턴 코리아",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 자연.과학",
+      "japji_ireum": "과학동아",
+      "changgannyeondo": "1986년 1월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "동아사이언스",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 자연.과학",
+      "japji_ireum": "내셔널 지오그래픽 (잡지)",
+      "changgannyeondo": "2000년 1월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "YBM",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 자연.과학",
+      "japji_ireum": "파퓰러 사이언스",
+      "changgannyeondo": "2000년 6월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "HMG퍼블리싱",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 자연.과학",
+      "japji_ireum": "수학동아",
+      "changgannyeondo": "2009년 10월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "동아일보",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "현재 발간되는 잡지 > 자연.과학",
+      "japji_ireum": "아쿠아라이프",
+      "changgannyeondo": "2013년 5월",
+      "pyegan_nyeondo": "",
+      "balhaengsa": "아쿠아미디어",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "폐간·휴간된 잡지 > 광복 이후에 발간된 잡지",
+      "japji_ireum": "가정조선",
+      "changgannyeondo": "1985년 1월",
+      "pyegan_nyeondo": "1993년 8월",
+      "balhaengsa": "조선일보",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "폐간·휴간된 잡지 > 광복 이후에 발간된 잡지",
+      "japji_ireum": "FEEL",
+      "changgannyeondo": "1993년 9월",
+      "pyegan_nyeondo": "2000년 4월",
+      "balhaengsa": "조선일보",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "폐간·휴간된 잡지 > 광복 이후에 발간된 잡지",
+      "japji_ireum": "멋",
+      "changgannyeondo": "1984년 5월",
+      "pyegan_nyeondo": "1993년 3월",
+      "balhaengsa": "동아일보",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "폐간·휴간된 잡지 > 광복 이후에 발간된 잡지",
+      "japji_ireum": "let's",
+      "changgannyeondo": "1995년 11월",
+      "pyegan_nyeondo": "1998년 9월",
+      "balhaengsa": "동아일보",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "폐간·휴간된 잡지 > 광복 이후에 발간된 잡지",
+      "japji_ireum": "여성중앙",
+      "changgannyeondo": "1970년 1월 창간; 1998년 10월 재 창간",
+      "pyegan_nyeondo": "1995년 3월 휴간; 2018년 1월 폐간",
+      "balhaengsa": "JTBC PLUS",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "폐간·휴간된 잡지 > 광복 이후에 발간된 잡지",
+      "japji_ireum": "영레이디",
+      "changgannyeondo": "1981년 9월",
+      "pyegan_nyeondo": "1994년 9월",
+      "balhaengsa": "중앙일보",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "폐간·휴간된 잡지 > 광복 이후에 발간된 잡지",
+      "japji_ireum": "Labelle",
+      "changgannyeondo": "1990년 3월",
+      "pyegan_nyeondo": "2001년 5월",
+      "balhaengsa": "중앙M&B",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "폐간·휴간된 잡지 > 광복 이후에 발간된 잡지",
+      "japji_ireum": "Lemon Tree",
+      "changgannyeondo": "2001년 7월",
+      "pyegan_nyeondo": "2015년 7월",
+      "balhaengsa": "J contentree M&B",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "폐간·휴간된 잡지 > 광복 이후에 발간된 잡지",
+      "japji_ireum": "주간여성",
+      "changgannyeondo": "1969년 1월",
+      "pyegan_nyeondo": "1993년 12월",
+      "balhaengsa": "한국일보",
+      "balhaeng_hyeongtae": "주간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "폐간·휴간된 잡지 > 광복 이후에 발간된 잡지",
+      "japji_ireum": "레이디 경향",
+      "changgannyeondo": "1982년 4월",
+      "pyegan_nyeondo": "2016년 4월",
+      "balhaengsa": "경향신문",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": "1982년 4월 ~ 1990년 10월: 격주간; 1990년 11월 ~ 폐간: 월간"
+    },
+    {
+      "bunryu": "폐간·휴간된 잡지 > 광복 이후에 발간된 잡지",
+      "japji_ireum": "에센",
+      "changgannyeondo": "1998년 3월",
+      "pyegan_nyeondo": "2016년 7월",
+      "balhaengsa": "서울문화사",
+      "balhaeng_hyeongtae": "월간",
+      "bigo": ""
+    },
+    {
+      "bunryu": "폐간·휴간된 잡지 > 광복 이후에 발간된 잡지",
+      "japji_ireum": "Elle Decor",
+      "changgannyeondo": "2008년 Spring",
+      "pyegan_nyeondo": "2017년 Fall",
+      "balhaengsa": "허스트중앙",
+      "balhaeng_hyeongtae": "계간",
+      "bigo": ""
+    }
+  ],
+  "meta": {
+    "title": "대한민국의 잡지 목록 - Free Download",
+    "description": "대한민국에서 발간되는 잡지와 폐간·휴간된 잡지를 분야별로 정리한 목록: 창간년도, 발행사, 발행 형태와 비고. Contains 117 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "대한민국의 잡지 목록 | ListBase",
+    "seo_description": "Download 대한민국의 잡지 목록 — 117 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 117 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
