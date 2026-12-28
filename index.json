@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-28T02:33:15.552Z",
-  "total_datasets": 669,
-  "total_records": 467980,
+  "generated": "2026-12-28T02:33:25.763Z",
+  "total_datasets": 670,
+  "total_records": 467991,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 17
+      "dataset_count": 18
     },
     {
       "id": "music",
@@ -9761,6 +9761,32 @@
         "xlsx": {
           "name": "ko-gyeongchal-cheongjang_KO.xlsx",
           "size": 11675
+        }
+      }
+    },
+    {
+      "id": "ko-gyeongchal-gongmuwon-gyegeup",
+      "name": "대한민국 경찰공무원의 계급 목록",
+      "category": "law",
+      "record_count": 11,
+      "columns": [
+        "gubun",
+        "gyegeup",
+        "geupsu",
+        "jikwi",
+        "daeung"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 5865,
+      "files": {
+        "csv": {
+          "name": "ko-gyeongchal-gongmuwon-gyegeup_KO.csv",
+          "size": 3272
+        },
+        "xlsx": {
+          "name": "ko-gyeongchal-gongmuwon-gyegeup_KO.xlsx",
+          "size": 8134
         }
       }
     },
