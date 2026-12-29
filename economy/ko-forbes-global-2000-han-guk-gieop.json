@@ -1,0 +1,656 @@
+{
+  "id": "ko-forbes-global-2000-han-guk-gieop",
+  "name": "포브스 글로벌 2000에 포함된 대한민국 기업",
+  "title": "포브스 글로벌 2000에 포함된 대한민국 기업",
+  "description": "포브스 글로벌 2000 순위에 포함된 대한민국 기업의 산업, 본사 소재지, 매출, 이익, 자산 및 시장가치(단위: 10억 달러).",
+  "category": "economy",
+  "source": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EB%8C%80%EA%B8%B0%EC%97%85",
+  "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EB%8C%80%EA%B8%B0%EC%97%85",
+  "updated": "2026-12",
+  "record_count": 59,
+  "columns": [
+    {
+      "key": "global_rank",
+      "label": "Global Rank",
+      "type": "number"
+    },
+    {
+      "key": "company",
+      "label": "Company",
+      "type": "string"
+    },
+    {
+      "key": "industry",
+      "label": "Industry",
+      "type": "string"
+    },
+    {
+      "key": "headquarters",
+      "label": "Headquarters",
+      "type": "string"
+    },
+    {
+      "key": "revenue_billion_usd",
+      "label": "Revenue Billion Usd",
+      "type": "number"
+    },
+    {
+      "key": "profit_billion_usd",
+      "label": "Profit Billion Usd",
+      "type": "number"
+    },
+    {
+      "key": "assets_billion_usd",
+      "label": "Assets Billion Usd",
+      "type": "number"
+    },
+    {
+      "key": "market_value_billion_usd",
+      "label": "Market Value Billion Usd",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "global_rank": "14",
+      "company": "삼성전자",
+      "industry": "기술",
+      "headquarters": "경기도 수원시",
+      "revenue_billion_usd": "220.07",
+      "profit_billion_usd": "34.49",
+      "assets_billion_usd": "348.81",
+      "market_value_billion_usd": "334.31"
+    },
+    {
+      "global_rank": "104",
+      "company": "현대자동차",
+      "industry": "자동차",
+      "headquarters": "서울특별시 서초구",
+      "revenue_billion_usd": "114.55",
+      "profit_billion_usd": "7.02",
+      "assets_billion_usd": "203.07",
+      "market_value_billion_usd": "38.94"
+    },
+    {
+      "global_rank": "256",
+      "company": "기아",
+      "industry": "자동차",
+      "headquarters": "서울특별시 서초구",
+      "revenue_billion_usd": "70.17",
+      "profit_billion_usd": "4.96",
+      "assets_billion_usd": "58.29",
+      "market_value_billion_usd": "26.04"
+    },
+    {
+      "global_rank": "278",
+      "company": "KB금융지주",
+      "industry": "금융",
+      "headquarters": "서울특별시 영등포구",
+      "revenue_billion_usd": "44.38",
+      "profit_billion_usd": "3.31",
+      "assets_billion_usd": "557.09",
+      "market_value_billion_usd": "14.15"
+    },
+    {
+      "global_rank": "279",
+      "company": "SK하이닉스",
+      "industry": "기술",
+      "headquarters": "경기도 이천시",
+      "revenue_billion_usd": "34.53",
+      "profit_billion_usd": "1.73",
+      "assets_billion_usd": "82.14",
+      "market_value_billion_usd": "46.11"
+    },
+    {
+      "global_rank": "299",
+      "company": "포스코",
+      "industry": "철강",
+      "headquarters": "경상북도 포항시",
+      "revenue_billion_usd": "63.21",
+      "profit_billion_usd": "2.43",
+      "assets_billion_usd": "78.82",
+      "market_value_billion_usd": "21.73"
+    },
+    {
+      "global_rank": "300",
+      "company": "신한금융지주",
+      "industry": "금융",
+      "headquarters": "서울특별시 중구",
+      "revenue_billion_usd": "33.38",
+      "profit_billion_usd": "3.46",
+      "assets_billion_usd": "534.51",
+      "market_value_billion_usd": "13.85"
+    },
+    {
+      "global_rank": "339",
+      "company": "LG화학",
+      "industry": "화학",
+      "headquarters": "서울특별시 영등포구",
+      "revenue_billion_usd": "41.81",
+      "profit_billion_usd": "1.39",
+      "assets_billion_usd": "53.76",
+      "market_value_billion_usd": "43.26"
+    },
+    {
+      "global_rank": "420",
+      "company": "하나금융지주",
+      "industry": "금융",
+      "headquarters": "서울특별시 중구",
+      "revenue_billion_usd": "29.41",
+      "profit_billion_usd": "2.8",
+      "assets_billion_usd": "449.88",
+      "market_value_billion_usd": "9.17"
+    },
+    {
+      "global_rank": "464",
+      "company": "현대모비스",
+      "industry": "자동차부품",
+      "headquarters": "서울특별시 강남구",
+      "revenue_billion_usd": "40.17",
+      "profit_billion_usd": "1.92",
+      "assets_billion_usd": "43.82",
+      "market_value_billion_usd": "15.14"
+    },
+    {
+      "global_rank": "513",
+      "company": "삼성물산",
+      "industry": "건설·종합상사",
+      "headquarters": "서울특별시 강동구",
+      "revenue_billion_usd": "32.8",
+      "profit_billion_usd": "1.71",
+      "assets_billion_usd": "46.64",
+      "market_value_billion_usd": "13.6"
+    },
+    {
+      "global_rank": "562",
+      "company": "우리금융지주",
+      "industry": "금융",
+      "headquarters": "서울특별시 중구",
+      "revenue_billion_usd": "20.47",
+      "profit_billion_usd": "2.42",
+      "assets_billion_usd": "379.97",
+      "market_value_billion_usd": "6.41"
+    },
+    {
+      "global_rank": "566",
+      "company": "삼성생명",
+      "industry": "생명보험",
+      "headquarters": "서울특별시 서초구",
+      "revenue_billion_usd": "23.15",
+      "profit_billion_usd": "1.23",
+      "assets_billion_usd": "249.47",
+      "market_value_billion_usd": "9.07"
+    },
+    {
+      "global_rank": "590",
+      "company": "삼성SDI",
+      "industry": "화학",
+      "headquarters": "경기도 용인시",
+      "revenue_billion_usd": "16.36",
+      "profit_billion_usd": "1.57",
+      "assets_billion_usd": "23.93",
+      "market_value_billion_usd": "34.58"
+    },
+    {
+      "global_rank": "620",
+      "company": "SK",
+      "industry": "지주회사",
+      "headquarters": "서울특별시 종로구",
+      "revenue_billion_usd": "104.64",
+      "profit_billion_usd": "0.85",
+      "assets_billion_usd": "153.82",
+      "market_value_billion_usd": "6.73"
+    },
+    {
+      "global_rank": "628",
+      "company": "산업은행",
+      "industry": "은행",
+      "headquarters": "서울특별시 영등포구",
+      "revenue_billion_usd": "15.9",
+      "profit_billion_usd": "2.17",
+      "assets_billion_usd": "341.62",
+      "market_value_billion_usd": "6.04"
+    },
+    {
+      "global_rank": "631",
+      "company": "한화",
+      "industry": "화학",
+      "headquarters": "서울특별시 중구",
+      "revenue_billion_usd": "48.2",
+      "profit_billion_usd": "1.02",
+      "assets_billion_usd": "167",
+      "market_value_billion_usd": "1.52"
+    },
+    {
+      "global_rank": "703",
+      "company": "SK이노베이션",
+      "industry": "지주회사",
+      "headquarters": "서울특별시 종로구",
+      "revenue_billion_usd": "61.8",
+      "profit_billion_usd": "0.55",
+      "assets_billion_usd": "55.25",
+      "market_value_billion_usd": "11.57"
+    },
+    {
+      "global_rank": "718",
+      "company": "한국가스공사",
+      "industry": "천연가스",
+      "headquarters": "대구광역시 동구",
+      "revenue_billion_usd": "40.02",
+      "profit_billion_usd": "1.16",
+      "assets_billion_usd": "49.37",
+      "market_value_billion_usd": "1.75"
+    },
+    {
+      "global_rank": "730",
+      "company": "HD현대",
+      "industry": "지주회사",
+      "headquarters": "경기도 성남시",
+      "revenue_billion_usd": "50.2",
+      "profit_billion_usd": "0.96",
+      "assets_billion_usd": "51.85",
+      "market_value_billion_usd": "3.09"
+    },
+    {
+      "global_rank": "741",
+      "company": "LG전자",
+      "industry": "기술",
+      "headquarters": "서울특별시 영등포구",
+      "revenue_billion_usd": "63.31",
+      "profit_billion_usd": "0.33",
+      "assets_billion_usd": "44.16",
+      "market_value_billion_usd": "14.87"
+    },
+    {
+      "global_rank": "747",
+      "company": "한국전력",
+      "industry": "에너지",
+      "headquarters": "전라남도 나주시",
+      "revenue_billion_usd": "55.15",
+      "profit_billion_usd": "−18.94",
+      "assets_billion_usd": "185.69",
+      "market_value_billion_usd": "9.22"
+    },
+    {
+      "global_rank": "790",
+      "company": "삼성화재",
+      "industry": "손해보험",
+      "headquarters": "서울특별시 서초구",
+      "revenue_billion_usd": "16.46",
+      "profit_billion_usd": "0.99",
+      "assets_billion_usd": "68.41",
+      "market_value_billion_usd": "7.29"
+    },
+    {
+      "global_rank": "825",
+      "company": "HMM",
+      "industry": "해운",
+      "headquarters": "서울특별시 영등포구",
+      "revenue_billion_usd": "14.38",
+      "profit_billion_usd": "7.78",
+      "assets_billion_usd": "20.54",
+      "market_value_billion_usd": "7.41"
+    },
+    {
+      "global_rank": "842",
+      "company": "GS홀딩스",
+      "industry": "지주회사",
+      "headquarters": "서울특별시 강남구",
+      "revenue_billion_usd": "22.27",
+      "profit_billion_usd": "1.66",
+      "assets_billion_usd": "26.83",
+      "market_value_billion_usd": "2.82"
+    },
+    {
+      "global_rank": "921",
+      "company": "KT",
+      "industry": "통신",
+      "headquarters": "경기도 성남시",
+      "revenue_billion_usd": "19.85",
+      "profit_billion_usd": "0.97",
+      "assets_billion_usd": "32.41",
+      "market_value_billion_usd": "5.89"
+    },
+    {
+      "global_rank": "961",
+      "company": "메리츠금융지주",
+      "industry": "금융",
+      "headquarters": "서울특별시 강남구",
+      "revenue_billion_usd": "10.7",
+      "profit_billion_usd": "0.8",
+      "assets_billion_usd": "72.87",
+      "market_value_billion_usd": "7.11"
+    },
+    {
+      "global_rank": "1,004",
+      "company": "DB손해보험",
+      "industry": "손해보험",
+      "headquarters": "서울특별시 강남구",
+      "revenue_billion_usd": "13.68",
+      "profit_billion_usd": "0.76",
+      "assets_billion_usd": "50.04",
+      "market_value_billion_usd": "3.64"
+    },
+    {
+      "global_rank": "1,037",
+      "company": "이마트",
+      "industry": "유통",
+      "headquarters": "서울특별시 중구",
+      "revenue_billion_usd": "22.7",
+      "profit_billion_usd": "0.78",
+      "assets_billion_usd": "26.26",
+      "market_value_billion_usd": "1.98"
+    },
+    {
+      "global_rank": "1,057",
+      "company": "S-Oil",
+      "industry": "정유",
+      "headquarters": "서울특별시 마포구",
+      "revenue_billion_usd": "32.25",
+      "profit_billion_usd": "1.14",
+      "assets_billion_usd": "15.57",
+      "market_value_billion_usd": "6.37"
+    },
+    {
+      "global_rank": "1,140",
+      "company": "대한항공",
+      "industry": "항공",
+      "headquarters": "서울특별시 강서구",
+      "revenue_billion_usd": "10.91",
+      "profit_billion_usd": "1.33",
+      "assets_billion_usd": "22.93",
+      "market_value_billion_usd": "6.38"
+    },
+    {
+      "global_rank": "1,144",
+      "company": "CJ",
+      "industry": "지주회사",
+      "headquarters": "서울특별시 중구",
+      "revenue_billion_usd": "31.67",
+      "profit_billion_usd": "0.15",
+      "assets_billion_usd": "38.15",
+      "market_value_billion_usd": "2.29"
+    },
+    {
+      "global_rank": "1,157",
+      "company": "현대제철",
+      "industry": "철강",
+      "headquarters": "인천광역시 동구",
+      "revenue_billion_usd": "20.43",
+      "profit_billion_usd": "0.57",
+      "assets_billion_usd": "29.1",
+      "market_value_billion_usd": "3.54"
+    },
+    {
+      "global_rank": "1,161",
+      "company": "네이버",
+      "industry": "기술",
+      "headquarters": "경기도 성남시",
+      "revenue_billion_usd": "6.36",
+      "profit_billion_usd": "0.58",
+      "assets_billion_usd": "26.81",
+      "market_value_billion_usd": "22.23"
+    },
+    {
+      "global_rank": "1,186",
+      "company": "SK텔레콤",
+      "industry": "통신",
+      "headquarters": "서울특별시 중구",
+      "revenue_billion_usd": "13.39",
+      "profit_billion_usd": "0.69",
+      "assets_billion_usd": "24.76",
+      "market_value_billion_usd": "7.93"
+    },
+    {
+      "global_rank": "1,281",
+      "company": "현대글로비스",
+      "industry": "물류",
+      "headquarters": "서울특별시 성동구",
+      "revenue_billion_usd": "20.61",
+      "profit_billion_usd": "0.9",
+      "assets_billion_usd": "11.23",
+      "market_value_billion_usd": "4.72"
+    },
+    {
+      "global_rank": "1,303",
+      "company": "CJ제일제당",
+      "industry": "식품",
+      "headquarters": "서울특별시 중구",
+      "revenue_billion_usd": "23.28",
+      "profit_billion_usd": "0.46",
+      "assets_billion_usd": "23.73",
+      "market_value_billion_usd": "3.75"
+    },
+    {
+      "global_rank": "1,318",
+      "company": "LG",
+      "industry": "지주회사",
+      "headquarters": "서울특별시 영등포구",
+      "revenue_billion_usd": "4.55",
+      "profit_billion_usd": "0.97",
+      "assets_billion_usd": "23.43",
+      "market_value_billion_usd": "10.65"
+    },
+    {
+      "global_rank": "1,336",
+      "company": "한국투자금융지주",
+      "industry": "금융",
+      "headquarters": "서울특별시 영등포구",
+      "revenue_billion_usd": "8.58",
+      "profit_billion_usd": "0.48",
+      "assets_billion_usd": "68.25",
+      "market_value_billion_usd": "2.36"
+    },
+    {
+      "global_rank": "1,361",
+      "company": "LG디스플레이",
+      "industry": "기술",
+      "headquarters": "서울특별시 영등포구",
+      "revenue_billion_usd": "18.35",
+      "profit_billion_usd": "−3.24",
+      "assets_billion_usd": "28.22",
+      "market_value_billion_usd": "3.96"
+    },
+    {
+      "global_rank": "1,371",
+      "company": "현대해상",
+      "industry": "손해보험",
+      "headquarters": "서울특별시 종로구",
+      "revenue_billion_usd": "12.21",
+      "profit_billion_usd": "0.43",
+      "assets_billion_usd": "40.12",
+      "market_value_billion_usd": "2.2"
+    },
+    {
+      "global_rank": "1,387",
+      "company": "BNK금융지주",
+      "industry": "금융",
+      "headquarters": "부산광역시 남구",
+      "revenue_billion_usd": "5.5",
+      "profit_billion_usd": "0.59",
+      "assets_billion_usd": "108.64",
+      "market_value_billion_usd": "1.63"
+    },
+    {
+      "global_rank": "1,456",
+      "company": "삼성SDS",
+      "industry": "기술",
+      "headquarters": "서울특별시 송파구",
+      "revenue_billion_usd": "12.56",
+      "profit_billion_usd": "0.84",
+      "assets_billion_usd": "9.24",
+      "market_value_billion_usd": "6.93"
+    },
+    {
+      "global_rank": "1,459",
+      "company": "LG이노텍",
+      "industry": "기술",
+      "headquarters": "서울특별시 강서구",
+      "revenue_billion_usd": "15.16",
+      "profit_billion_usd": "0.75",
+      "assets_billion_usd": "7.94",
+      "market_value_billion_usd": "4.64"
+    },
+    {
+      "global_rank": "1,522",
+      "company": "롯데케미칼",
+      "industry": "화학",
+      "headquarters": "서울특별시 송파구",
+      "revenue_billion_usd": "17.24",
+      "profit_billion_usd": "0.04",
+      "assets_billion_usd": "21.18",
+      "market_value_billion_usd": "5.48"
+    },
+    {
+      "global_rank": "1,541",
+      "company": "HD한국조선해양",
+      "industry": "조선",
+      "headquarters": "경기도 성남시",
+      "revenue_billion_usd": "14.46",
+      "profit_billion_usd": "−0.05",
+      "assets_billion_usd": "23.63",
+      "market_value_billion_usd": "4.42"
+    },
+    {
+      "global_rank": "1,554",
+      "company": "미래에셋",
+      "industry": "금융",
+      "headquarters": "서울특별시 중구",
+      "revenue_billion_usd": "3.14",
+      "profit_billion_usd": "0.49",
+      "assets_billion_usd": "84",
+      "market_value_billion_usd": "3.06"
+    },
+    {
+      "global_rank": "1,621",
+      "company": "롯데쇼핑",
+      "industry": "유통",
+      "headquarters": "서울특별시 중구",
+      "revenue_billion_usd": "11.98",
+      "profit_billion_usd": "−0.25",
+      "assets_billion_usd": "25.07",
+      "market_value_billion_usd": "1.7"
+    },
+    {
+      "global_rank": "1,629",
+      "company": "두산",
+      "industry": "지주회사",
+      "headquarters": "서울특별시 중구",
+      "revenue_billion_usd": "13.74",
+      "profit_billion_usd": "−0.35",
+      "assets_billion_usd": "20.81",
+      "market_value_billion_usd": "1.19"
+    },
+    {
+      "global_rank": "1,675",
+      "company": "다우데이타",
+      "industry": "기술",
+      "headquarters": "서울특별시 마포구",
+      "revenue_billion_usd": "7.54",
+      "profit_billion_usd": "0.15",
+      "assets_billion_usd": "39.44",
+      "market_value_billion_usd": "0.46"
+    },
+    {
+      "global_rank": "1,696",
+      "company": "현대건설",
+      "industry": "건설",
+      "headquarters": "서울특별시 종로구",
+      "revenue_billion_usd": "17.66",
+      "profit_billion_usd": "0.31",
+      "assets_billion_usd": "16.54",
+      "market_value_billion_usd": "3.44"
+    },
+    {
+      "global_rank": "1,700",
+      "company": "카카오",
+      "industry": "기술",
+      "headquarters": "제주특별자치도 제주시",
+      "revenue_billion_usd": "5.49",
+      "profit_billion_usd": "0.1",
+      "assets_billion_usd": "18.16",
+      "market_value_billion_usd": "18.89"
+    },
+    {
+      "global_rank": "1,730",
+      "company": "DGB금융지주",
+      "industry": "금융",
+      "headquarters": "대구광역시 북구",
+      "revenue_billion_usd": "4.23",
+      "profit_billion_usd": "0.3",
+      "assets_billion_usd": "72",
+      "market_value_billion_usd": "0.88"
+    },
+    {
+      "global_rank": "1,732",
+      "company": "다우기술",
+      "industry": "기술",
+      "headquarters": "경기도 성남시",
+      "revenue_billion_usd": "7.13",
+      "profit_billion_usd": "0.28",
+      "assets_billion_usd": "38.96",
+      "market_value_billion_usd": "0.6"
+    },
+    {
+      "global_rank": "1,836",
+      "company": "삼성전기",
+      "industry": "기술",
+      "headquarters": "경기도 수원시",
+      "revenue_billion_usd": "7.29",
+      "profit_billion_usd": "0.75",
+      "assets_billion_usd": "8.7",
+      "market_value_billion_usd": "7.87"
+    },
+    {
+      "global_rank": "1,860",
+      "company": "JB금융지주",
+      "industry": "금융",
+      "headquarters": "전북특별자치도 전주시",
+      "revenue_billion_usd": "2.52",
+      "profit_billion_usd": "0.44",
+      "assets_billion_usd": "47.31",
+      "market_value_billion_usd": "1.22"
+    },
+    {
+      "global_rank": "1,909",
+      "company": "LG유플러스",
+      "industry": "통신",
+      "headquarters": "서울특별시 용산구",
+      "revenue_billion_usd": "10.76",
+      "profit_billion_usd": "0.51",
+      "assets_billion_usd": "15.64",
+      "market_value_billion_usd": "3.61"
+    },
+    {
+      "global_rank": "1,943",
+      "company": "고려아연",
+      "industry": "금속",
+      "headquarters": "서울특별시 강남구",
+      "revenue_billion_usd": "8.68",
+      "profit_billion_usd": "0.6",
+      "assets_billion_usd": "9.57",
+      "market_value_billion_usd": "7.63"
+    },
+    {
+      "global_rank": "1,953",
+      "company": "카카오뱅크",
+      "industry": "은행",
+      "headquarters": "경기도 성남시",
+      "revenue_billion_usd": "1.4",
+      "profit_billion_usd": "0.22",
+      "assets_billion_usd": "31.25",
+      "market_value_billion_usd": "8.49"
+    }
+  ],
+  "meta": {
+    "title": "포브스 글로벌 2000에 포함된 대한민국 기업 - Free Download",
+    "description": "포브스 글로벌 2000 순위에 포함된 대한민국 기업의 산업, 본사 소재지, 매출, 이익, 자산 및 시장가치(단위: 10억 달러). Contains 59 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "포브스 글로벌 2000에 포함된 대한민국 기업 | ListBase",
+    "seo_description": "Download 포브스 글로벌 2000에 포함된 대한민국 기업 — 59 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 59 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EB%8C%80%EA%B8%B0%EC%97%85"
+    ]
+  }
+}

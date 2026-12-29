@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-29T02:24:59.638Z",
-  "total_datasets": 672,
-  "total_records": 468119,
+  "generated": "2026-12-29T02:25:10.386Z",
+  "total_datasets": 673,
+  "total_records": 468178,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 16
+      "dataset_count": 17
     },
     {
       "id": "education",
@@ -1140,6 +1140,35 @@
         "xlsx": {
           "name": "ko-eongmanjangja_KO.xlsx",
           "size": 8603
+        }
+      }
+    },
+    {
+      "id": "ko-forbes-global-2000-han-guk-gieop",
+      "name": "포브스 글로벌 2000에 포함된 대한민국 기업",
+      "category": "economy",
+      "record_count": 59,
+      "columns": [
+        "global_rank",
+        "company",
+        "industry",
+        "headquarters",
+        "revenue_billion_usd",
+        "profit_billion_usd",
+        "assets_billion_usd",
+        "market_value_billion_usd"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EB%8C%80%EA%B8%B0%EC%97%85",
+      "updated": "2026-12",
+      "size": 20459,
+      "files": {
+        "csv": {
+          "name": "ko-forbes-global-2000-han-guk-gieop_KO.csv",
+          "size": 5424
+        },
+        "xlsx": {
+          "name": "ko-forbes-global-2000-han-guk-gieop_KO.xlsx",
+          "size": 10900
         }
       }
     },
