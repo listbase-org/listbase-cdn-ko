@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-29T02:25:10.386Z",
-  "total_datasets": 673,
-  "total_records": 468178,
+  "generated": "2026-12-29T02:25:19.330Z",
+  "total_datasets": 674,
+  "total_records": 468208,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 16
+      "dataset_count": 17
     },
     {
       "id": "finance",
@@ -3633,6 +3633,34 @@
         "xlsx": {
           "name": "ko-gukga-jijil-gongwon_KO.xlsx",
           "size": 7970
+        }
+      }
+    },
+    {
+      "id": "ko-gukga-sallimmumhwa-jasan",
+      "name": "대한민국 국가산림문화자산",
+      "category": "environment",
+      "record_count": 30,
+      "columns": [
+        "designation_number",
+        "type",
+        "name",
+        "location",
+        "quantity_or_area",
+        "designation_date",
+        "notes"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/%EC%82%B0%EB%A6%BC%EB%AC%B8%ED%99%94%EC%9E%90%EC%82%B0",
+      "updated": "2026-12",
+      "size": 11933,
+      "files": {
+        "csv": {
+          "name": "ko-gukga-sallimmumhwa-jasan_KO.csv",
+          "size": 5277
+        },
+        "xlsx": {
+          "name": "ko-gukga-sallimmumhwa-jasan_KO.xlsx",
+          "size": 9425
         }
       }
     },

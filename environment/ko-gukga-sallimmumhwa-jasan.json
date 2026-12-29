@@ -1,0 +1,331 @@
+{
+  "id": "ko-gukga-sallimmumhwa-jasan",
+  "name": "대한민국 국가산림문화자산",
+  "title": "대한민국 국가산림문화자산",
+  "description": "대한민국 국가산림문화자산의 지정번호, 종류, 명칭, 소재지, 면적 및 지정일자.",
+  "category": "environment",
+  "source": "https://ko.wikipedia.org/wiki/%EC%82%B0%EB%A6%BC%EB%AC%B8%ED%99%94%EC%9E%90%EC%82%B0",
+  "source_url": "https://ko.wikipedia.org/wiki/%EC%82%B0%EB%A6%BC%EB%AC%B8%ED%99%94%EC%9E%90%EC%82%B0",
+  "updated": "2026-12",
+  "record_count": 30,
+  "columns": [
+    {
+      "key": "designation_number",
+      "label": "Designation Number",
+      "type": "string"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "quantity_or_area",
+      "label": "Quantity Or Area",
+      "type": "string"
+    },
+    {
+      "key": "designation_date",
+      "label": "Designation Date",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "designation_number": "2014-0001",
+      "type": "유형",
+      "name": "홍릉숲",
+      "location": "서울 동대문구 청량리동 산1-1 외 7(임야)",
+      "quantity_or_area": "35ha",
+      "designation_date": "2014.03.20",
+      "notes": "산림청고시제2014-32호"
+    },
+    {
+      "designation_number": "2014-0002",
+      "type": "유형",
+      "name": "화천 동촌 황장금표",
+      "location": "강원 화천 화천읍 동촌리 산11(임야)",
+      "quantity_or_area": "1ha",
+      "designation_date": "2014.03.20",
+      "notes": "산림청고시제2014-32호"
+    },
+    {
+      "designation_number": "2014-0003",
+      "type": "유형",
+      "name": "영월 법흥 황장금표",
+      "location": "강원 영월 무릉도원면 법흥리 590-3(도로)",
+      "quantity_or_area": "1ha",
+      "designation_date": "2014.03.20",
+      "notes": "산림청고시제2014-32호"
+    },
+    {
+      "designation_number": "2014-0004",
+      "type": "유형",
+      "name": "평창 평안 봉산동계표석",
+      "location": "강원 평창 미탄면 평안리 산102(임야)",
+      "quantity_or_area": "1ha",
+      "designation_date": "2014.03.20",
+      "notes": "산림청고시제2014-32호"
+    },
+    {
+      "designation_number": "2014-0005",
+      "type": "유형",
+      "name": "인제 미산 산삼가현산 서표 1",
+      "location": "강원 인제 상남면 미산리 100-1(하천)",
+      "quantity_or_area": "1ha",
+      "designation_date": "2014.03.20",
+      "notes": "산림청고시제2014-32호"
+    },
+    {
+      "designation_number": "2014-0006",
+      "type": "유형",
+      "name": "인제 미산 산삼가현산 서표 2",
+      "location": "강원 인제 상남면 미산리 351-1(하천)",
+      "quantity_or_area": "1ha",
+      "designation_date": "2014.03.20",
+      "notes": "산림청고시제2014-32호"
+    },
+    {
+      "designation_number": "2014-0007",
+      "type": "유형",
+      "name": "대관령 특수조림지",
+      "location": "강원 평창 대관령면 횡계리 산1-1(임야)",
+      "quantity_or_area": "311ha",
+      "designation_date": "2014.03.20",
+      "notes": "산림청고시제2014-32호"
+    },
+    {
+      "designation_number": "2014-0008",
+      "type": "유형",
+      "name": "방동약수 및 음나무",
+      "location": "강원 인제 기린면 방동리 34-5(대지)",
+      "quantity_or_area": "1ha",
+      "designation_date": "2014.03.20",
+      "notes": "산림청고시제2014-32호"
+    },
+    {
+      "designation_number": "2014-0009",
+      "type": "유형",
+      "name": "인제 한계 황장금표 및 황장목림",
+      "location": "강원특별자치도 인제군 북면 한계리 373(전) 및; 강원특별자치도 인제군 북면 한계리 산1-1(임야)",
+      "quantity_or_area": "1개소 (245ha)",
+      "designation_date": "2014.12.1",
+      "notes": "산림청고시제2014-105호"
+    },
+    {
+      "designation_number": "2015-0001",
+      "type": "유형",
+      "name": "담양 메타세쿼이아 가로수길",
+      "location": "전남 담양군 담양읍 학동리 577-9",
+      "quantity_or_area": "메타세쿼이아; 408주",
+      "designation_date": "2015.8.21",
+      "notes": "산림청고시제2015-62호"
+    },
+    {
+      "designation_number": "2015-0002",
+      "type": "유형",
+      "name": "완도수목원 가시나무 숯가마터",
+      "location": "전남 완도군 군외면 대문리 산109-1",
+      "quantity_or_area": "1식(5기) (5.1m x 4.5m)",
+      "designation_date": "2015.8.21",
+      "notes": "산림청고시제2015-62호"
+    },
+    {
+      "designation_number": "2015-0003",
+      "type": "유형",
+      "name": "해남 관두산 풍혈 및 샘",
+      "location": "전남 해남군 화산면 관동리 산70-2",
+      "quantity_or_area": "11곳",
+      "designation_date": "2015.8.21",
+      "notes": "산림청고시제2015-62호"
+    },
+    {
+      "designation_number": "2015-0004",
+      "type": "유형",
+      "name": "울진 소광 황장봉산 동계표석",
+      "location": "경북 울진군 서면 소광리 산1",
+      "quantity_or_area": "1",
+      "designation_date": "2015.8.21",
+      "notes": "산림청고시제2015-62호"
+    },
+    {
+      "designation_number": "2015-0005",
+      "type": "유형",
+      "name": "강릉 노추산 삼천 모정탑",
+      "location": "강원특별자치도 강릉시 왕산면 대기리 산3번지 (임야)",
+      "quantity_or_area": "3,000여기 (500m에 분포)",
+      "designation_date": "2016.1.5",
+      "notes": "산림청고시제2015-116호"
+    },
+    {
+      "designation_number": "2015-0006",
+      "type": "유형",
+      "name": "금강 발원지 뜬봉샘",
+      "location": "전북 장수군 장수읍 수분리 산109 일원 (임야)",
+      "quantity_or_area": "1개소 (지름 100cm)",
+      "designation_date": "2016.1.5",
+      "notes": "산림청고시제2015-116호"
+    },
+    {
+      "designation_number": "2015-0007",
+      "type": "유형",
+      "name": "위봉폭포",
+      "location": "전북 완주군 동상면 수만리 산35-4, 산35-1(임야)",
+      "quantity_or_area": "높이 60m; 2단 폭포",
+      "designation_date": "2016.1.5",
+      "notes": "산림청고시제2015-116호"
+    },
+    {
+      "designation_number": "2015-0008",
+      "type": "유형",
+      "name": "섬진강 발원지 데미샘",
+      "location": "전북 진안군 백운면 신암리 산1(임야)",
+      "quantity_or_area": "1개소 (지름 40cm)",
+      "designation_date": "2016.1.5",
+      "notes": "산림청고시제2015-116호"
+    },
+    {
+      "designation_number": "2015-0009",
+      "type": "유형",
+      "name": "나주 불회사 비자나무와 차나무 숲",
+      "location": "전남 나주시 다도면 마산리 산212-13 (임야)",
+      "quantity_or_area": "비자나무 16,000본, 차나무 33ha",
+      "designation_date": "2016.1.5",
+      "notes": "산림청고시제2015-116호"
+    },
+    {
+      "designation_number": "2016-0001",
+      "type": "유형",
+      "name": "울릉 도동 향나무(울릉석향)",
+      "location": "경북 울릉군 울릉읍 도동리 산4(임야)",
+      "quantity_or_area": "1본",
+      "designation_date": "2016.11.16",
+      "notes": "산림청고시제2015-102호"
+    },
+    {
+      "designation_number": "2016-0002",
+      "type": "유형",
+      "name": "천관산 동백나무 숯가마터",
+      "location": "전남 장흥군 관산읍 부평리 산 109-1외 1필(임야)",
+      "quantity_or_area": "7개소",
+      "designation_date": "2016.11.16",
+      "notes": "산림청고시제2015-102호"
+    },
+    {
+      "designation_number": "2016-0003",
+      "type": "유형",
+      "name": "순천 고동산 산철쭉 자생지",
+      "location": "전남 순천시 송광면 장안리 산 270 외1필(임야)",
+      "quantity_or_area": "6,600본",
+      "designation_date": "2016.11.16",
+      "notes": "산림청고시제2015-102호"
+    },
+    {
+      "designation_number": "2016-0004",
+      "type": "유형",
+      "name": "유달산저수·저사댐과사방시설",
+      "location": "전남 목포시 온금동 6-2(수도용지)",
+      "quantity_or_area": "1개소",
+      "designation_date": "2016.11.16",
+      "notes": "산림청고시제2015-102호"
+    },
+    {
+      "designation_number": "2016-0005",
+      "type": "유형",
+      "name": "고흥나로도 편백 숲",
+      "location": "전남 고흥군 봉래면 예내리 산87-141(임야)",
+      "quantity_or_area": "9,000여본",
+      "designation_date": "2016.11.16",
+      "notes": "산림청고시제2015-102호"
+    },
+    {
+      "designation_number": "2016-0006",
+      "type": "유형",
+      "name": "부안 서림공원과 임정유애비",
+      "location": "전북 부안군 부안읍 서외리 산1-1(임야)",
+      "quantity_or_area": "1개소",
+      "designation_date": "2016.11.16",
+      "notes": "산림청고시제2015-102호"
+    },
+    {
+      "designation_number": "2016-0007",
+      "type": "유형",
+      "name": "남원 구룡계곡 구룡폭 구곡",
+      "location": "전북 남원시 주천면 호경리 470-19 외 4필(구거,하천)",
+      "quantity_or_area": "1개소",
+      "designation_date": "2016.11.16",
+      "notes": "산림청고시제2015-102호"
+    },
+    {
+      "designation_number": "2016-0008",
+      "type": "유형",
+      "name": "남원 신기마을 비보림과 축성표석",
+      "location": "전북 남원시 운봉읍 신기리 408-7번지 외2필(임야)",
+      "quantity_or_area": "1개소",
+      "designation_date": "2016.11.16",
+      "notes": "산림청고시제2015-102호"
+    },
+    {
+      "designation_number": "2016-0009",
+      "type": "유형",
+      "name": "부안 봉래곡 직소폭포",
+      "location": "전북 부안군 변산면 중계리 산95-10 외2필(임야, 하천)",
+      "quantity_or_area": "1개소",
+      "designation_date": "2016.11.16",
+      "notes": "산림청고시제2015-102호"
+    },
+    {
+      "designation_number": "2016-0010",
+      "type": "유형",
+      "name": "남원 남계 닭뫼 비보림",
+      "location": "전북 남원시 이백면 남계리 1136-1 외1필(도로)",
+      "quantity_or_area": "1개소",
+      "designation_date": "2016.11.16",
+      "notes": "산림청고시제2015-102호"
+    },
+    {
+      "designation_number": "2016-0011",
+      "type": "유형",
+      "name": "신안 반월 당숲",
+      "location": "전남 신안군 안좌면 반월리 237 임(임야)",
+      "quantity_or_area": "2,377m2",
+      "designation_date": "2016.11.16",
+      "notes": "산림청고시제2015-102호"
+    },
+    {
+      "designation_number": "2016-0012",
+      "type": "유형",
+      "name": "밀양 안촌마을 당산숲",
+      "location": "경남 밀양시 삼랑진읍 행곡리 1266-1(임야)",
+      "quantity_or_area": "소나무외; 5종 29본",
+      "designation_date": "2016.11.16",
+      "notes": "산림청고시제2015-102호"
+    }
+  ],
+  "meta": {
+    "title": "대한민국 국가산림문화자산 - Free Download",
+    "description": "대한민국 국가산림문화자산의 지정번호, 종류, 명칭, 소재지, 면적 및 지정일자. Contains 30 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "대한민국 국가산림문화자산 | ListBase",
+    "seo_description": "Download 대한민국 국가산림문화자산 — 30 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 30 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/%EC%82%B0%EB%A6%BC%EB%AC%B8%ED%99%94%EC%9E%90%EC%82%B0"
+    ]
+  }
+}
