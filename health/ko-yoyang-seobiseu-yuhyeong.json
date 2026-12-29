@@ -1,0 +1,144 @@
+{
+  "id": "ko-yoyang-seobiseu-yuhyeong",
+  "name": "대한민국 요양서비스 유형 및 제공체계",
+  "title": "대한민국 요양서비스 유형 및 제공체계",
+  "description": "대한민국 요양서비스의 유형별 주요 내용, 제공 주체, 급여 형태와 관련 법적 근거.",
+  "category": "health",
+  "source": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EC%9A%94%EC%96%91_%EC%82%B0%EC%97%85",
+  "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EC%9A%94%EC%96%91_%EC%82%B0%EC%97%85",
+  "updated": "2026-12",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "category",
+      "label": "Category",
+      "type": "string"
+    },
+    {
+      "key": "service_type",
+      "label": "Service Type",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    },
+    {
+      "key": "provider",
+      "label": "Provider",
+      "type": "string"
+    },
+    {
+      "key": "benefit_type",
+      "label": "Benefit Type",
+      "type": "string"
+    },
+    {
+      "key": "legal_basis",
+      "label": "Legal Basis",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "category": "재가급여(在家給與)",
+      "service_type": "방문요양",
+      "description": "요양보호사가 수급자 가정을 방문하여 신체활동 지원(세면, 옷 갈아입기 등), 가사활동(식사·청소 등)을 돕는 서비스",
+      "provider": "장기요양기관(방문요양센터); 요양보호사",
+      "benefit_type": "현금급여(서비스제공형); 장기요양보험 적용",
+      "legal_basis": "노인장기요양보험법 제23조; 시행규칙 제16조"
+    },
+    {
+      "category": "재가급여",
+      "service_type": "방문간호",
+      "description": "간호사 또는 간호조무사가 방문하여 의사 지시에 따른 처치·간호·건강상담·재활지도 실시",
+      "provider": "의료기관 연계형 장기요양기관; 간호사·간호조무사",
+      "benefit_type": "현물급여",
+      "legal_basis": "노인장기요양보험법 제23조; 시행규칙 제17조"
+    },
+    {
+      "category": "재가급여",
+      "service_type": "방문목욕",
+      "description": "2인 1조 방문요양보호사가 이동목욕차량 또는 욕조를 이용하여 수급자의 위생관리를 지원",
+      "provider": "방문목욕 전문기관; 요양보호사 2인 이상",
+      "benefit_type": "현물급여",
+      "legal_basis": "노인장기요양보험법 제23조; 시행규칙 제18조"
+    },
+    {
+      "category": "재가급여",
+      "service_type": "주·야간보호",
+      "description": "주간 또는 야간 동안 보호시설에 이용자를 입소시켜 식사·운동·치매예방프로그램·목욕 제공",
+      "provider": "주·야간보호센터; 사회복지사·간호인력·요양보호사",
+      "benefit_type": "현물급여",
+      "legal_basis": "노인장기요양보험법 제23조; 시행규칙 제19조"
+    },
+    {
+      "category": "재가급여",
+      "service_type": "단기보호",
+      "description": "일정 기간(보통 30일 이내) 보호시설에 입소하여 일시적 돌봄 제공, 가족 부재 시 대체 돌봄 기능",
+      "provider": "단기보호시설; 사회복지사·간호(조무)사·요양보호사",
+      "benefit_type": "현물급여",
+      "legal_basis": "노인장기요양보험법 제23조; 시행규칙 제20조"
+    },
+    {
+      "category": "재가급여",
+      "service_type": "복지용구급여",
+      "description": "보행기, 휠체어, 욕창방지매트리스 등 일상생활 보조기구의 구입 또는 대여 지원",
+      "provider": "장기요양복지용구업소; 보건복지부 등록기관",
+      "benefit_type": "현금급여(대여·구입 지원형)",
+      "legal_basis": "노인장기요양보험법 제40조"
+    },
+    {
+      "category": "시설급여(施設給與)",
+      "service_type": "노인요양시설",
+      "description": "24시간 상주 돌봄이 필요한 수급자를 대상으로 한 장기 입소형 서비스, 식사·위생·의료·프로그램 제공",
+      "provider": "노인요양시설(법인·개인 운영); 시설장·요양보호사·간호(조무)사",
+      "benefit_type": "현물급여",
+      "legal_basis": "노인장기요양보험법 제31조; 노인복지법 제34조"
+    },
+    {
+      "category": "시설급여",
+      "service_type": "공동생활가정",
+      "description": "소규모(9인 이하) 가정형 거주공간에서 돌봄 서비스 제공, 생활 친화형 모델",
+      "provider": "소규모시설 운영자; 요양보호사·간호(조무)사",
+      "benefit_type": "현물급여",
+      "legal_basis": "노인장기요양보험법 제31조; 노인복지법 제34조의2"
+    },
+    {
+      "category": "특화서비스",
+      "service_type": "치매전문요양시설",
+      "description": "인지장애 특화시설, 치매전문 프로그램 운영 및 전문인력 배치 의무",
+      "provider": "치매전문요양시설; 치매전문요양보호사·작업치료사",
+      "benefit_type": "현물급여",
+      "legal_basis": "장기요양보험법 시행규칙 제25조의2"
+    },
+    {
+      "category": "지역사회 연계서비스",
+      "service_type": "지역사회 통합돌봄(커뮤니티 케어)",
+      "description": "재가 중심 돌봄·주거·의료·복지를 통합 제공하는 지역 기반 서비스 모델",
+      "provider": "지방자치단체·보건소·복지기관 협업체계",
+      "benefit_type": "혼합급여(국고+지방비)",
+      "legal_basis": "지역사회 통합돌봄 기본계획(2018)"
+    },
+    {
+      "category": "비급여 연계서비스",
+      "service_type": "산모·장애인 돌봄 등 비보험형 요양서비스",
+      "description": "민간·지자체가 운영하는 유료 돌봄서비스, 보완형 지원",
+      "provider": "민간기업·지자체 위탁기관",
+      "benefit_type": "자부담(비급여)",
+      "legal_basis": "사회서비스 이용 및 이용권 관리에 관한 법률"
+    }
+  ],
+  "meta": {
+    "title": "대한민국 요양서비스 유형 및 제공체계 - Free Download",
+    "description": "대한민국 요양서비스의 유형별 주요 내용, 제공 주체, 급여 형태와 관련 법적 근거. Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "대한민국 요양서비스 유형 및 제공체계 | ListBase",
+    "seo_description": "Download 대한민국 요양서비스 유형 및 제공체계 — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EC%9A%94%EC%96%91_%EC%82%B0%EC%97%85"
+    ]
+  }
+}

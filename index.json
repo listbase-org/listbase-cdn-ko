@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-28T02:33:35.173Z",
-  "total_datasets": 671,
-  "total_records": 468108,
+  "generated": "2026-12-29T02:24:59.638Z",
+  "total_datasets": 672,
+  "total_records": 468119,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 16
+      "dataset_count": 17
     },
     {
       "id": "history",
@@ -8700,6 +8700,33 @@
         "xlsx": {
           "name": "ko-yeondobyeol-jasallyul_KO.xlsx",
           "size": 8280
+        }
+      }
+    },
+    {
+      "id": "ko-yoyang-seobiseu-yuhyeong",
+      "name": "대한민국 요양서비스 유형 및 제공체계",
+      "category": "health",
+      "record_count": 11,
+      "columns": [
+        "category",
+        "service_type",
+        "description",
+        "provider",
+        "benefit_type",
+        "legal_basis"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EC%9A%94%EC%96%91_%EC%82%B0%EC%97%85",
+      "updated": "2026-12",
+      "size": 6987,
+      "files": {
+        "csv": {
+          "name": "ko-yoyang-seobiseu-yuhyeong_KO.csv",
+          "size": 3504
+        },
+        "xlsx": {
+          "name": "ko-yoyang-seobiseu-yuhyeong_KO.xlsx",
+          "size": 8460
         }
       }
     },
