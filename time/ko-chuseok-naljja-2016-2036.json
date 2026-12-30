@@ -1,0 +1,120 @@
+{
+  "id": "ko-chuseok-naljja-2016-2036",
+  "name": "연도별 추석 날짜 (2016~2036)",
+  "title": "연도별 추석 날짜 (2016~2036)",
+  "description": "2016년부터 2036년까지 대한민국의 추석 양력 날짜와 요일을 정리한 목록이다.",
+  "category": "time",
+  "source": "https://ko.wikipedia.org/wiki/%EC%B6%94%EC%84%9D",
+  "source_url": "https://ko.wikipedia.org/wiki/%EC%B6%94%EC%84%9D",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "string"
+    },
+    {
+      "key": "date",
+      "label": "Date",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": "2016년",
+      "date": "9월 15일 (목)"
+    },
+    {
+      "year": "2017년",
+      "date": "10월 4일 (수)"
+    },
+    {
+      "year": "2018년",
+      "date": "9월 24일 (월)"
+    },
+    {
+      "year": "2019년",
+      "date": "9월 13일 (금)"
+    },
+    {
+      "year": "2020년",
+      "date": "10월 1일 (목)"
+    },
+    {
+      "year": "2021년",
+      "date": "9월 21일 (화)"
+    },
+    {
+      "year": "2022년",
+      "date": "9월 10일 (토)"
+    },
+    {
+      "year": "2023년",
+      "date": "9월 29일 (금)"
+    },
+    {
+      "year": "2024년",
+      "date": "9월 17일 (화)"
+    },
+    {
+      "year": "2025년",
+      "date": "10월 6일 (월)"
+    },
+    {
+      "year": "2026년",
+      "date": "9월 25일 (금)"
+    },
+    {
+      "year": "2027년",
+      "date": "9월 15일 (수)"
+    },
+    {
+      "year": "2028년",
+      "date": "10월 3일 (화)"
+    },
+    {
+      "year": "2029년",
+      "date": "9월 22일 (토)"
+    },
+    {
+      "year": "2030년",
+      "date": "9월 12일 (목)"
+    },
+    {
+      "year": "2031년",
+      "date": "10월 1일 (수)"
+    },
+    {
+      "year": "2032년",
+      "date": "9월 19일 (일)"
+    },
+    {
+      "year": "2033년",
+      "date": "9월 8일 (목)"
+    },
+    {
+      "year": "2034년",
+      "date": "9월 27일 (수)"
+    },
+    {
+      "year": "2035년",
+      "date": "9월 16일 (일)"
+    },
+    {
+      "year": "2036년",
+      "date": "10월 4일 (토)"
+    }
+  ],
+  "meta": {
+    "title": "연도별 추석 날짜 (2016~2036) - Free Download",
+    "description": "2016년부터 2036년까지 대한민국의 추석 양력 날짜와 요일을 정리한 목록이다. Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "연도별 추석 날짜 (2016~2036) | ListBase",
+    "seo_description": "Download 연도별 추석 날짜 (2016~2036) — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/%EC%B6%94%EC%84%9D"
+    ]
+  }
+}

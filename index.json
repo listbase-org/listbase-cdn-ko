@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-29T02:25:19.330Z",
-  "total_datasets": 674,
-  "total_records": 468208,
+  "generated": "2026-12-30T02:25:23.042Z",
+  "total_datasets": 675,
+  "total_records": 468229,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 16
+      "dataset_count": 17
     },
     {
       "id": "tourism",
@@ -15972,6 +15972,29 @@
         "xlsx": {
           "name": "ko-24-jeolgi_KO.xlsx",
           "size": 9351
+        }
+      }
+    },
+    {
+      "id": "ko-chuseok-naljja-2016-2036",
+      "name": "연도별 추석 날짜 (2016~2036)",
+      "category": "time",
+      "record_count": 21,
+      "columns": [
+        "year",
+        "date"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/%EC%B6%94%EC%84%9D",
+      "updated": "2026-12",
+      "size": 2819,
+      "files": {
+        "csv": {
+          "name": "ko-chuseok-naljja-2016-2036_KO.csv",
+          "size": 624
+        },
+        "xlsx": {
+          "name": "ko-chuseok-naljja-2016-2036_KO.xlsx",
+          "size": 7132
         }
       }
     },
