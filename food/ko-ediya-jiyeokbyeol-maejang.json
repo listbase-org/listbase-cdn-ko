@@ -1,0 +1,126 @@
+{
+  "id": "ko-ediya-jiyeokbyeol-maejang",
+  "name": "이디야커피 지역별 매장 수",
+  "title": "이디야커피 지역별 매장 수",
+  "description": "대한민국 시·도별 이디야커피 매장 수와 시·군·구별 매장 분포를 정리한 자료이다.",
+  "category": "food",
+  "source": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EB%94%94%EC%95%BC%EC%BB%A4%ED%94%BC",
+  "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EB%94%94%EC%95%BC%EC%BB%A4%ED%94%BC",
+  "updated": "2026-12",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "province",
+      "label": "Province",
+      "type": "string"
+    },
+    {
+      "key": "district_stores",
+      "label": "District Stores",
+      "type": "string"
+    },
+    {
+      "key": "total_stores",
+      "label": "Total Stores",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "province": "서울특별시",
+      "district_stores": "강남구(37), 강동구(22), 강북구(11), 강서구(29), 관악구(18), 관악구(23), 광진구(18), 구로구(24), 금천구(17), 노원구(19), 도봉구(20), 동대문구(21), 동작구(21), 마포구(29), 서대문구(16), 서초구(28), 성동구(17), 성북구(25), 송파구(32), 양천구(18), 영등포구(36), 용산구(13), 은평구(22), 종로구(27), 중구(20), 중랑구(26)",
+      "total_stores": "589개점"
+    },
+    {
+      "province": "부산광역시",
+      "district_stores": "금정구(7), 기장군(13), 동구(8), 동래구(13), 부산진구(18), 북구(11), 사상구(13), 사하구(9), 서구(5), 수영구(4), 연제구(9), 영도(3), 중구(6), 해운대구(11)",
+      "total_stores": "130개점"
+    },
+    {
+      "province": "대구광역시",
+      "district_stores": "군위군(1), 남구(8), 달서구(22), 달성군(16), 동구(10), 서구(2), 수성구(27), 중구(14)",
+      "total_stores": "100개점"
+    },
+    {
+      "province": "인천광역시",
+      "district_stores": "강화군(3), 계양구(17), 남동구(28), 동구(1), 미추홀구(21), 부평구(27), 서구(30), 연수구(27), 옹진군(1), 중구(10)",
+      "total_stores": "165개점"
+    },
+    {
+      "province": "광주광역시",
+      "district_stores": "광산구(26), 남구(11), 동구(6), 북구(17), 서구(15)",
+      "total_stores": "75개점"
+    },
+    {
+      "province": "대전광역시",
+      "district_stores": "대덕구(4), 동구(7), 서구(24), 유성구(17), 중구(8)",
+      "total_stores": "60개점"
+    },
+    {
+      "province": "울산광역시",
+      "district_stores": "남구(30), 동구(9), 북구(20), 울주군(16), 중구(13)",
+      "total_stores": "88개점"
+    },
+    {
+      "province": "세종특별자치시",
+      "district_stores": "세종특별자치시(20)",
+      "total_stores": "20개점"
+    },
+    {
+      "province": "경기도",
+      "district_stores": "가평군(7), 고양시(53), 과천시(4), 광명시(11), 광주시(9), 군포시(10), 남양주시(53), 동두천시(2), 성남시(53), 수원시(61), 시흥시(28), 안산시(52), 안성시(7), 안양시(26), 양주시(6), 양평군(6), 여주시(14), 연천군(2), 오산시(8), 용인시(51), 의왕시(4), 의정부시(36), 이천시(2), 파주시(19), 평택시(20), 포천시(21), 하남시(22), 화성시(46)",
+      "total_stores": "633개점"
+    },
+    {
+      "province": "강원특별자치도",
+      "district_stores": "강릉시(27), 동해시(5), 삼척시(4), 속초시(9), 양구군(1), 양양군(2), 원주시(23), 인제군(1), 철원군(2), 춘천시(52), 태백시(1), 홍천군(3), 화천군(2), 횡성군(2)",
+      "total_stores": "134개점"
+    },
+    {
+      "province": "충청북도",
+      "district_stores": "괴산군(1), 단양군(1), 보은군(1), 영동군(1), 옥천군(2), 음성군(8), 제천시(12), 증평군(3), 진천군(4), 청주시(55), 충주시(11)",
+      "total_stores": "99개점"
+    },
+    {
+      "province": "충청남도",
+      "district_stores": "계룡시(1), 공주시(4), 금산군(1), 논산시(4), 당진시(8), 보령시(2), 부여군(2), 서산시(9), 서천군(2), 아산시(16), 예산군(4), 천안시(33), 청양군(1), 태안군(2), 홍성군(3)",
+      "total_stores": "92개점"
+    },
+    {
+      "province": "전북특별자치도",
+      "district_stores": "고창군(1), 군산시(10), 김제시(4), 남원시(2), 무주군(1), 부안군(3), 순창군(1), 완주군(3), 익산시(14), 임실군(1), 장수군(1), 전주시(57), 정읍시(3), 진안군(2)",
+      "total_stores": "103개점"
+    },
+    {
+      "province": "전라남도",
+      "district_stores": "고흥군(2), 곡성군(1), 광양시(7), 구례군(1), 나주시(2), 목포시(7), 무안군(5), 순천시(28), 신안군(1), 여수시(27), 영광군(1), 영암군(1), 완도군(1), 장성군(1), 장흥군(1), 진도군(1), 함평군(1), 해남군(2), 화순군(1)",
+      "total_stores": "91개점"
+    },
+    {
+      "province": "경상북도",
+      "district_stores": "경산시(12), 경주시(31), 고령군(1), 구미시(19), 김천시(7), 문경시(3), 봉화군(1), 상주시(3), 성주군(1), 안동시(8), 영덕군(3), 영양군(1), 영주시(5), 영천시(2), 예천군(2), 울진군(4), 청도군(2), 청송군(1), 칠곡군(4), 포항시(22)",
+      "total_stores": "132개점"
+    },
+    {
+      "province": "경상남도",
+      "district_stores": "거제시(11), 거창군(1), 고성군(1), 김해시(28), 남해군(2), 밀양시(5), 사천시(5), 산청군(1), 양산시(13), 의령군(1), 진주시(34), 창녕군(2), 창원시(30), 통영시(4), 하동군(1), 함안군(1), 합천군(2)",
+      "total_stores": "141개점"
+    },
+    {
+      "province": "제주특별자치도",
+      "district_stores": "서귀포시(7), 제주시(12)",
+      "total_stores": "19개점"
+    }
+  ],
+  "meta": {
+    "title": "이디야커피 지역별 매장 수 - Free Download",
+    "description": "대한민국 시·도별 이디야커피 매장 수와 시·군·구별 매장 분포를 정리한 자료이다. Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "이디야커피 지역별 매장 수 | ListBase",
+    "seo_description": "Download 이디야커피 지역별 매장 수 — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/%EC%9D%B4%EB%94%94%EC%95%BC%EC%BB%A4%ED%94%BC"
+    ]
+  }
+}

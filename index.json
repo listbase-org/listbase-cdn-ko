@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-30T02:25:31.730Z",
-  "total_datasets": 676,
-  "total_records": 468241,
+  "generated": "2026-12-30T02:25:40.636Z",
+  "total_datasets": 677,
+  "total_records": 468258,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 17
+      "dataset_count": 18
     },
     {
       "id": "geography",
@@ -4619,6 +4619,30 @@
         "xlsx": {
           "name": "ko-dosibyeol-daepyo-eumsik_KO.xlsx",
           "size": 8126
+        }
+      }
+    },
+    {
+      "id": "ko-ediya-jiyeokbyeol-maejang",
+      "name": "이디야커피 지역별 매장 수",
+      "category": "food",
+      "record_count": 17,
+      "columns": [
+        "province",
+        "district_stores",
+        "total_stores"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EB%94%94%EC%95%BC%EC%BB%A4%ED%94%BC",
+      "updated": "2026-12",
+      "size": 6507,
+      "files": {
+        "csv": {
+          "name": "ko-ediya-jiyeokbyeol-maejang_KO.csv",
+          "size": 3629
+        },
+        "xlsx": {
+          "name": "ko-ediya-jiyeokbyeol-maejang_KO.xlsx",
+          "size": 8472
         }
       }
     },
