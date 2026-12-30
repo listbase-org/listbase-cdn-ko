@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-30T02:25:23.042Z",
-  "total_datasets": 675,
-  "total_records": 468229,
+  "generated": "2026-12-30T02:25:31.730Z",
+  "total_datasets": 676,
+  "total_records": 468241,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 17
+      "dataset_count": 18
     },
     {
       "id": "law",
@@ -9470,6 +9470,30 @@
         "xlsx": {
           "name": "ko-hangugeosik-yeongeo-konglish_KO.xlsx",
           "size": 9484
+        }
+      }
+    },
+    {
+      "id": "ko-hanjaseongeo-yesi",
+      "name": "한국어 한자성어의 한자 표기·발음·의미",
+      "category": "language",
+      "record_count": 12,
+      "columns": [
+        "hanja",
+        "reading",
+        "meaning"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%9E%90%EC%84%B1%EC%96%B4",
+      "updated": "2026-12",
+      "size": 3620,
+      "files": {
+        "csv": {
+          "name": "ko-hanjaseongeo-yesi_KO.csv",
+          "size": 1282
+        },
+        "xlsx": {
+          "name": "ko-hanjaseongeo-yesi_KO.xlsx",
+          "size": 7723
         }
       }
     },

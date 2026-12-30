@@ -1,0 +1,101 @@
+{
+  "id": "ko-hanjaseongeo-yesi",
+  "name": "한국어 한자성어의 한자 표기·발음·의미",
+  "title": "한국어 한자성어의 한자 표기·발음·의미",
+  "description": "한국어에서 쓰이는 한자성어 예시의 한자 표기, 한글 발음과 의미를 정리한 목록이다.",
+  "category": "language",
+  "source": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%9E%90%EC%84%B1%EC%96%B4",
+  "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%9E%90%EC%84%B1%EC%96%B4",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "hanja",
+      "label": "Hanja",
+      "type": "string"
+    },
+    {
+      "key": "reading",
+      "label": "Reading",
+      "type": "string"
+    },
+    {
+      "key": "meaning",
+      "label": "Meaning",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "hanja": "富貴在天",
+      "reading": "부귀재천",
+      "meaning": "부귀를 누리는 일은 하늘의 뜻에 달려있어서 사람의 힘으로는 어찌할 수 없음을 이르는 말"
+    },
+    {
+      "hanja": "焚書坑儒",
+      "reading": "분서갱유",
+      "meaning": "서적을 불태우고 학자들을 땅에 묻어 죽인다는 뜻"
+    },
+    {
+      "hanja": "不勞所得",
+      "reading": "불로소득",
+      "meaning": "노동의 대가로 얻는 소득이 아님."
+    },
+    {
+      "hanja": "桑田碧海",
+      "reading": "상전벽해",
+      "meaning": "뽕나무 밭이 변하여 바다가 됨을 이르는 말로, 세상의 변천이 잦음을 비유"
+    },
+    {
+      "hanja": "十伐之木",
+      "reading": "십벌지목",
+      "meaning": "열번 찍어 안 넘어가는 나무가 없음을 이르는 말"
+    },
+    {
+      "hanja": "苛斂誅求",
+      "reading": "가렴주구",
+      "meaning": "수령이 백성들을 상대로 착취를 가하는 것을 뜻하며, 탐관오리를 비유"
+    },
+    {
+      "hanja": "臥薪嘗膽",
+      "reading": "와신상담",
+      "meaning": "장작 위에 누워서 쓰디쓴 쓸개를 맛본다. 즉 복수를 위해 필사적으로 노력함을 비유."
+    },
+    {
+      "hanja": "我田引水",
+      "reading": "아전인수",
+      "meaning": "자기에게 이롭게만 하려는 것"
+    },
+    {
+      "hanja": "梁上君子",
+      "reading": "양상군자",
+      "meaning": "들보 위의 군자라는 뜻으로, 도둑을 완곡하게 이르는 말."
+    },
+    {
+      "hanja": "烏合之卒",
+      "reading": "오합지졸",
+      "meaning": "아무 규율도 통일도 없이 몰려다니는 무리"
+    },
+    {
+      "hanja": "咸興差使",
+      "reading": "함흥차사",
+      "meaning": "한번 간 사람이 돌아오지 않거나 소식이 없음"
+    },
+    {
+      "hanja": "鷄群一鶴",
+      "reading": "계군일학",
+      "meaning": "닭무리에 한마리에 학"
+    }
+  ],
+  "meta": {
+    "title": "한국어 한자성어의 한자 표기·발음·의미 - Free Download",
+    "description": "한국어에서 쓰이는 한자성어 예시의 한자 표기, 한글 발음과 의미를 정리한 목록이다. Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "한국어 한자성어의 한자 표기·발음·의미 | ListBase",
+    "seo_description": "Download 한국어 한자성어의 한자 표기·발음·의미 — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/%ED%95%9C%EC%9E%90%EC%84%B1%EC%96%B4"
+    ]
+  }
+}
