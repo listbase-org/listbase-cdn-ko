@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-31T02:25:13.031Z",
-  "total_datasets": 678,
-  "total_records": 468277,
+  "generated": "2026-12-31T02:25:24.679Z",
+  "total_datasets": 679,
+  "total_records": 468294,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 17
+      "dataset_count": 18
     },
     {
       "id": "society",
@@ -14063,6 +14063,29 @@
         "xlsx": {
           "name": "ko-choego-gwahak-gisulin-sang_KO.xlsx",
           "size": 8687
+        }
+      }
+    },
+    {
+      "id": "ko-daehanminguk-cheonmundae",
+      "name": "대한민국의 천문대",
+      "category": "science",
+      "record_count": 17,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/분류:대한민국의_천문대",
+      "updated": "2026-12",
+      "size": 5604,
+      "files": {
+        "csv": {
+          "name": "ko-daehanminguk-cheonmundae_KO.csv",
+          "size": 3462
+        },
+        "xlsx": {
+          "name": "ko-daehanminguk-cheonmundae_KO.xlsx",
+          "size": 8448
         }
       }
     },
