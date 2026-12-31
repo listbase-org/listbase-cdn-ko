@@ -1,12 +1,12 @@
 {
   "lang": "ko",
-  "generated": "2026-12-30T02:25:40.636Z",
-  "total_datasets": 677,
-  "total_records": 468258,
+  "generated": "2026-12-31T02:25:13.031Z",
+  "total_datasets": 678,
+  "total_records": 468277,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 16
+      "dataset_count": 17
     },
     {
       "id": "culture",
@@ -126,6 +126,29 @@
         "xlsx": {
           "name": "ko-haeyang-susan-janggwan_KO.xlsx",
           "size": 9786
+        }
+      }
+    },
+    {
+      "id": "ko-hanguk-nonghakja",
+      "name": "대한민국의 농학자",
+      "category": "agriculture",
+      "record_count": 19,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/분류:대한민국의_농학자",
+      "updated": "2026-12",
+      "size": 5319,
+      "files": {
+        "csv": {
+          "name": "ko-hanguk-nonghakja_KO.csv",
+          "size": 3065
+        },
+        "xlsx": {
+          "name": "ko-hanguk-nonghakja_KO.xlsx",
+          "size": 8312
         }
       }
     },
