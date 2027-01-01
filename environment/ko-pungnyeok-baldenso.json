@@ -1,0 +1,114 @@
+{
+  "id": "ko-pungnyeok-baldenso",
+  "name": "대한민국의 풍력 발전소 현황",
+  "title": "대한민국의 풍력 발전소 현황",
+  "description": "한국 위키백과에 등재된 대한민국 풍력 발전소의 준공 시기, 운영 주체, 발전기 및 시설 용량.",
+  "category": "environment",
+  "source": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%ED%92%8D%EB%A0%A5_%EB%B0%9C%EC%A0%84",
+  "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%ED%92%8D%EB%A0%A5_%EB%B0%9C%EC%A0%84",
+  "updated": "2027-01",
+  "record_count": 9,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "completed",
+      "label": "Completed",
+      "type": "string"
+    },
+    {
+      "key": "operator",
+      "label": "Operator",
+      "type": "string"
+    },
+    {
+      "key": "turbines",
+      "label": "Turbines",
+      "type": "string"
+    },
+    {
+      "key": "capacity",
+      "label": "Capacity",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "한경 1단계",
+      "completed": "2004년 2월",
+      "operator": "한국남부발전",
+      "turbines": "NM72c/1500",
+      "capacity": "1500 kW × 4기"
+    },
+    {
+      "name": "영덕",
+      "completed": "2004년 12월",
+      "operator": "유니슨",
+      "turbines": "NM82/1650",
+      "capacity": "1650 kW × 24기"
+    },
+    {
+      "name": "강원 1단계",
+      "completed": "2005년 12월",
+      "operator": "유니슨",
+      "turbines": "V80-2.0",
+      "capacity": "2000 kW × 14기"
+    },
+    {
+      "name": "양양",
+      "completed": "2006년 7월",
+      "operator": "한국중부발전",
+      "turbines": "?",
+      "capacity": "1500 kW × 2기"
+    },
+    {
+      "name": "매봉산",
+      "completed": "?",
+      "operator": "태백시",
+      "turbines": "V52-850, Gamesa?",
+      "capacity": "850 kW × 8기"
+    },
+    {
+      "name": "강원 2단계",
+      "completed": "2006년 10월",
+      "operator": "유니슨",
+      "turbines": "V80-2.0",
+      "capacity": "2000 kW × 35기"
+    },
+    {
+      "name": "군산",
+      "completed": "?",
+      "operator": "전라북도",
+      "turbines": "?",
+      "capacity": "750 kW × 6기 + 850 kW × 4기"
+    },
+    {
+      "name": "한경 2단계",
+      "completed": "2007년 12월",
+      "operator": "한국남부발전",
+      "turbines": "V90-3.0",
+      "capacity": "3000 kW × 5기"
+    },
+    {
+      "name": "성산",
+      "completed": "2009년 3월",
+      "operator": "한국남부발전",
+      "turbines": "V80-2.0",
+      "capacity": "2000 kW × 6기"
+    }
+  ],
+  "meta": {
+    "title": "대한민국의 풍력 발전소 현황 - Free Download",
+    "description": "한국 위키백과에 등재된 대한민국 풍력 발전소의 준공 시기, 운영 주체, 발전기 및 시설 용량. Contains 9 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "대한민국의 풍력 발전소 현황 | ListBase",
+    "seo_description": "Download 대한민국의 풍력 발전소 현황 — 9 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 9 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%ED%92%8D%EB%A0%A5_%EB%B0%9C%EC%A0%84"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2027-01-01T02:21:11.188Z",
-  "total_datasets": 682,
-  "total_records": 468418,
+  "generated": "2027-01-01T02:21:22.439Z",
+  "total_datasets": 683,
+  "total_records": 468427,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 17
+      "dataset_count": 18
     },
     {
       "id": "finance",
@@ -3764,6 +3764,32 @@
         "xlsx": {
           "name": "ko-juyo-pungsuhae_KO.xlsx",
           "size": 10876
+        }
+      }
+    },
+    {
+      "id": "ko-pungnyeok-baldenso",
+      "name": "대한민국의 풍력 발전소 현황",
+      "category": "environment",
+      "record_count": 9,
+      "columns": [
+        "name",
+        "completed",
+        "operator",
+        "turbines",
+        "capacity"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%ED%92%8D%EB%A0%A5_%EB%B0%9C%EC%A0%84",
+      "updated": "2027-01",
+      "size": 3449,
+      "files": {
+        "csv": {
+          "name": "ko-pungnyeok-baldenso_KO.csv",
+          "size": 706
+        },
+        "xlsx": {
+          "name": "ko-pungnyeok-baldenso_KO.xlsx",
+          "size": 7233
         }
       }
     },
