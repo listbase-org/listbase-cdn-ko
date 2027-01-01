@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2026-12-31T02:25:36.090Z",
-  "total_datasets": 680,
-  "total_records": 468326,
+  "generated": "2027-01-01T02:20:58.156Z",
+  "total_datasets": 681,
+  "total_records": 468347,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 17
+      "dataset_count": 18
     },
     {
       "id": "tourism",
@@ -16112,6 +16112,29 @@
         "xlsx": {
           "name": "ko-chuseok-naljja-2016-2036_KO.xlsx",
           "size": 7132
+        }
+      }
+    },
+    {
+      "id": "ko-dano-dates-2017-2037",
+      "name": "연도별 단오 날짜 (2017~2037)",
+      "category": "time",
+      "record_count": 21,
+      "columns": [
+        "year",
+        "date"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/%EB%8B%A8%EC%98%A4",
+      "updated": "2027-01",
+      "size": 2767,
+      "files": {
+        "csv": {
+          "name": "ko-dano-dates-2017-2037_KO.csv",
+          "size": 620
+        },
+        "xlsx": {
+          "name": "ko-dano-dates-2017-2037_KO.xlsx",
+          "size": 7130
         }
       }
     },
