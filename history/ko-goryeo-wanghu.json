@@ -1,0 +1,852 @@
+{
+  "id": "ko-goryeo-wanghu",
+  "name": "고려의 역대 왕후",
+  "title": "고려의 역대 왕후",
+  "description": "고려의 왕후와 황후에 대한 목록으로, 해당 국왕·시호·재위 기간·본관·능호를 포함한다.",
+  "category": "history",
+  "source": "https://ko.wikipedia.org/wiki/%EA%B3%A0%EB%A0%A4%EC%9D%98_%EC%99%95%ED%9B%84_%EB%AA%A9%EB%A1%9D",
+  "source_url": "https://ko.wikipedia.org/wiki/%EA%B3%A0%EB%A0%A4%EC%9D%98_%EC%99%95%ED%9B%84_%EB%AA%A9%EB%A1%9D",
+  "updated": "2027-01",
+  "record_count": 71,
+  "columns": [
+    {
+      "key": "sequence",
+      "label": "Sequence",
+      "type": "string"
+    },
+    {
+      "key": "ruler",
+      "label": "Ruler",
+      "type": "string"
+    },
+    {
+      "key": "posthumous_name",
+      "label": "Posthumous Name",
+      "type": "string"
+    },
+    {
+      "key": "life_years",
+      "label": "Life Years",
+      "type": "string"
+    },
+    {
+      "key": "other_names",
+      "label": "Other Names",
+      "type": "string"
+    },
+    {
+      "key": "tenure",
+      "label": "Tenure",
+      "type": "string"
+    },
+    {
+      "key": "clan",
+      "label": "Clan",
+      "type": "string"
+    },
+    {
+      "key": "tomb",
+      "label": "Tomb",
+      "type": "string"
+    },
+    {
+      "key": "parents",
+      "label": "Parents",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "sequence": "추존",
+      "ruler": "국조; 國祖",
+      "posthumous_name": "정화왕후; 貞和王后",
+      "life_years": "미상",
+      "other_names": "강진의 康辰義",
+      "tenure": "추존",
+      "clan": "신천 강씨; 信川 康氏",
+      "tomb": "",
+      "parents": "강보육 康寶育"
+    },
+    {
+      "sequence": "추존",
+      "ruler": "의조; 懿祖",
+      "posthumous_name": "원창왕후; 元昌王后",
+      "life_years": "미상",
+      "other_names": "용녀 龍女; 저민의 渚旻義; 경헌왕후 景獻王后",
+      "tenure": "추존",
+      "clan": "",
+      "tomb": "",
+      "parents": ""
+    },
+    {
+      "sequence": "추존",
+      "ruler": "세조; 世祖",
+      "posthumous_name": "위숙왕후; 威肅王后",
+      "life_years": "미상",
+      "other_names": "몽부인 夢夫人",
+      "tenure": "추존",
+      "clan": "한씨 韓氏",
+      "tomb": "",
+      "parents": ""
+    },
+    {
+      "sequence": "제1대",
+      "ruler": "태조; 太祖",
+      "posthumous_name": "신혜왕후; 神惠王后",
+      "life_years": "미상",
+      "other_names": "",
+      "tenure": "918년 ~ ?",
+      "clan": "정주 류씨; 貞州 柳氏",
+      "tomb": "현릉; 顯陵",
+      "parents": "류천궁 柳天弓"
+    },
+    {
+      "sequence": "제1대",
+      "ruler": "태조; 太祖",
+      "posthumous_name": "장화왕후; 莊和王后",
+      "life_years": "미상",
+      "other_names": "",
+      "tenure": "",
+      "clan": "나주 오씨; 羅州 吳氏",
+      "tomb": "",
+      "parents": "오다련 吳多憐; 연덕교 連德交"
+    },
+    {
+      "sequence": "제1대",
+      "ruler": "태조; 太祖",
+      "posthumous_name": "신명순성왕후; 神明順成王后",
+      "life_years": "미상",
+      "other_names": "신명순성왕태후; 神明順成王太后",
+      "tenure": "",
+      "clan": "충주 유씨; 忠州 劉氏",
+      "tomb": "",
+      "parents": "유긍달 劉兢達"
+    },
+    {
+      "sequence": "제1대",
+      "ruler": "태조; 太祖",
+      "posthumous_name": "신정왕후; 神靜王后",
+      "life_years": "? ~ 983년",
+      "other_names": "신정대왕태후 神靜大王太后; 신정왕태후 神靜王太后; 명복궁대부인 明福宮大夫人",
+      "tenure": "추존",
+      "clan": "황주 황보씨; 黃州 皇甫氏",
+      "tomb": "수릉; 壽陵",
+      "parents": "황보제공 皇甫悌恭"
+    },
+    {
+      "sequence": "제1대",
+      "ruler": "태조; 太祖",
+      "posthumous_name": "신성왕후; 神成王后",
+      "life_years": "미상",
+      "other_names": "신성왕태후 神成王太后",
+      "tenure": "추존",
+      "clan": "경주 김씨; 慶州 金氏",
+      "tomb": "정릉; 貞陵",
+      "parents": "김억렴 金億廉"
+    },
+    {
+      "sequence": "제1대",
+      "ruler": "태조; 太祖",
+      "posthumous_name": "정덕왕후; 貞德王后",
+      "life_years": "미상",
+      "other_names": "",
+      "tenure": "추존",
+      "clan": "정주 류씨; 貞州 柳氏",
+      "tomb": "",
+      "parents": "류덕영 柳德英"
+    },
+    {
+      "sequence": "제2대",
+      "ruler": "혜종; 惠宗",
+      "posthumous_name": "의화왕후; 義和王后",
+      "life_years": "미상",
+      "other_names": "",
+      "tenure": "943년~ ?",
+      "clan": "진주 임씨; 鎭州 林氏",
+      "tomb": "순릉; 順陵",
+      "parents": "임희 林曦"
+    },
+    {
+      "sequence": "제3대",
+      "ruler": "정종; 定宗",
+      "posthumous_name": "문공왕후; 文恭王后",
+      "life_years": "미상",
+      "other_names": "",
+      "tenure": "945년~ ?",
+      "clan": "승주 박씨; 昇州 朴氏",
+      "tomb": "안릉; 安陵",
+      "parents": "박영규 朴英規; 국대부인 견씨 國大夫人 甄氏"
+    },
+    {
+      "sequence": "제3대",
+      "ruler": "정종; 定宗",
+      "posthumous_name": "문성왕후; 文成王后",
+      "life_years": "미상",
+      "other_names": "",
+      "tenure": "",
+      "clan": "승주 박씨; 昇州 朴氏",
+      "tomb": "",
+      "parents": "박영규 朴英規; 국대부인 견씨 國大夫人 甄氏"
+    },
+    {
+      "sequence": "제4대",
+      "ruler": "광종; 光宗",
+      "posthumous_name": "대목왕후; 大穆王后",
+      "life_years": "미상",
+      "other_names": "",
+      "tenure": "949년 ~ ?",
+      "clan": "황주 황보씨; 黃州 皇甫氏",
+      "tomb": "",
+      "parents": "태조 太祖; 신정왕후 神靜王后"
+    },
+    {
+      "sequence": "제5대",
+      "ruler": "경종; 景宗",
+      "posthumous_name": "헌숙왕후; 獻肅王后",
+      "life_years": "미상",
+      "other_names": "헌승황후 憲承皇后",
+      "tenure": "",
+      "clan": "경주 김씨; 慶州 金氏",
+      "tomb": "영릉; 榮陵",
+      "parents": "신라 경순왕 敬順王"
+    },
+    {
+      "sequence": "제5대",
+      "ruler": "경종; 景宗",
+      "posthumous_name": "헌의왕후; 獻懿王后",
+      "life_years": "미상",
+      "other_names": "",
+      "tenure": "",
+      "clan": "충주 유씨; 忠州 劉氏",
+      "tomb": "",
+      "parents": "문원대왕 文元大王; 문혜왕후 文惠王后"
+    },
+    {
+      "sequence": "제5대",
+      "ruler": "경종; 景宗",
+      "posthumous_name": "헌애왕후; 獻哀王后",
+      "life_years": "964년 ~ 1029년",
+      "other_names": "천추태후 千秋太后; 헌애왕태후 獻哀王太后",
+      "tenure": "? ~ ?",
+      "clan": "황주 황보씨; 黃州 皇甫氏",
+      "tomb": "유릉; 幽陵",
+      "parents": "대종 戴宗; 선의왕후 宣義王后"
+    },
+    {
+      "sequence": "제5대",
+      "ruler": "경종; 景宗",
+      "posthumous_name": "헌정왕후; 獻貞王后",
+      "life_years": "? ~ 992년; 993년",
+      "other_names": "효숙인혜순성대왕태후; 孝肅仁惠順聖大王太后; 효숙왕태후 孝肅王太后",
+      "tenure": "? ~ ?",
+      "clan": "황주 황보씨; 黃州 皇甫氏",
+      "tomb": "원릉; 元陵",
+      "parents": "대종 戴宗; 선의왕후 宣義王后"
+    },
+    {
+      "sequence": "추존",
+      "ruler": "대종; 戴宗",
+      "posthumous_name": "선의왕후; 宣義王后",
+      "life_years": "미상",
+      "other_names": "선의태후 宣義太后",
+      "tenure": "추존",
+      "clan": "정주 류씨; 貞州 柳氏",
+      "tomb": "태릉; 泰陵",
+      "parents": "태조 太祖; 정덕왕후 貞德王后"
+    },
+    {
+      "sequence": "제6대",
+      "ruler": "성종; 成宗",
+      "posthumous_name": "문덕왕후; 文德王后",
+      "life_years": "미상",
+      "other_names": "",
+      "tenure": "981년 ~ ?",
+      "clan": "충주 유씨; 忠州 劉氏",
+      "tomb": "강릉; 康陵",
+      "parents": "광종 光宗; 대목왕후 大穆王后"
+    },
+    {
+      "sequence": "제6대",
+      "ruler": "성종; 成宗",
+      "posthumous_name": "문화왕후; 文和王后",
+      "life_years": "미상",
+      "other_names": "대비 大妃; 연흥궁주 延興宮主; 현덕궁주 玄德宮主",
+      "tenure": "추존",
+      "clan": "선주 김씨; 善州 金氏",
+      "tomb": "",
+      "parents": "김원숭 金元崇; 화의군대부인 왕씨 和義郡大夫人 王氏"
+    },
+    {
+      "sequence": "제7대",
+      "ruler": "목종; 穆宗",
+      "posthumous_name": "선정왕후; 宣正王后",
+      "life_years": "미상",
+      "other_names": "",
+      "tenure": "",
+      "clan": "충주 유씨; 忠州 劉氏",
+      "tomb": "의릉; 義陵",
+      "parents": "홍덕원군 弘德院君; 문덕왕후 文德王后"
+    },
+    {
+      "sequence": "추존",
+      "ruler": "안종; 安宗",
+      "posthumous_name": "효숙왕태후; 孝肅王太后",
+      "life_years": "? ~ 992년; 993년",
+      "other_names": "효숙인혜순성대왕태후; 孝肅仁惠順聖大王太后; 헌정왕후 獻貞王后",
+      "tenure": "추존",
+      "clan": "황주 황보씨; 黃州 皇甫氏",
+      "tomb": "원릉; 元陵",
+      "parents": "대종 戴宗; 선의왕후 宣義王后"
+    },
+    {
+      "sequence": "제8대",
+      "ruler": "현종; 顯宗",
+      "posthumous_name": "원정왕후; 元貞王后",
+      "life_years": "? ~ 1018년",
+      "other_names": "현덕왕후 玄德王后",
+      "tenure": "1009년 ~ 1018년",
+      "clan": "선주 김씨; 善州 金氏",
+      "tomb": "화릉; 和陵",
+      "parents": "성종 成宗; 문화왕후 文和王后"
+    },
+    {
+      "sequence": "제8대",
+      "ruler": "현종; 顯宗",
+      "posthumous_name": "원화왕후; 元和王后",
+      "life_years": "미상",
+      "other_names": "상춘전왕비 常春殿王妃; 항춘전왕비 恒春殿王妃",
+      "tenure": "",
+      "clan": "경주 최씨; 慶州 崔氏",
+      "tomb": "",
+      "parents": "성종 成宗; 연창궁부인 최씨 延昌宮夫人 崔氏"
+    },
+    {
+      "sequence": "제8대",
+      "ruler": "현종; 顯宗",
+      "posthumous_name": "원성왕후; 元成王后",
+      "life_years": "? ~ 1028년",
+      "other_names": "원성왕태후 元成王太后; 연경궁주 延慶宮主; 연경원주 延慶院主",
+      "tenure": "1022년 ~ 1028년",
+      "clan": "안산 김씨; 安山 金氏",
+      "tomb": "명릉; 明陵",
+      "parents": "김은부 金殷傅; 안산군대부인 이씨 安山郡大夫人 李氏"
+    },
+    {
+      "sequence": "제8대",
+      "ruler": "현종; 顯宗",
+      "posthumous_name": "원혜왕후; 元惠王后",
+      "life_years": "? ~ 1022년",
+      "other_names": "원혜태후 元惠太后; 평경왕후 平敬王后; 연덕궁주 延德宮主; 안복궁주 安福宮主",
+      "tenure": "추존",
+      "clan": "안산 김씨; 安山 金氏",
+      "tomb": "회릉; 懷陵",
+      "parents": "김은부 金殷傅; 안산군대부인 이씨 安山郡大夫人 李氏"
+    },
+    {
+      "sequence": "제8대",
+      "ruler": "현종; 顯宗",
+      "posthumous_name": "원용왕후; 元容王后",
+      "life_years": "미상",
+      "other_names": "",
+      "tenure": "추존",
+      "clan": "정주 류씨; 貞州 柳氏",
+      "tomb": "",
+      "parents": "경장태자 敬章太子"
+    },
+    {
+      "sequence": "제8대",
+      "ruler": "현종; 顯宗",
+      "posthumous_name": "원목왕후; 元穆王后",
+      "life_years": "? ~ 1057년",
+      "other_names": "숙비 淑妃; 흥성궁주 興盛宮主",
+      "tenure": "추존",
+      "clan": "이천 서씨; 利川 徐氏",
+      "tomb": "",
+      "parents": "서눌 徐訥; 이천군대부인 최씨 利川郡大夫人 崔氏"
+    },
+    {
+      "sequence": "제8대",
+      "ruler": "현종; 顯宗",
+      "posthumous_name": "원평왕후; 元平王后",
+      "life_years": "? ~ 1028년",
+      "other_names": "",
+      "tenure": "추존",
+      "clan": "안산 김씨; 安山 金氏",
+      "tomb": "의릉; 宜陵",
+      "parents": "김은부 金殷傅; 안산군대부인 이씨 安山郡大夫人 李氏"
+    },
+    {
+      "sequence": "제9대",
+      "ruler": "덕종; 德宗",
+      "posthumous_name": "경성왕후; 敬成王后",
+      "life_years": "? ~ 1086년",
+      "other_names": "",
+      "tenure": "1034년",
+      "clan": "경주 김씨; 慶州 金氏",
+      "tomb": "질릉; 質陵",
+      "parents": "현종 顯宗; 원순숙비 김씨 元順淑妃 金氏"
+    },
+    {
+      "sequence": "제9대",
+      "ruler": "덕종; 德宗",
+      "posthumous_name": "경목현비; 敬穆賢妃",
+      "life_years": "미상",
+      "other_names": "",
+      "tenure": "1031년 ~ 1034년",
+      "clan": "왕씨 王氏",
+      "tomb": "",
+      "parents": "왕가도 王可道; 개성군부인 김씨 開城郡夫人 金氏"
+    },
+    {
+      "sequence": "제9대",
+      "ruler": "덕종; 德宗",
+      "posthumous_name": "효사왕후; 孝思王后",
+      "life_years": "미상",
+      "other_names": "",
+      "tenure": "추존",
+      "clan": "안산 김씨; 安山 金氏",
+      "tomb": "",
+      "parents": "현종 顯宗; 원혜왕후 元惠王后"
+    },
+    {
+      "sequence": "제10대",
+      "ruler": "정종; 靖宗",
+      "posthumous_name": "용신왕후; 容信王后",
+      "life_years": "? ~ 1036년",
+      "other_names": "정신왕비 定信王妃; 혜비 惠妃; 연흥궁주 延興宮主",
+      "tenure": "1035년 ~ 1036년",
+      "clan": "단주 한씨; 湍州 韓氏",
+      "tomb": "현릉; 玄陵",
+      "parents": "한조 韓祚"
+    },
+    {
+      "sequence": "제10대",
+      "ruler": "정종; 靖宗",
+      "posthumous_name": "용의왕후; 容懿王后",
+      "life_years": "미상",
+      "other_names": "여비 麗妃; 현덕궁주 玄德宮主; 창성궁주 昌盛宮主",
+      "tenure": "1040년 ~ ?",
+      "clan": "단주 한씨; 湍州 韓氏",
+      "tomb": "",
+      "parents": "한조 韓祚"
+    },
+    {
+      "sequence": "제10대",
+      "ruler": "정종; 靖宗",
+      "posthumous_name": "용목왕후; 容穆王后",
+      "life_years": "미상",
+      "other_names": "",
+      "tenure": "",
+      "clan": "이씨 李氏",
+      "tomb": "",
+      "parents": "이품언 李稟焉"
+    },
+    {
+      "sequence": "제11대",
+      "ruler": "문종; 文宗",
+      "posthumous_name": "인평왕후; 仁平王后",
+      "life_years": "미상",
+      "other_names": "",
+      "tenure": "",
+      "clan": "안산 김씨; 安山 金氏",
+      "tomb": "",
+      "parents": "현종 顯宗; 원성왕후 元成王后"
+    },
+    {
+      "sequence": "제11대",
+      "ruler": "문종; 文宗",
+      "posthumous_name": "인예왕후; 仁睿王后",
+      "life_years": "? ~ 1092년",
+      "other_names": "인예순덕태후 仁睿順德太后; 연덕궁주 延德宮主",
+      "tenure": "1052년 ~ 1083년",
+      "clan": "인주 이씨; 仁州 李氏",
+      "tomb": "대릉; 戴陵",
+      "parents": "이자연 李子淵; 계림국대부인 김씨 鷄林國大夫人 金氏"
+    },
+    {
+      "sequence": "제12대",
+      "ruler": "순종; 順宗",
+      "posthumous_name": "정의왕후; 貞懿王后",
+      "life_years": "미상",
+      "other_names": "",
+      "tenure": "추존",
+      "clan": "개성 왕씨; 開城 王氏",
+      "tomb": "",
+      "parents": "평양공 平壤公 왕기 王基"
+    },
+    {
+      "sequence": "제12대",
+      "ruler": "순종; 順宗",
+      "posthumous_name": "선희왕후; 宣禧王后",
+      "life_years": "? ~ 1126년",
+      "other_names": "연복궁주 延福宮主",
+      "tenure": "추존",
+      "clan": "경주 김씨; 慶州 金氏",
+      "tomb": "성릉; 成陵",
+      "parents": "김양검 金良儉"
+    },
+    {
+      "sequence": "제13대",
+      "ruler": "선종; 宣宗",
+      "posthumous_name": "정신현비; 貞信賢妃",
+      "life_years": "미상",
+      "other_names": "국원공비 國原公妃",
+      "tenure": "",
+      "clan": "인주 이씨; 仁州 李氏",
+      "tomb": "",
+      "parents": "이예 李預"
+    },
+    {
+      "sequence": "제13대",
+      "ruler": "선종; 宣宗",
+      "posthumous_name": "사숙왕후; 思肅王后",
+      "life_years": "? ~ 1107년",
+      "other_names": "사숙태후 思肅太后; 연화궁비 延和宮妃",
+      "tenure": "1083년 ~ 1094년",
+      "clan": "인주 이씨; 仁州 李氏",
+      "tomb": "인릉; 仁陵",
+      "parents": "이석 李碩"
+    },
+    {
+      "sequence": "제15대",
+      "ruler": "숙종; 肅宗",
+      "posthumous_name": "명의왕후; 明懿王后",
+      "life_years": "? ~ 1112년",
+      "other_names": "명의왕태후 明懿王太后; 연덕궁주 延德宮主; 명복궁주 明福宮主",
+      "tenure": "1099년 ~ 1105년",
+      "clan": "정주 류씨; 貞州 柳氏",
+      "tomb": "숭릉; 崇陵",
+      "parents": "유홍 柳洪; 낙랑국대부인 김씨 樂浪國大夫人 金氏"
+    },
+    {
+      "sequence": "제16대",
+      "ruler": "예종; 睿宗",
+      "posthumous_name": "경화왕후; 敬和王后",
+      "life_years": "1079년 ~ 1109년",
+      "other_names": "연화궁주 延和宮主; 연화공주 延和公主",
+      "tenure": "1106년 ~ 1109년",
+      "clan": "인주 이씨; 仁州 李氏",
+      "tomb": "자릉; 慈陵",
+      "parents": "선종 宣宗; 정신현비 이씨 貞信賢妃 李氏"
+    },
+    {
+      "sequence": "제16대",
+      "ruler": "예종; 睿宗",
+      "posthumous_name": "순덕왕후; 順德王后",
+      "life_years": "1094년 ~ 1118년",
+      "other_names": "문경왕태후 文敬王太后; 연덕궁주 延德宮主",
+      "tenure": "1114년 ~ 1118년",
+      "clan": "",
+      "tomb": "수릉; 綏陵",
+      "parents": "이자겸 李資謙; 변한국대부인 최씨 卞韓國大夫人 崔氏"
+    },
+    {
+      "sequence": "제16대",
+      "ruler": "예종; 睿宗",
+      "posthumous_name": "문정왕후; 文貞王后",
+      "life_years": "? ~ 1138년",
+      "other_names": "귀비 貴妃",
+      "tenure": "추존",
+      "clan": "개성 왕씨; 開城 王氏",
+      "tomb": "",
+      "parents": "진한공 辰韓公 왕유王愉"
+    },
+    {
+      "sequence": "제17대",
+      "ruler": "인종; 仁宗",
+      "posthumous_name": "폐비 이씨; 廢妃 李氏",
+      "life_years": "? ~ 1139년",
+      "other_names": "연덕궁주 延德宮主",
+      "tenure": "1124년 ~ 1126년",
+      "clan": "인주 이씨; 仁州 李氏",
+      "tomb": "",
+      "parents": "이자겸 李資謙; 변한국대부인 최씨 卞韓國大夫人 崔氏"
+    },
+    {
+      "sequence": "제17대",
+      "ruler": "인종; 仁宗",
+      "posthumous_name": "폐비 이씨; 廢妃 李氏",
+      "life_years": "? ~ 1195년",
+      "other_names": "복창원주 福昌院主",
+      "tenure": "1125년 ~ 1126년",
+      "clan": "인주 이씨; 仁州 李氏",
+      "tomb": "",
+      "parents": "이자겸 李資謙; 변한국대부인 최씨 卞韓國大夫人 崔氏"
+    },
+    {
+      "sequence": "제17대",
+      "ruler": "인종; 仁宗",
+      "posthumous_name": "공예왕후; 恭睿王后",
+      "life_years": "1109년 ~ 1183년",
+      "other_names": "공예태후 恭睿太后; 연덕궁주 延德宮主",
+      "tenure": "1129년 ~ 1146년",
+      "clan": "장흥 임씨; 長興 任氏",
+      "tomb": "순릉; 純陵",
+      "parents": "임원후 任元厚; 진한국대부인 이씨 辰韓國大夫人 李氏"
+    },
+    {
+      "sequence": "제17대",
+      "ruler": "인종; 仁宗",
+      "posthumous_name": "선평왕후; 宣平王后",
+      "life_years": "? ~ 1179년",
+      "other_names": "왕태비 王太妃; 연수궁주 延壽宮主",
+      "tenure": "추존",
+      "clan": "김씨; 金氏",
+      "tomb": "",
+      "parents": "김선 金璿"
+    },
+    {
+      "sequence": "제18대",
+      "ruler": "의종; 毅宗",
+      "posthumous_name": "장경왕후; 莊敬王后",
+      "life_years": "미상",
+      "other_names": "흥덕궁주 興德宮主",
+      "tenure": "1146년 ~ ?",
+      "clan": "김씨 金氏",
+      "tomb": "",
+      "parents": "강릉공 江陵公 왕온 王溫; 김씨 金氏"
+    },
+    {
+      "sequence": "제18대",
+      "ruler": "의종; 毅宗",
+      "posthumous_name": "장선왕후; 莊宣王后",
+      "life_years": "미상",
+      "other_names": "",
+      "tenure": "1148년 ~ ?",
+      "clan": "최씨 崔氏",
+      "tomb": "",
+      "parents": "최단 崔端"
+    },
+    {
+      "sequence": "제19대",
+      "ruler": "명종; 明宗",
+      "posthumous_name": "의정왕후; 義靜王后",
+      "life_years": "미상",
+      "other_names": "광정태후 光靖太后; 경순왕후 景順王后",
+      "tenure": "추존",
+      "clan": "김씨 金氏",
+      "tomb": "지릉; 智陵",
+      "parents": "강릉공 江陵公 왕온 王溫; 김씨 金氏"
+    },
+    {
+      "sequence": "제20대",
+      "ruler": "신종; 神宗",
+      "posthumous_name": "선정왕후; 宣靖王后",
+      "life_years": "? ~ 1222년",
+      "other_names": "선정태후 宣靖太后",
+      "tenure": "1197년 ~ 1204년",
+      "clan": "김씨 金氏",
+      "tomb": "진릉; 眞陵",
+      "parents": "강릉공 江陵公 왕온 王溫; 김씨 金氏"
+    },
+    {
+      "sequence": "제21대",
+      "ruler": "희종; 熙宗",
+      "posthumous_name": "성평왕후; 成平王后",
+      "life_years": "? ~ 1247년",
+      "other_names": "함평궁주 咸平宮主",
+      "tenure": "1211년",
+      "clan": "장흥 임씨; 長興 任氏",
+      "tomb": "소릉; 紹陵",
+      "parents": "영인후 寧仁侯 왕진 王稹; 연희궁주 延禧宮主"
+    },
+    {
+      "sequence": "제22대",
+      "ruler": "강종; 康宗",
+      "posthumous_name": "사평왕후; 思平王后",
+      "life_years": "미상",
+      "other_names": "태자비 太子妃",
+      "tenure": "추존",
+      "clan": "전주 이씨; 全州 李氏",
+      "tomb": "",
+      "parents": "이의방 李義方; 조씨 曺氏"
+    },
+    {
+      "sequence": "제22대",
+      "ruler": "강종; 康宗",
+      "posthumous_name": "원덕왕후; 元德王后",
+      "life_years": "? ~ 1239년",
+      "other_names": "원덕태후 元德太后; 연덕궁주 延德宮主",
+      "tenure": "1212년 ~ 1213년",
+      "clan": "유씨 柳氏",
+      "tomb": "곤릉; 坤陵",
+      "parents": "신안후 信安侯 왕성 王珹; 창락궁주 昌樂宮主"
+    },
+    {
+      "sequence": "제23대",
+      "ruler": "고종; 高宗",
+      "posthumous_name": "안혜왕후; 安惠王后",
+      "life_years": "? ~ 1232년",
+      "other_names": "안혜태후 安惠太后; 승복궁주 承福宮主",
+      "tenure": "1218년 ~ 1232년",
+      "clan": "유씨 柳氏",
+      "tomb": "",
+      "parents": "희종 熙宗; 성평왕후 成平王后"
+    },
+    {
+      "sequence": "제24대",
+      "ruler": "원종; 元宗",
+      "posthumous_name": "정순왕후; 靜順王后",
+      "life_years": "1222년 ~ 1237년",
+      "other_names": "순경태후 順敬王后; 경순왕후 敬順王后; 경목현비 敬穆賢妃",
+      "tenure": "추존",
+      "clan": "경주 김씨; 慶州 金氏",
+      "tomb": "가릉; 嘉陵",
+      "parents": "김약선 金若先; 우봉 최씨 牛峯 崔氏"
+    },
+    {
+      "sequence": "제24대",
+      "ruler": "원종; 元宗",
+      "posthumous_name": "경창궁주; 慶昌宮主",
+      "life_years": "미상",
+      "other_names": "",
+      "tenure": "1260년 ~ 1274년",
+      "clan": "유씨 柳氏",
+      "tomb": "",
+      "parents": "신안공 新安公 왕전 王佺; 가순궁주 嘉順宮主"
+    },
+    {
+      "sequence": "제25대",
+      "ruler": "충렬왕; 忠烈王",
+      "posthumous_name": "장목왕후; 莊穆王后",
+      "life_years": "1259년 ~ 1297년",
+      "other_names": "홀도로게리미실 忽都魯揭里迷失; 제국대장공주 齊國大長公主; 인명태후 仁明太后; 원성공주 元成公主; 안평공주 安平公主",
+      "tenure": "1274년 ~ 1297년",
+      "clan": "보르지긴씨; Боржигин,; 博爾濟吉特,; 孛兒支斤",
+      "tomb": "고릉; 高陵",
+      "parents": "원 세조 世祖 쿠빌라이; 예쉬진 카둔 阿速眞 可敦"
+    },
+    {
+      "sequence": "제26대",
+      "ruler": "충선왕; 忠宣王",
+      "posthumous_name": "계국대장공주; 薊國大長公主",
+      "life_years": "? ~ 1315년",
+      "other_names": "부다시리 寶塔實憐; 한국장공주 韓國長公主",
+      "tenure": "1298년; 1308년 ~ 1313년",
+      "clan": "보르지긴씨; Боржигин,; 博爾濟吉特,; 孛兒支斤",
+      "tomb": "",
+      "parents": "원 현종 顯宗"
+    },
+    {
+      "sequence": "제27대",
+      "ruler": "충숙왕; 忠肅王",
+      "posthumous_name": "공원왕후; 恭元王后",
+      "life_years": "1298년 ~ 1380년",
+      "other_names": "명덕태후 明德太后; 숭경왕태후 崇敬王太后; 덕비 德妃",
+      "tenure": "1313년? ~ 1330년?; 1332년? ~ 1339년?",
+      "clan": "남양 홍씨; 南陽 洪氏",
+      "tomb": "영릉; 令陵",
+      "parents": "홍규 洪奎; 삼한국대부인 김씨 三韓國大夫人 金氏"
+    },
+    {
+      "sequence": "제27대",
+      "ruler": "충숙왕; 忠肅王",
+      "posthumous_name": "복국장공주; 濮國長公主",
+      "life_years": "? ~ 1319년",
+      "other_names": "역련진팔자 亦憐眞八刺; 역련지반 亦憐只班; 정화공주 靖和公主",
+      "tenure": "1316년 ~ 1319년",
+      "clan": "보르지긴씨; Боржигин,; 博爾濟吉特,; 孛兒支斤",
+      "tomb": "",
+      "parents": "원나라 영왕 營王; 에센테무르 也先帖木兒"
+    },
+    {
+      "sequence": "제27대",
+      "ruler": "충숙왕; 忠肅王",
+      "posthumous_name": "조국장공주; 曹國長公主",
+      "life_years": "1308년 ~ 1325년",
+      "other_names": "킴돈 金童",
+      "tenure": "1324년 ~ 1325년",
+      "clan": "보르지긴씨; Боржигин,; 博爾濟吉特,; 孛兒支斤",
+      "tomb": "",
+      "parents": "원나라 위왕 魏王 에무게 阿木哥"
+    },
+    {
+      "sequence": "제27대",
+      "ruler": "충숙왕; 忠肅王",
+      "posthumous_name": "숙공휘령공주; 肅恭徽寧公主",
+      "life_years": "? ~ 1344년",
+      "other_names": "바얀쿠두 伯顔忽都; 경화공주 慶華公主",
+      "tenure": "1332년 ~ 1339년",
+      "clan": "보르지긴씨; Боржигин,; 博爾濟吉特,; 孛兒支斤",
+      "tomb": "",
+      "parents": ""
+    },
+    {
+      "sequence": "제28대",
+      "ruler": "충혜왕; 忠惠王",
+      "posthumous_name": "정순숙의공주; 貞順淑儀公主",
+      "life_years": "? ~ 1375년",
+      "other_names": "이렌첸빤 亦憐眞班; 덕녕공주 德寧公主",
+      "tenure": "1330년 ~ 1332년; 1339년 ~ 1344년",
+      "clan": "보르지긴씨; Боржигин,; 博爾濟吉特,; 孛兒支斤",
+      "tomb": "경릉; 頃陵",
+      "parents": "원나라 진서무정왕 鎭西武靖王; 초스발 焦八"
+    },
+    {
+      "sequence": "제28대",
+      "ruler": "충혜왕; 忠惠王",
+      "posthumous_name": "희비 윤씨; 禧妃 尹氏",
+      "life_years": "? ~ 1380년",
+      "other_names": "",
+      "tenure": "",
+      "clan": "파평 윤씨; 坡平 尹氏",
+      "tomb": "",
+      "parents": "윤계종 尹繼宗; 여흥 민씨 驪興 閔氏"
+    },
+    {
+      "sequence": "제31대",
+      "ruler": "공민왕; 恭愍王",
+      "posthumous_name": "노국대장공주; 魯國大長公主",
+      "life_years": "? ~ 1365년",
+      "other_names": "보탑실리 寶塔失里; 인덕태후 仁德太后; 인덕왕후 仁德王后; 승의공주 承懿公主; 왕가진 王佳珍",
+      "tenure": "1351년 ~ 1365년",
+      "clan": "보르지긴씨; Боржигин,; 博爾濟吉特,; 孛兒支斤",
+      "tomb": "정릉; 正陵",
+      "parents": "위왕 魏王 베이르테무르 孛羅帖木兒"
+    },
+    {
+      "sequence": "제31대",
+      "ruler": "공민왕; 恭愍王",
+      "posthumous_name": "순정왕후; 順靜王后",
+      "life_years": "미상",
+      "other_names": "궁인 한씨 宮人 韓氏",
+      "tenure": "추존",
+      "clan": "곡산 한씨; 谷山 韓氏",
+      "tomb": "의릉; 懿陵",
+      "parents": "면양부원대군 沔陽府院大君 한준 韓俊; 한씨 韓氏"
+    },
+    {
+      "sequence": "제32대",
+      "ruler": "우왕; 禑王",
+      "posthumous_name": "근비 이씨; 謹妃 李氏",
+      "life_years": "미상",
+      "other_names": "",
+      "tenure": "1379년 ~ 1388년",
+      "clan": "고성 이씨; 固城 李氏",
+      "tomb": "",
+      "parents": "이림 李琳"
+    },
+    {
+      "sequence": "제34대",
+      "ruler": "공양왕; 恭讓王",
+      "posthumous_name": "순비 노씨; 順妃 盧氏",
+      "life_years": "미상",
+      "other_names": "",
+      "tenure": "1389년 ~ 1392년",
+      "clan": "교하 노씨; 交河 盧氏",
+      "tomb": "고릉; 高陵",
+      "parents": "제효공 齊孝公 노진 盧稹; 명의비 홍씨 明懿妃 洪氏"
+    }
+  ],
+  "meta": {
+    "title": "고려의 역대 왕후 - Free Download",
+    "description": "고려의 왕후와 황후에 대한 목록으로, 해당 국왕·시호·재위 기간·본관·능호를 포함한다. Contains 71 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "고려의 역대 왕후 | ListBase",
+    "seo_description": "Download 고려의 역대 왕후 — 71 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 71 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/%EA%B3%A0%EB%A0%A4%EC%9D%98_%EC%99%95%ED%9B%84_%EB%AA%A9%EB%A1%9D"
+    ]
+  }
+}

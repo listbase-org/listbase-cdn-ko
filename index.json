@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2027-01-01T02:20:58.156Z",
-  "total_datasets": 681,
-  "total_records": 468347,
+  "generated": "2027-01-01T02:21:11.188Z",
+  "total_datasets": 682,
+  "total_records": 468418,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 17
+      "dataset_count": 18
     },
     {
       "id": "language",
@@ -9045,6 +9045,36 @@
         "xlsx": {
           "name": "ko-goryeo-gugwang_KO.xlsx",
           "size": 9991
+        }
+      }
+    },
+    {
+      "id": "ko-goryeo-wanghu",
+      "name": "고려의 역대 왕후",
+      "category": "history",
+      "record_count": 71,
+      "columns": [
+        "sequence",
+        "ruler",
+        "posthumous_name",
+        "life_years",
+        "other_names",
+        "tenure",
+        "clan",
+        "tomb",
+        "parents"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/%EA%B3%A0%EB%A0%A4%EC%9D%98_%EC%99%95%ED%9B%84_%EB%AA%A9%EB%A1%9D",
+      "updated": "2027-01",
+      "size": 29920,
+      "files": {
+        "csv": {
+          "name": "ko-goryeo-wanghu_KO.csv",
+          "size": 15100
+        },
+        "xlsx": {
+          "name": "ko-goryeo-wanghu_KO.xlsx",
+          "size": 14183
         }
       }
     },
