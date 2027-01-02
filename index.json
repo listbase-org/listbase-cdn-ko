@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2027-01-02T02:20:30.872Z",
-  "total_datasets": 685,
-  "total_records": 468480,
+  "generated": "2027-01-02T02:20:43.613Z",
+  "total_datasets": 686,
+  "total_records": 468529,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 17
+      "dataset_count": 18
     },
     {
       "id": "sports",
@@ -14855,6 +14855,31 @@
         "xlsx": {
           "name": "ko-ingu-donghyang_KO.xlsx",
           "size": 10856
+        }
+      }
+    },
+    {
+      "id": "ko-jaeoe-hanin-2023",
+      "name": "국가별 재외한인 현황 (2023)",
+      "category": "society",
+      "record_count": 49,
+      "columns": [
+        "continent",
+        "country",
+        "population",
+        "share"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/재외한인",
+      "updated": "2027-01",
+      "size": 7854,
+      "files": {
+        "csv": {
+          "name": "ko-jaeoe-hanin-2023_KO.csv",
+          "size": 2171
+        },
+        "xlsx": {
+          "name": "ko-jaeoe-hanin-2023_KO.xlsx",
+          "size": 8538
         }
       }
     },

@@ -1,0 +1,340 @@
+{
+  "id": "ko-jaeoe-hanin-2023",
+  "name": "국가별 재외한인 현황 (2023)",
+  "title": "국가별 재외한인 현황 (2023)",
+  "description": "외교부 2023년 통계에 따른 대륙 및 국가별 재외한인 수와 비율.",
+  "category": "society",
+  "source": "https://ko.wikipedia.org/wiki/재외한인",
+  "source_url": "https://ko.wikipedia.org/wiki/재외한인",
+  "updated": "2027-01",
+  "record_count": 49,
+  "columns": [
+    {
+      "key": "continent",
+      "label": "Continent",
+      "type": "string"
+    },
+    {
+      "key": "country",
+      "label": "Country",
+      "type": "string"
+    },
+    {
+      "key": "population",
+      "label": "Population",
+      "type": "string"
+    },
+    {
+      "key": "share",
+      "label": "Share",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "continent": "아메리카",
+      "country": "미국",
+      "population": "2,615,419",
+      "share": "36.94%"
+    },
+    {
+      "continent": "아시아",
+      "country": "중화인민공화국",
+      "population": "2,109,727",
+      "share": "29.78%"
+    },
+    {
+      "continent": "아시아",
+      "country": "일본",
+      "population": "802,118",
+      "share": "11.33%"
+    },
+    {
+      "continent": "아메리카",
+      "country": "캐나다",
+      "population": "247,362",
+      "share": "3.49%"
+    },
+    {
+      "continent": "아시아",
+      "country": "베트남",
+      "population": "178,122",
+      "share": "2.52%"
+    },
+    {
+      "continent": "아시아",
+      "country": "우즈베키스탄",
+      "population": "174,490",
+      "share": "2.46%"
+    },
+    {
+      "continent": "오세아니아",
+      "country": "오스트레일리아",
+      "population": "159,771",
+      "share": "2.26%"
+    },
+    {
+      "continent": "유럽/아시아",
+      "country": "러시아",
+      "population": "124,811",
+      "share": "1.76%"
+    },
+    {
+      "continent": "아시아",
+      "country": "카자흐스탄",
+      "population": "121,130",
+      "share": "1.71%"
+    },
+    {
+      "continent": "유럽",
+      "country": "독일",
+      "population": "49,083",
+      "share": "0.69%"
+    },
+    {
+      "continent": "아메리카",
+      "country": "브라질",
+      "population": "47,544",
+      "share": "0.67%"
+    },
+    {
+      "continent": "유럽",
+      "country": "영국",
+      "population": "39,097",
+      "share": "0.55%"
+    },
+    {
+      "continent": "아시아",
+      "country": "필리핀",
+      "population": "34,148",
+      "share": "0.48%"
+    },
+    {
+      "continent": "오세아니아",
+      "country": "뉴질랜드",
+      "population": "31,810",
+      "share": "0.45%"
+    },
+    {
+      "continent": "유럽",
+      "country": "프랑스",
+      "population": "27,055",
+      "share": "0.38%"
+    },
+    {
+      "continent": "아시아",
+      "country": "인도네시아",
+      "population": "25,153",
+      "share": "0.36%"
+    },
+    {
+      "continent": "남아메리카",
+      "country": "아르헨티나",
+      "population": "23,089",
+      "share": "0.33%"
+    },
+    {
+      "continent": "아시아",
+      "country": "싱가포르",
+      "population": "21,203",
+      "share": "0.30%"
+    },
+    {
+      "continent": "아시아",
+      "country": "태국",
+      "population": "20,353",
+      "share": "0.29%"
+    },
+    {
+      "continent": "유럽",
+      "country": "키르기스스탄",
+      "population": "20,229",
+      "share": "0.29%"
+    },
+    {
+      "continent": "아시아",
+      "country": "홍콩",
+      "population": "13,288",
+      "share": "0.19%"
+    },
+    {
+      "continent": "중아메리카",
+      "country": "멕시코",
+      "population": "13,158",
+      "share": "0.19%"
+    },
+    {
+      "continent": "아시아",
+      "country": "말레이시아",
+      "population": "13,152",
+      "share": "0.19%"
+    },
+    {
+      "continent": "유럽",
+      "country": "스웨덴",
+      "population": "12,986",
+      "share": "0.18%"
+    },
+    {
+      "continent": "남아메리카",
+      "country": "과테말라",
+      "population": "12,918",
+      "share": "0.18%"
+    },
+    {
+      "continent": "유럽",
+      "country": "우크라이나",
+      "population": "12,765",
+      "share": "0.18%"
+    },
+    {
+      "continent": "아시아",
+      "country": "인도",
+      "population": "11,360",
+      "share": "0.16%"
+    },
+    {
+      "continent": "유럽",
+      "country": "네덜란드",
+      "population": "9,398",
+      "share": "0.13%"
+    },
+    {
+      "continent": "중동",
+      "country": "아랍에미리트",
+      "population": "9,227",
+      "share": "0.13%"
+    },
+    {
+      "continent": "유럽",
+      "country": "덴마크",
+      "population": "8,844",
+      "share": "0.12%"
+    },
+    {
+      "continent": "아시아",
+      "country": "캄보디아",
+      "population": "7,800",
+      "share": "0.11%"
+    },
+    {
+      "continent": "유럽",
+      "country": "노르웨이",
+      "population": "6,670",
+      "share": "0.09%"
+    },
+    {
+      "continent": "남아메리카",
+      "country": "파라과이",
+      "population": "5,205",
+      "share": "0.07%"
+    },
+    {
+      "continent": "중동",
+      "country": "사우디아라비아",
+      "population": "5,189",
+      "share": "0.07%"
+    },
+    {
+      "continent": "아시아",
+      "country": "중화민국",
+      "population": "5,132",
+      "share": "0.07%"
+    },
+    {
+      "continent": "태평양",
+      "country": "괌",
+      "population": "5,016",
+      "share": "0.07%"
+    },
+    {
+      "continent": "유럽",
+      "country": "이탈리아",
+      "population": "5,000",
+      "share": "0.07%"
+    },
+    {
+      "continent": "유럽",
+      "country": "벨기에",
+      "population": "5,000",
+      "share": "0.07%"
+    },
+    {
+      "continent": "유럽",
+      "country": "스페인",
+      "population": "4,080",
+      "share": "0.05%"
+    },
+    {
+      "continent": "유럽",
+      "country": "스위스",
+      "population": "4,000",
+      "share": "0.05%"
+    },
+    {
+      "continent": "유럽",
+      "country": "브루나이",
+      "population": "3,771",
+      "share": "0.05%"
+    },
+    {
+      "continent": "유럽",
+      "country": "폴란드",
+      "population": "3,361",
+      "share": "0.04%"
+    },
+    {
+      "continent": "아프리카",
+      "country": "남아프리카 공화국",
+      "population": "3,300",
+      "share": "0.04%"
+    },
+    {
+      "continent": "중동",
+      "country": "카타르",
+      "population": "3,000",
+      "share": "0.04%"
+    },
+    {
+      "continent": "유럽",
+      "country": "오스트리아",
+      "population": "3,000",
+      "share": "0.04%"
+    },
+    {
+      "continent": "유럽",
+      "country": "체코",
+      "population": "3,000",
+      "share": "0.04%"
+    },
+    {
+      "continent": "남아메리카",
+      "country": "칠레",
+      "population": "3,000",
+      "share": "0.04%"
+    },
+    {
+      "continent": "태평양",
+      "country": "북마리아나 제도",
+      "population": "2,281",
+      "share": "0.03%"
+    },
+    {
+      "continent": "유럽",
+      "country": "헝가리",
+      "population": "2,000",
+      "share": "0.02%"
+    }
+  ],
+  "meta": {
+    "title": "국가별 재외한인 현황 (2023) - Free Download",
+    "description": "외교부 2023년 통계에 따른 대륙 및 국가별 재외한인 수와 비율. Contains 49 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "국가별 재외한인 현황 (2023) | ListBase",
+    "seo_description": "Download 국가별 재외한인 현황 (2023) — 49 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 49 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/재외한인"
+    ]
+  }
+}
