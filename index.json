@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2027-01-01T02:21:22.439Z",
-  "total_datasets": 683,
-  "total_records": 468427,
+  "generated": "2027-01-02T02:20:18.085Z",
+  "total_datasets": 684,
+  "total_records": 468436,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 17
+      "dataset_count": 18
     },
     {
       "id": "history",
@@ -8421,6 +8421,31 @@
         "xlsx": {
           "name": "ko-ulsan-haengjeong-guyek-yeoksa_KO.xlsx",
           "size": 24947
+        }
+      }
+    },
+    {
+      "id": "ko-2015-mers-yuhang",
+      "name": "2015년 대한민국 중동호흡기증후군(메르스) 누적 확진자 및 사망자",
+      "category": "health",
+      "record_count": 9,
+      "columns": [
+        "date",
+        "cumulative_cases",
+        "cumulative_deaths",
+        "reported_by"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/2015년_대한민국의_중동호흡기증후군_유행",
+      "updated": "2027-01",
+      "size": 3251,
+      "files": {
+        "csv": {
+          "name": "ko-2015-mers-yuhang_KO.csv",
+          "size": 417
+        },
+        "xlsx": {
+          "name": "ko-2015-mers-yuhang_KO.xlsx",
+          "size": 7040
         }
       }
     },

@@ -1,0 +1,100 @@
+{
+  "id": "ko-2015-mers-yuhang",
+  "name": "2015년 대한민국 중동호흡기증후군(메르스) 누적 확진자 및 사망자",
+  "title": "2015년 대한민국 중동호흡기증후군(메르스) 누적 확진자 및 사망자",
+  "description": "2015년 대한민국에서 발생한 중동호흡기증후군 유행 당시의 누적 확진자 수와 사망자 수 추이.",
+  "category": "health",
+  "source": "https://ko.wikipedia.org/wiki/2015년_대한민국의_중동호흡기증후군_유행",
+  "source_url": "https://ko.wikipedia.org/wiki/2015년_대한민국의_중동호흡기증후군_유행",
+  "updated": "2027-01",
+  "record_count": 9,
+  "columns": [
+    {
+      "key": "date",
+      "label": "Date",
+      "type": "string"
+    },
+    {
+      "key": "cumulative_cases",
+      "label": "Cumulative Cases",
+      "type": "number"
+    },
+    {
+      "key": "cumulative_deaths",
+      "label": "Cumulative Deaths",
+      "type": "number"
+    },
+    {
+      "key": "reported_by",
+      "label": "Reported By",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "date": "2015년 6월 4일",
+      "cumulative_cases": "30",
+      "cumulative_deaths": "2",
+      "reported_by": "WHO"
+    },
+    {
+      "date": "2015년 6월 9일",
+      "cumulative_cases": "64",
+      "cumulative_deaths": "5",
+      "reported_by": "WHO"
+    },
+    {
+      "date": "2015년 6월 16일",
+      "cumulative_cases": "154",
+      "cumulative_deaths": "19",
+      "reported_by": "WHO"
+    },
+    {
+      "date": "2015년 6월 23일",
+      "cumulative_cases": "175",
+      "cumulative_deaths": "27",
+      "reported_by": "WHO"
+    },
+    {
+      "date": "2015년 6월 30일",
+      "cumulative_cases": "182",
+      "cumulative_deaths": "33",
+      "reported_by": "WHO"
+    },
+    {
+      "date": "2015년 7월 7일",
+      "cumulative_cases": "186",
+      "cumulative_deaths": "33",
+      "reported_by": "WHO"
+    },
+    {
+      "date": "2015년 7월 21일",
+      "cumulative_cases": "186",
+      "cumulative_deaths": "36",
+      "reported_by": "WHO"
+    },
+    {
+      "date": "2015년 10월 25일",
+      "cumulative_cases": "186",
+      "cumulative_deaths": "37",
+      "reported_by": "연합뉴스"
+    },
+    {
+      "date": "2015년 11월 25일",
+      "cumulative_cases": "186",
+      "cumulative_deaths": "38",
+      "reported_by": "연합뉴스"
+    }
+  ],
+  "meta": {
+    "title": "2015년 대한민국 중동호흡기증후군(메르스) 누적 확진자 및 사망자 - Free Download",
+    "description": "2015년 대한민국에서 발생한 중동호흡기증후군 유행 당시의 누적 확진자 수와 사망자 수 추이. Contains 9 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "2015년 대한민국 중동호흡기증후군(메르스) 누적 확진자 및 사망자 | ListBase",
+    "seo_description": "Download 2015년 대한민국 중동호흡기증후군(메르스) 누적 확진자 및 사망자 — 9 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 9 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/2015년_대한민국의_중동호흡기증후군_유행"
+    ]
+  }
+}
