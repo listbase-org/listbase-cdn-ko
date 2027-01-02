@@ -1,0 +1,359 @@
+{
+  "id": "ko-daehanminguk-sijang",
+  "name": "대한민국의 주요 시장 목록",
+  "title": "대한민국의 주요 시장 목록",
+  "description": "대한민국 각 지역의 전통시장, 수산시장, 농수산물시장 등 주요 시장의 위치와 유형.",
+  "category": "economy",
+  "source": "https://ko.wikipedia.org/wiki/대한민국의_시장_목록",
+  "source_url": "https://ko.wikipedia.org/wiki/대한민국의_시장_목록",
+  "updated": "2027-01",
+  "record_count": 44,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "가락시장",
+      "location": "서울특별시",
+      "type": "어시장",
+      "notes": "",
+      "region": "서울특별시"
+    },
+    {
+      "name": "경동시장",
+      "location": "서울특별시",
+      "type": "한의학",
+      "notes": "",
+      "region": "서울특별시"
+    },
+    {
+      "name": "광장시장",
+      "location": "서울특별시",
+      "type": "길거리 시장",
+      "notes": "과거 명칭: 동대문시장",
+      "region": "서울특별시"
+    },
+    {
+      "name": "대명시장",
+      "location": "서울특별시",
+      "type": "길거리 시장",
+      "notes": "",
+      "region": "서울특별시"
+    },
+    {
+      "name": "동대문시장",
+      "location": "서울특별시",
+      "type": "길거리 시장",
+      "notes": "과거 명칭: 배우개장, 광장시장",
+      "region": "서울특별시"
+    },
+    {
+      "name": "방산시장",
+      "location": "서울특별시",
+      "type": "길거리 시장",
+      "notes": "",
+      "region": "서울특별시"
+    },
+    {
+      "name": "황학동 벼룩시장",
+      "location": "서울특별시",
+      "type": "벼룩시장",
+      "notes": "\"도깨비시장\"으로도 부름",
+      "region": "서울특별시"
+    },
+    {
+      "name": "남대문시장",
+      "location": "서울특별시",
+      "type": "길거리 시장",
+      "notes": "대한민국에서 가장 오래되고 가장 큰 길거리 시장",
+      "region": "서울특별시"
+    },
+    {
+      "name": "노량진수산시장",
+      "location": "서울특별시",
+      "type": "어시장",
+      "notes": "과거 명칭: 경성수산",
+      "region": "서울특별시"
+    },
+    {
+      "name": "국제시장",
+      "location": "부산광역시",
+      "type": "길거리 시장",
+      "notes": "\"남포동국제시장\"으로도 부름",
+      "region": "부산광역시"
+    },
+    {
+      "name": "부산공동어시장",
+      "location": "부산광역시",
+      "type": "어시장",
+      "notes": "",
+      "region": "부산광역시"
+    },
+    {
+      "name": "자갈치시장",
+      "location": "부산광역시",
+      "type": "어시장",
+      "notes": "",
+      "region": "부산광역시"
+    },
+    {
+      "name": "서문시장",
+      "location": "대구광역시",
+      "type": "길거리 시장",
+      "notes": "대구 최대의 길거리 시장",
+      "region": "대구광역시"
+    },
+    {
+      "name": "칠성시장",
+      "location": "대구광역시",
+      "type": "길거리 시장",
+      "notes": "",
+      "region": "대구광역시"
+    },
+    {
+      "name": "대송농수산물시장",
+      "location": "울산광역시",
+      "type": "길거리 시장",
+      "notes": "",
+      "region": "울산광역시"
+    },
+    {
+      "name": "언양시장",
+      "location": "울산광역시",
+      "type": "길거리 시장",
+      "notes": "",
+      "region": "울산광역시"
+    },
+    {
+      "name": "신정시장",
+      "location": "울산광역시",
+      "type": "길거리 시장",
+      "notes": "",
+      "region": "울산광역시"
+    },
+    {
+      "name": "수암시장",
+      "location": "울산광역시",
+      "type": "길거리 시장",
+      "notes": "",
+      "region": "울산광역시"
+    },
+    {
+      "name": "태화종합시장",
+      "location": "울산광역시",
+      "type": "길거리 시장",
+      "notes": "",
+      "region": "울산광역시"
+    },
+    {
+      "name": "울산중앙시장",
+      "location": "울산광역시",
+      "type": "길거리 시장",
+      "notes": "울산 최대의 길거리 시장",
+      "region": "울산광역시"
+    },
+    {
+      "name": "울산번개시장",
+      "location": "울산광역시",
+      "type": "길거리 시장",
+      "notes": "",
+      "region": "울산광역시"
+    },
+    {
+      "name": "울산 농수산물 도매시장",
+      "location": "울산광역시",
+      "type": "농수산물시장",
+      "notes": "",
+      "region": "울산광역시"
+    },
+    {
+      "name": "월봉시장",
+      "location": "울산광역시",
+      "type": "길거리 시장",
+      "notes": "",
+      "region": "울산광역시"
+    },
+    {
+      "name": "야음시장",
+      "location": "울산광역시",
+      "type": "길거리 시장",
+      "notes": "",
+      "region": "울산광역시"
+    },
+    {
+      "name": "상주중앙시장",
+      "location": "경상북도 상주시",
+      "type": "길거리 시장",
+      "notes": "",
+      "region": "경상북도"
+    },
+    {
+      "name": "경주중앙시장",
+      "location": "경상북도 경주시",
+      "type": "길거리 시장",
+      "notes": "",
+      "region": "경상북도"
+    },
+    {
+      "name": "죽도시장",
+      "location": "경상북도 포항시",
+      "type": "길거리 시장",
+      "notes": "포항 최대의 길거리 시장",
+      "region": "경상북도"
+    },
+    {
+      "name": "성동시장",
+      "location": "경상북도 경주시",
+      "type": "길거리 시장",
+      "notes": "경주 최대의 길거리 시장",
+      "region": "경상북도"
+    },
+    {
+      "name": "안동구시장",
+      "location": "경상북도 안동시",
+      "type": "길거리 시장",
+      "notes": "",
+      "region": "경상북도"
+    },
+    {
+      "name": "구미새마을중앙시장",
+      "location": "경상북도 구미시",
+      "type": "길거리 시장",
+      "notes": "",
+      "region": "경상북도"
+    },
+    {
+      "name": "김천중앙시장",
+      "location": "경상북도 김천시",
+      "type": "길거리 시장",
+      "notes": "",
+      "region": "경상북도"
+    },
+    {
+      "name": "마산부림시장",
+      "location": "경상남도 창원시",
+      "type": "길거리 시장",
+      "notes": "",
+      "region": "경상남도"
+    },
+    {
+      "name": "마산어시장",
+      "location": "경상남도 창원시",
+      "type": "어시장",
+      "notes": "",
+      "region": "경상남도"
+    },
+    {
+      "name": "천안중앙시장",
+      "location": "천안시",
+      "type": "길거리시장",
+      "notes": "",
+      "region": "충청남도"
+    },
+    {
+      "name": "속초관광수산시장",
+      "location": "속초시",
+      "type": "길거리 시장",
+      "notes": "",
+      "region": "그 외"
+    },
+    {
+      "name": "강릉중앙시장",
+      "location": "강릉시",
+      "type": "길거리 시장",
+      "notes": "영동지방 최대의 길거리 시장",
+      "region": "그 외"
+    },
+    {
+      "name": "도래미시장",
+      "location": "원주시",
+      "type": "길거리 시장",
+      "notes": "영서지방 최대의 길거리 시장",
+      "region": "그 외"
+    },
+    {
+      "name": "삼척번개시장",
+      "location": "삼척시",
+      "type": "길거리 시장",
+      "notes": "",
+      "region": "그 외"
+    },
+    {
+      "name": "삼척중앙시장",
+      "location": "삼척시",
+      "type": "길거리 시장",
+      "notes": "",
+      "region": "그 외"
+    },
+    {
+      "name": "춘천번개시장",
+      "location": "춘천시",
+      "type": "길거리 시장",
+      "notes": "",
+      "region": "그 외"
+    },
+    {
+      "name": "춘천중앙시장",
+      "location": "춘천시",
+      "type": "길거리 시장",
+      "notes": "",
+      "region": "그 외"
+    },
+    {
+      "name": "정선아리랑시장",
+      "location": "정선군",
+      "type": "길거리 시장",
+      "notes": "",
+      "region": "그 외"
+    },
+    {
+      "name": "동문시장",
+      "location": "제주시",
+      "type": "길거리 시장",
+      "notes": "제주 최대의 길거리 시장",
+      "region": "그 외"
+    },
+    {
+      "name": "매일올레시장",
+      "location": "서귀포시",
+      "type": "길거리 시장",
+      "notes": "서귀포 최대의 길거리 시장",
+      "region": "그 외"
+    }
+  ],
+  "meta": {
+    "title": "대한민국의 주요 시장 목록 - Free Download",
+    "description": "대한민국 각 지역의 전통시장, 수산시장, 농수산물시장 등 주요 시장의 위치와 유형. Contains 44 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "대한민국의 주요 시장 목록 | ListBase",
+    "seo_description": "Download 대한민국의 주요 시장 목록 — 44 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 44 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ko.wikipedia.org/wiki/대한민국의_시장_목록"
+    ]
+  }
+}

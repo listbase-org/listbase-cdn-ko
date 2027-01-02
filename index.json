@@ -1,8 +1,8 @@
 {
   "lang": "ko",
-  "generated": "2027-01-02T02:20:18.085Z",
-  "total_datasets": 684,
-  "total_records": 468436,
+  "generated": "2027-01-02T02:20:30.872Z",
+  "total_datasets": 685,
+  "total_records": 468480,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 17
+      "dataset_count": 18
     },
     {
       "id": "education",
@@ -1138,6 +1138,32 @@
         "xlsx": {
           "name": "ko-choejeo-imgeum_KO.xlsx",
           "size": 8663
+        }
+      }
+    },
+    {
+      "id": "ko-daehanminguk-sijang",
+      "name": "대한민국의 주요 시장 목록",
+      "category": "economy",
+      "record_count": 44,
+      "columns": [
+        "name",
+        "location",
+        "type",
+        "notes",
+        "region"
+      ],
+      "source": "https://ko.wikipedia.org/wiki/대한민국의_시장_목록",
+      "updated": "2027-01",
+      "size": 9551,
+      "files": {
+        "csv": {
+          "name": "ko-daehanminguk-sijang_KO.csv",
+          "size": 3818
+        },
+        "xlsx": {
+          "name": "ko-daehanminguk-sijang_KO.xlsx",
+          "size": 8409
         }
       }
     },
